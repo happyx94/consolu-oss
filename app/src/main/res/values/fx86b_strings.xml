@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.23 C57-B2 (fix86, rev-vc70 SHOULD-1): the editor's write check when the sudo probe got no answer (a hang, a timeout,
+     a signal). A real "no" keeps ed_no_sudo_root / ed_no_sudo_other (passwordless sudo). -->
+<resources>
+    <string name="ed_sudo_no_answer">The server didn\'t answer the sudo check, so editing is off for now.</string>
+</resources>

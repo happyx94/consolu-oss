@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.0 "Polish", lane tools10: Find / Git / Logs additions. EN; zh-TW has the same keys
+     (values-zh-rTW/p10t_strings.xml). Separator: kit cl_sep. p5t_* (0.5) strings stay in p5t_strings.xml. -->
+<resources>
+    <!-- ======================================================== Git: untracked symlink (sec-0.5 N-1, contract rev 5) -->
+    <string name="p10t_git_link_t">Symbolic link</string>
+    <string name="p10t_git_link_b">Points to: %1$s</string>
+    <string name="p10t_git_link_none">This server didn\'t say where it points.</string>
+    <string name="p10t_git_link_note">Consolu shows where an untracked link points and never opens what it points to. Open the target from Files if you need it.</string>
+
+    <!-- ======================================================== Git: conflict files (M9) -->
+    <string name="p10t_git_unmerged">Not merged yet. Resolve the conflict in the editor, then stage the file from the terminal.</string>
+    <plurals name="p10t_git_conflicts_n">
+        <item quantity="one">%1$s conflict marked in this file</item>
+        <item quantity="other">%1$s conflicts marked in this file</item>
+    </plurals>
+    <string name="p10t_git_combined">Combined diff: each line is compared with both sides of the merge.</string>
+    <string name="p10t_git_unmerged_nodiff">Git shows no text diff for this unmerged file. Open it in the editor to see what\'s there.</string>
+    <string name="p10t_git_open_conflict_a11y">Open in the editor at the first conflict, line %1$d</string>
+
+    <!-- ======================================================== Git: status header (review-ux-0.5 S5) -->
+    <string name="p10t_git_untracked_hidden">Untracked files are hidden (⋮ More to show them).</string>
+
+    <!-- ======================================================== Git: errors (N11) + reconnect (emu35-N5) -->
+    <string name="p10t_git_said">What git said:</string>
+    <string name="p10t_git_reconnecting">Reconnecting… The list comes back once the terminal is connected again.</string>
+
+    <!-- ======================================================== Find: bad pattern (N4) -->
+    <string name="p10t_find_said">What the search tool said:</string>
+
+    <!-- ======================================================== Logs (emu35-N1) -->
+    <plurals name="p10t_log_st_scrolled">
+        <item quantity="one">Scrolled up · %1$s line</item>
+        <item quantity="other">Scrolled up · %1$s lines</item>
+    </plurals>
+
+    <!-- ======================================================== a11y: expand state (P-2: the state is in the label) -->
+    <string name="p10t_state_expanded">expanded</string>
+    <string name="p10t_state_collapsed">collapsed</string>
+</resources>

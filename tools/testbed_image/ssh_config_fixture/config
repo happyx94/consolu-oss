@@ -1,0 +1,89 @@
+# ~/.ssh/config: SYNTHETIC fixture for Consolu's "Import SSH config from this server" (lane testbed04, Nov 13, 2026).
+# Only example.com / example.net / .invalid names, documentation IP ranges, and this test bed's own hosts.
+# No real servers, no real keys: none of the IdentityFile paths below exist on this machine.
+Include config.d/lab.conf
+
+# The bed itself, through its Cloudflare Access app (cloudflared ProxyCommand -> Route.CloudflareAccess).
+Host consolu-bed
+    HostName ssh-test.example.com
+    User consolu
+    ProxyCommand /usr/local/bin/cloudflared access ssh --hostname %h
+    IdentityFile ~/.ssh/id_ed25519
+    ServerAliveInterval 25
+
+# Jump-host target on the bed's Docker network: reachable only through the bed (ProxyJump consolu-bed).
+Host bed-hop
+    HostName consolu-testbed-hop
+    User hopper
+    Port 22
+    ProxyJump consolu-bed
+    IdentityFile ~/.ssh/id_ed25519_hop
+    LocalForward 18080 consolu-testbed-echo:8080
+    LocalForward 127.0.0.1:17777 consolu-testbed-echo:7777
+    DynamicForward 11080
+
+# Same hop, password user (auth per hop: hop 1 = key, target = password).
+Host bed-hop-pw
+    HostName consolu-testbed-hop
+    User hoppw
+    ProxyJump consolu-bed
+
+# Two-hop chain back to the bed by its network name: phone -> bed -> hop -> bed.
+Host bed-loop
+    HostName consolu-testbed
+    User consolu
+    ProxyJump consolu-bed,bed-hop
+    IdentityFile ~/.ssh/id_ed25519
+
+# Also defined in config.d/lab.conf, which is read first: OpenSSH keeps the first value (Port 2222, User jump).
+Host bastion
+    Port 22
+    User admin
+    ServerAliveInterval 15
+
+Host web1 web1.example.com
+    HostName web1.example.com
+    User deploy
+    Port=2200
+    IdentityFile "~/.ssh/keys/deploy key"
+    # Bind address must become loopback in the app (BIND_FORCED_LOOPBACK); remote forwards are not supported.
+    LocalForward 0.0.0.0:8443 localhost:443
+    RemoteForward 9000 localhost:9000
+
+Host build-*.example.com
+    User ci
+
+Host build-1.example.com
+	HostName 198.51.100.21
+	ProxyJump jump@bastion.example.net:2222,relay.invalid
+	DynamicForward localhost:11081
+
+Host nas nas.home.invalid
+    HostName nas.home.invalid
+    User admin
+    Port 2022
+    HostKeyAlgorithms +ssh-rsa
+    StrictHostKeyChecking accept-new
+    Compression yes
+
+# Not cloudflared: imported as Direct with a PROXYCOMMAND_UNSUPPORTED warning.
+Host legacy
+    HostName legacy.example.com
+    User root
+    ProxyCommand ssh -W %h:%p bastion
+
+# No user anywhere for this one (needs a user in the preview).
+Host printer
+    HostName 203.0.113.7
+
+Host *.example.net !bastion.example.net
+    User netops
+
+Match host *.example.net
+    ForwardAgent no
+
+Host *
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+    AddKeysToAgent yes
+    IdentitiesOnly yes

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.24 C59-B (fix87): editor + Files strings for the test phone 1.2.23 notes and the rev-vc70 carry-overs. -->
+<resources>
+    <!-- item 2: Try again on "the server didn't answer the sudo check" — busy banner while it asks again (no Edit button) -->
+    <string name="ed_sudo_checking">Checking sudo again…</string>
+    <!-- item 3: the not-open tab's ended panel after a failed Reconnect (no unsaved changes), e.g. "…: Sign-in refused." -->
+    <string name="ed_reconnect_failed_clean">Couldn\'t reconnect to %1$s: %2$s.</string>
+    <!-- item 8: open refused (permission denied) and sudo -n says no -->
+    <string name="ed_open_denied_no_sudo">This account can\'t read this file and can\'t use sudo without a password.</string>
+    <!-- item 9b: Trim kept an escaped trailing space (`\ `) on shell lines -->
+    <plurals name="ed_trimmed_esc">
+        <item quantity="one">%d line keeps an escaped space (\\ )</item>
+        <item quantity="other">%d lines keep an escaped space (\\ )</item>
+    </plurals>
+    <!-- item 9g: Go to line takes line:column or a pasted error place. 1.2.26 C61-B: ed_goto_col_hint and
+         ed_goto_col_hint_alone removed (unused since 1.2.25's fx88_goto_hint / fx88_goto_eg). -->
+</resources>

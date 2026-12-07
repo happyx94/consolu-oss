@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.1，lane fix47（1.1.0 vc45 的細節修正）。與 values/p11a_strings.xml 同一組 key。 -->
+<resources>
+    <!-- UX43-7：在主機編輯畫面按「儲存」（不是「儲存並連線」），且該主機有進行中的工作階段、連線欄位有變更時，返回的畫面
+         （工作區或主機）顯示的提示，沒有動作按鈕。刻意不帶數量。 -->
+    <string name="p11a_saved_old_settings">已儲存。開啟中的工作階段會沿用舊設定，直到重新連線。</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.22 C56-B (fix85): Browse as root while reconnecting (NIT-C, rev-vc68 NIT-2), Trim trailing spaces (scope f). -->
+<resources>
+    <string name="fl_root_queue_note">Not connected yet. Tap to open as root once it reconnects.</string>
+    <string name="fl_root_queued">Will open as root when reconnected.</string>
+    <string name="fl_root_expired">Still not connected, so Browse as root was cancelled. Tap it again once connected.</string>
+    <string name="fl_root_probe_failed">the server didn\'t answer the sudo check</string>
+    <string name="ed_trim_ws">Trim trailing spaces</string>
+    <string name="ed_trim_none">No trailing spaces in this file</string>
+    <string name="ed_trim_none_sel">No trailing spaces in the selected lines</string>
+    <plurals name="ed_trimmed">
+        <item quantity="one">Trimmed trailing spaces on %d line</item>
+        <item quantity="other">Trimmed trailing spaces on %d lines</item>
+    </plurals>
+    <plurals name="ed_trimmed_cont">
+        <item quantity="one">%d line now ends in \\</item>
+        <item quantity="other">%d lines now end in \\</item>
+    </plurals>
+    <string name="ed_trimmed_join">%1$s · %2$s</string>
+    <!-- 1.2.34 C69-F (rev-vc81 SHOULD-2): some lines end in blanks but were kept (a heredoc body, a string, a command around
+         a bad `$((`…): never "No trailing spaces" then. Shown alone when nothing was trimmed, joined after the counts otherwise. -->
+    <plurals name="ed_trim_held_none">
+        <item quantity="one">Nothing trimmed: %d line keeps its trailing spaces (they may matter here)</item>
+        <item quantity="other">Nothing trimmed: %d lines keep their trailing spaces (they may matter here)</item>
+    </plurals>
+    <plurals name="ed_trimmed_held">
+        <item quantity="one">%d line kept as is</item>
+        <item quantity="other">%d lines kept as is</item>
+    </plurals>
+</resources>

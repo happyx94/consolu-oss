@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui04-hosts (0.4): host colour palette, dark theme. Every value is >= 6.9:1 on cl_surface #151A21; p4h_on_host
+     (#14171C) is >= 7:1 on each fill. -->
+<resources>
+    <color name="p4h_host_amber">#FFF2B544</color>
+    <color name="p4h_host_orange">#FFFF9A57</color>
+    <color name="p4h_host_red">#FFFF7A7A</color>
+    <color name="p4h_host_pink">#FFF47EB3</color>
+    <color name="p4h_host_purple">#FFB79CFF</color>
+    <color name="p4h_host_blue">#FF74AFFF</color>
+    <color name="p4h_host_teal">#FF4CCBCB</color>
+    <color name="p4h_host_green">#FF6FD47A</color>
+    <color name="p4h_host_gray">#FFA3ACB9</color>
+    <color name="p4h_on_host">#FF14171C</color>
+</resources>

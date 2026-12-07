@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lu Labs (Consolu) RC3-06: the arrow pad as one glyph (four small chevrons in a cross, the same 24px stroke style as
+     ic_cl_chev*_b), so the key bar editor's tile never wraps like the text 「←↑↓→」 did. Tint at runtime. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M9 6.6 12 3.6 15 6.6M9 17.4l3 3 3-3M6.6 9l-3 3 3 3M17.4 9l3 3-3 3"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+</vector>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@SCRIPT_SHA256_B64@@'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no, email=no, address=no">
+<meta name="consolu-bundle" content="@@SCRIPT_SHA256_HEX@@">
+<title>Consolu editor</title>
+<style>
+@font-face{font-family:"CLMono";src:url(data:font/woff2;base64,@@FONT_WOFF2_B64@@) format("woff2");font-weight:400;font-style:normal;font-display:block}
+:root{
+  --mono:"CLMono","JetBrains Mono","Noto Sans Mono","Droid Sans Mono",monospace;
+  color-scheme:dark;
+  --bg:#151a21;--text:#e9edf2;--gut:#8f9aaa;--gut-active:#e9edf2;--caret:#f4b544;
+  --active:rgba(255,255,255,.04);--chg:rgba(244,181,68,.08);--sel:rgba(124,179,255,.17);
+  --match:rgba(244,181,68,.26);--match-line:rgba(244,181,68,.6);--match-text:#ffffff;--match-cur:#f4b544;--match-cur-text:#1b1305;
+  --bracket:rgba(124,179,255,.2);--bracket-line:rgba(124,179,255,.55);
+  --mark-mod:#f4b544;--mark-add:#3fd49a;--mark-del:#ff7070;
+  --tk-kw:#d2a8f5;--tk-prop:#8cc0ff;--tk-str:#a9dbab;--tk-num:#f6c15f;--tk-cm:#adb6c3;--tk-var:#6fd8ea;
+  --tk-head:#ffb86b;--tk-tag:#8cc0ff;--tk-op:#c3cad4;--tk-meta:#c3cad4;--tk-err:#ff9a9a;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#ffffff;--text:#14171c;--gut:#545d69;--gut-active:#14171c;--caret:#a66300;
+  --active:rgba(20,23,28,.04);--chg:rgba(214,145,20,.09);--sel:rgba(31,95,191,.13);
+  --match:rgba(214,145,20,.24);--match-line:rgba(166,99,0,.55);--match-text:#14171c;--match-cur:#f4b544;--match-cur-text:#1b1305;
+  --bracket:rgba(31,95,191,.12);--bracket-line:rgba(31,95,191,.5);
+  --mark-mod:#a66300;--mark-add:#07704a;--mark-del:#b42a2a;
+  --tk-kw:#6f34a8;--tk-prop:#1a54aa;--tk-str:#1f6a26;--tk-num:#7a4900;--tk-cm:#545d69;--tk-var:#00626d;
+  --tk-head:#874000;--tk-tag:#1a54aa;--tk-op:#3d4450;--tk-meta:#3d4450;--tk-err:#a12323;
+}
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:var(--bg);color:var(--text);-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#ed{position:fixed;inset:0}
+</style></head>
+<body><div id="ed"></div><script>@@SCRIPT@@</script></body></html>

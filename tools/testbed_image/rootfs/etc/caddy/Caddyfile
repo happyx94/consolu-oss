@@ -1,0 +1,17 @@
+{
+	email admin@example.internal
+}
+
+files.example.internal {
+	root * /srv/files
+	file_server browse
+	encode zstd gzip
+}
+
+grafana.example.internal {
+	reverse_proxy 127.0.0.1:3001
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+}

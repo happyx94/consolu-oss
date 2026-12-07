@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 lane glance05: Glance tab, host-card glance line, Hosts carried items. Same keys in values-zh-rTW/p5g_strings.xml. -->
+<resources>
+    <!-- Glance screen chrome -->
+    <string name="p5g_title">Glance</string>
+    <string name="p5g_refresh">Refresh</string>
+    <string name="p5g_interval_title">Refresh interval</string>
+    <string name="p5g_interval_sub">Only while this screen is on show. Nothing is read in the background.</string>
+    <string name="p5g_interval_10">Every 10 s</string>
+    <string name="p5g_interval_30">Every 30 s</string>
+    <string name="p5g_interval_off">Off</string>
+    <string name="p5g_interval_off_desc">Only when you pull down or tap Refresh</string>
+    <string name="p5g_interval_menu">Refresh interval: %1$s</string>
+    <string name="p5g_about">About these numbers</string>
+    <string name="p5g_about_sub">Read-only, from this connection</string>
+    <string name="p5g_about_what">Consolu runs one read-only command on the server: it reads /proc (uptime, load, CPU, memory), df (disks), systemctl list-units --failed (services) and docker ps (containers). It never changes anything and never uses sudo.</string>
+    <string name="p5g_about_when">It runs when you open Glance and then at the interval you pick, only while the screen is on show, at most one at a time, and stops after 8 s. Connected host cards on Hosts get the same reading once a minute while Hosts is on show.</string>
+    <string name="p5g_about_cpu">CPU use is the share of busy time between two readings, so the first reading shows —.</string>
+    <string name="p5g_about_dash">— means the server didn\'t give that value. TalkBack reads the reason. Values are kept in memory only and are never saved.</string>
+    <string name="p5g_about_now">Right now</string>
+
+    <!-- freshness + states -->
+    <string name="p5g_updated">Updated %1$s ago</string>
+    <string name="p5g_updating">Updating…</string>
+    <string name="p5g_loading">Reading the server…</string>
+    <string name="p5g_err_timeout">The server didn\'t answer within 8 s</string>
+    <string name="p5g_err_not_connected">Not connected right now</string>
+    <string name="p5g_err_failed">The reading failed</string>
+    <string name="p5g_err_stale">%1$s. These values are from %2$s ago.</string>
+    <string name="p5g_err_first">%1$s. Pull down to try again.</string>
+    <string name="p5g_reconnecting">Reconnecting to %1$s…</string>
+    <string name="p5g_ended_title">The session to %1$s ended</string>
+    <string name="p5g_ended_body">Connect again from Hosts to see this server.</string>
+    <string name="p5g_cut">The answer was longer than 256 KiB, so some values are missing.</string>
+
+    <!-- "—" reasons (W-13) -->
+    <string name="p5g_dash">—</string>
+    <string name="p5g_why_first">CPU use needs two readings. It shows on the next refresh.</string>
+    <string name="p5g_why_not_reported">The server didn\'t report this.</string>
+    <string name="p5g_why_cut">The answer was cut at 256 KiB before this part.</string>
+    <string name="p5g_why_loading">Still reading.</string>
+    <string name="p5g_missing_a11y">%1$s: not available. %2$s</string>
+
+    <!-- Health strip -->
+    <string name="p5g_health">Health</string>
+    <string name="p5g_uptime">Uptime</string>
+    <string name="p5g_load">Load</string>
+    <string name="p5g_load_sub">1 · 5 · 15 min</string>
+    <string name="p5g_load_value">%1$s · %2$s · %3$s</string>
+    <string name="p5g_cpu">CPU</string>
+    <string name="p5g_load_a11y">Load %1$s, %2$s and %3$s over 1, 5 and 15 minutes</string>
+    <plurals name="p5g_cores">
+        <item quantity="one">%d core</item>
+        <item quantity="other">%d cores</item>
+    </plurals>
+
+    <!-- Memory -->
+    <string name="p5g_memory">Memory</string>
+    <string name="p5g_mem_used">%1$s of %2$s used</string>
+    <string name="p5g_swap_used">Swap: %1$s of %2$s used</string>
+    <string name="p5g_swap_none">Swap: none set up</string>
+    <string name="p5g_mem_a11y">Memory %1$s used, %2$s of %3$s</string>
+
+    <!-- Disks -->
+    <string name="p5g_disks">Disks</string>
+    <string name="p5g_disk_used">%1$s of %2$s used</string>
+    <string name="p5g_disk_warn">Almost full</string>
+    <string name="p5g_disk_a11y">%1$s, %2$s used, %3$s of %4$s</string>
+    <string name="p5g_disks_none">The server didn\'t list any disks.</string>
+
+    <!-- Services -->
+    <string name="p5g_services">Services</string>
+    <string name="p5g_all_running">All services running</string>
+    <string name="p5g_no_systemd">No systemd on this server</string>
+    <string name="p5g_units_error">Couldn\'t read services: %1$s</string>
+    <string name="p5g_unit_failed">failed</string>
+    <string name="p5g_more_items">+ %1$d more</string>
+    <plurals name="p5g_failed_title">
+        <item quantity="one">%d failed service</item>
+        <item quantity="other">%d failed services</item>
+    </plurals>
+    <string name="p5g_unit_sheet_sub">Failed service</string>
+    <string name="p5g_view_log">View log</string>
+    <string name="p5g_type_restart">Type restart in terminal</string>
+    <string name="p5g_type_restart_note">Types %1$s. Nothing runs until you press Enter.</string>
+    <string name="p5g_unit_a11y">%1$s, failed. Opens actions</string>
+
+    <!-- Containers -->
+    <string name="p5g_containers">Containers</string>
+    <string name="p5g_containers_count">%1$d running · %2$d in all</string>
+    <string name="p5g_containers_none">No containers</string>
+    <string name="p5g_docker_none">Docker isn\'t installed on this server</string>
+    <string name="p5g_docker_no_permission">This account can\'t read Docker. Add it to the docker group, or use the terminal.</string>
+    <string name="p5g_docker_down">Docker isn\'t running</string>
+    <string name="p5g_docker_error">Couldn\'t read containers: %1$s</string>
+    <string name="p5g_view_logs">View logs</string>
+    <string name="p5g_container_a11y">%1$s, %2$s, image %3$s. Opens actions</string>
+    <string name="p5g_state_running">running</string>
+    <string name="p5g_state_exited">stopped</string>
+    <string name="p5g_state_created">created</string>
+    <string name="p5g_state_paused">paused</string>
+    <string name="p5g_state_restarting">restarting</string>
+    <string name="p5g_state_removing">removing</string>
+    <string name="p5g_state_dead">dead</string>
+    <string name="p5g_state_unknown">unknown</string>
+
+    <!-- Projects (W-11) -->
+    <string name="p5g_projects">Projects</string>
+    <string name="p5g_projects_empty">Pin a folder in Files and it shows up here as a project.</string>
+    <string name="p5g_act_files">Files</string>
+    <string name="p5g_act_terminal">Terminal here</string>
+    <string name="p5g_act_find">Find</string>
+    <string name="p5g_act_git">Git</string>
+    <string name="p5g_git_checking">Checking Git…</string>
+    <string name="p5g_git_branch">%1$s</string>
+    <string name="p5g_git_detached">detached at %1$s</string>
+    <string name="p5g_git_ahead_behind">↑%1$d ↓%2$d</string>
+    <string name="p5g_git_none">No Git on this server</string>
+    <string name="p5g_git_dubious">Git won\'t read this folder (owned by another user)</string>
+    <string name="p5g_project_actions_a11y">%1$s in %2$s</string>
+
+    <!-- Logs -->
+    <string name="p5g_logs">Logs</string>
+    <string name="p5g_logs_empty">Logs you open from here are listed here for this session.</string>
+    <string name="p5g_open_log_file">Open a log file…</string>
+    <string name="p5g_log_journal">Journal: %1$s</string>
+    <string name="p5g_log_journal_all">System journal</string>
+    <string name="p5g_log_docker">Container: %1$s</string>
+    <string name="p5g_log_sudo">%1$s (sudo)</string>
+
+    <!-- Host-card line (§5). Raw templates: the app formats them with Locale.ROOT (GlanceFmt). -->
+    <string name="p5g_line_load">load %s</string>
+    <string name="p5g_line_mem">mem %s</string>
+    <string name="p5g_line_disk">disk %s</string>
+    <string name="p5g_line_up">up %s</string>
+    <string name="p5g_line_sep">" · "</string>
+    <string name="p5g_line_failed">%d failed</string>
+    <string name="p5g_line_disk_full">disk %d%% full</string>
+    <string name="p5g_line_pct">%d%%</string>
+    <string name="p5g_line_days">%d d</string>
+    <string name="p5g_line_hours">%d h</string>
+    <string name="p5g_line_mins">%d min</string>
+    <string name="p5g_line_secs">%d s</string>
+    <string name="p5g_line_a11y">Server: load %1$s, memory %2$s, disk %3$s, up %4$s</string>
+    <plurals name="p5g_line_failed_a11y">
+        <item quantity="one">Warning: %d failed service</item>
+        <item quantity="other">Warning: %d failed services</item>
+    </plurals>
+    <string name="p5g_line_disk_a11y">Warning: a disk is %1$s full</string>
+    <string name="p5g_line_na">not available</string>
+
+    <!-- Hosts tab carried items -->
+    <string name="p5g_qc_error_a11y">Quick connect: %1$s</string>
+</resources>

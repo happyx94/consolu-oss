@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 lane tools05 (light): Find match highlight + log level tags/stripes + the log Resume separator.
+     All opaque so tools/ui_contrast.py can measure them directly; ratios in the design notes
+     . Dark values: values-night/p5t_colors.xml. -->
+<resources>
+    <!-- Find: the matched text inside a preview row (rows sit on cl_surface) -->
+    <color name="p5t_hl_bg">#FFFFE08A</color>
+    <color name="p5t_hl_fg">#FF14171C</color>
+    <!-- Logs: the list background (the log pane) and the level tag chip (fg on bg) + 3dp left stripe (= fg) -->
+    <color name="p5t_log_bg">#FFFFFFFF</color>
+    <color name="p5t_lv_err_fg">#FFB42A2A</color>
+    <color name="p5t_lv_err_bg">#FFFBEAEA</color>
+    <color name="p5t_lv_warn_fg">#FF8A4B00</color>
+    <color name="p5t_lv_warn_bg">#FFFDF0DC</color>
+    <color name="p5t_lv_info_fg">#FF1F5FBF</color>
+    <color name="p5t_lv_info_bg">#FFE8EFFA</color>
+    <color name="p5t_lv_debug_fg">#FF555D6A</color>
+    <color name="p5t_lv_debug_bg">#FFEFEDE8</color>
+    <!-- Logs: the "Resumed at …" separator row -->
+    <color name="p5t_sep_fg">#FF8F5600</color>
+    <color name="p5t_sep_bg">#FFFBF0DC</color>
+</resources>

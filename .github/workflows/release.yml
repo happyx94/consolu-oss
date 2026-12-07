@@ -1,0 +1,123 @@
+# Consolu release: on a v* tag, run every offline suite, build the release APK signed with the repo's release key,
+# and publish a GitHub Release with consolu-<version>.apk + SHA256SUMS. Tags containing '-' become pre-releases.
+# versionName = the tag without the leading "v"; versionCode = 10000*major + 100*minor + patch (minimum 1).
+# Needs the Actions secrets RELEASE_KEYSTORE_B64, RELEASE_KEYSTORE_PASSWORD, RELEASE_KEY_ALIAS, RELEASE_KEY_PASSWORD;
+# without them this workflow fails (CI and local builds work without them, signed with a throwaway key).
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      CONSOLU_TOOLCHAIN: ${{ github.workspace }}/../consolu-toolchain
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Version from tag
+        id: ver
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          [[ "$TAG" =~ ^v([0-9]+)\.([0-9]+)\.([0-9]+)(-[0-9A-Za-z.-]+)?$ ]] || { echo "::error::tag $TAG is not vMAJOR.MINOR.PATCH[-pre]"; exit 1; }
+          MA=${BASH_REMATCH[1]}; MI=${BASH_REMATCH[2]}; PA=${BASH_REMATCH[3]}
+          (( MI < 100 && PA < 100 )) || { echo "::error::minor and patch must be < 100"; exit 1; }
+          VC=$(( 10#$MA * 10000 + 10#$MI * 100 + 10#$PA )); (( VC >= 1 )) || VC=1
+          VN="${TAG#v}"
+          PRE=false; [[ "$TAG" == *-* ]] && PRE=true
+          { echo "vn=$VN"; echo "vc=$VC"; echo "pre=$PRE"; } >> "$GITHUB_OUTPUT"
+          echo "versionName $VN, versionCode $VC, prerelease $PRE"
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17.0.21+9"
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.22.1"
+
+      - name: Toolchain (kotlinc 1.9.22, Android platform 36 + build-tools 36.1.0)
+        run: bash tools/ci/setup_toolchain.sh
+
+      - name: Third-party jars (SHA-256 checked)
+        run: bash tools/fetch_libs.sh
+
+      - name: All offline test suites
+        run: bash tools/run_all_tests.sh
+
+      - name: Live ITs compile (not run)
+        run: bash tools/ci/compile_its.sh
+
+      - name: Failed suite logs
+        if: failure()
+        run: |
+          for f in $(grep '^FAIL' build-all/summary.txt 2>/dev/null | awk '{print $2}'); do
+            echo "::group::$f"; tail -80 "build-all/$f.log"; echo "::endgroup::"
+          done
+
+      - name: Build signed release APK
+        env:
+          KS_B64: ${{ secrets.RELEASE_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          [ -n "$KS_B64" ] && [ -n "$KS_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ] \
+            || { echo "::error::release signing secrets are not set"; exit 1; }
+          K="$RUNNER_TEMP/release-key"; mkdir -m 700 "$K"
+          printf '%s' "$KS_B64" | base64 -d > "$K/release.p12"
+          printf '%s' "$KS_PASS" > "$K/ks.pass"; printf '%s' "$KEY_PASS" > "$K/key.pass"; chmod 600 "$K"/*
+          CONSOLU_KEYSTORE="$K/release.p12" CONSOLU_KEY_ALIAS="$KEY_ALIAS" CONSOLU_KS_PASS_FILE="$K/ks.pass" \
+            CONSOLU_KEY_PASS_FILE="$K/key.pass" \
+            bash tools/build_apk.sh "${{ steps.ver.outputs.vc }}" "${{ steps.ver.outputs.vn }}" 2>&1 | tail -30
+          rm -rf "$K"
+          mkdir -p out
+          cp "dist/Consolu-${{ steps.ver.outputs.vn }}-vc${{ steps.ver.outputs.vc }}.apk" "out/consolu-${{ steps.ver.outputs.vn }}.apk"
+          (cd out && sha256sum consolu-*.apk > SHA256SUMS && cat SHA256SUMS)
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --print-certs "out/consolu-${{ steps.ver.outputs.vn }}.apk" \
+            | tee out/certs.txt
+          # Pin the exact release signing certificate (not just its name).
+          EXPECTED_CERT_SHA256=a3a620f7a12e5a23eafee6fa542dc7a565ecd8b664657444da0a5604c69d508c
+          DIGESTS=$(sed -nE 's/.*certificate SHA-256 digest: ([0-9a-f]{64}).*/\1/p' out/certs.txt | sort -u)
+          [ "$DIGESTS" = "$EXPECTED_CERT_SHA256" ] || { echo "::error::the APK is not signed with the pinned release certificate (got: $DIGESTS)"; exit 1; }
+          echo "Signer certificate SHA-256 matches the pinned value"
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VN="${{ steps.ver.outputs.vn }}"
+          CERT=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' out/certs.txt)
+          {
+            echo "Consolu $VN (versionCode ${{ steps.ver.outputs.vc }}), built from ${GITHUB_SHA} by the Release workflow."
+            echo
+            echo "Verify before installing:"
+            echo
+            echo '```'
+            echo "sha256sum -c SHA256SUMS"
+            echo "apksigner verify --print-certs consolu-$VN.apk"
+            echo '```'
+            echo
+            echo "Signing certificate SHA-256: \`$CERT\`"
+          } > out/notes.md
+          PRE=(); [ "${{ steps.ver.outputs.pre }}" = true ] && PRE=(--prerelease)
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "Consolu $VN" \
+            --notes-file out/notes.md --verify-tag "${PRE[@]}" "out/consolu-$VN.apk" out/SHA256SUMS

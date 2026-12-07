@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.22 C56-B (fix85)：重新連線時的「以 root 身分瀏覽」（NIT-C、rev-vc68 NIT-2）、移除行尾空白（scope f）。 -->
+<resources>
+    <string name="fl_root_queue_note">尚未連線。現在點選，重新連線後就會以 root 身分開啟。</string>
+    <string name="fl_root_queued">重新連線後會以 root 身分開啟。</string>
+    <string name="fl_root_expired">仍未連線，已取消以 root 身分瀏覽。連線後請再點一次。</string>
+    <string name="fl_root_probe_failed">伺服器沒有回應 sudo 檢查</string>
+    <string name="ed_trim_ws">移除行尾空白</string>
+    <string name="ed_trim_none">這個檔案沒有行尾空白</string>
+    <string name="ed_trim_none_sel">選取的行沒有行尾空白</string>
+    <plurals name="ed_trimmed">
+        <item quantity="other">已移除 %d 行的行尾空白</item>
+    </plurals>
+    <plurals name="ed_trimmed_cont">
+        <item quantity="other">其中 %d 行現在以 \\ 結尾</item>
+    </plurals>
+    <string name="ed_trimmed_join">%1$s · %2$s</string>
+    <!-- 1.2.34 C69-F (rev-vc81 SHOULD-2)：有些行的行尾空白保留不動時，不再說「沒有行尾空白」。 -->
+    <plurals name="ed_trim_held_none">
+        <item quantity="other">沒有移除：%d 行的行尾空白可能有作用，保留不動</item>
+    </plurals>
+    <plurals name="ed_trimmed_held">
+        <item quantity="other">%d 行保留不動</item>
+    </plurals>
+</resources>

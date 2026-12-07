@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.3 lane polish03: 連線狀態白話說明（UX N15）、診斷資訊（主機資訊展開區 + 設定 → 關於，conn03 REQUEST b）。名稱與 values/p3_strings.xml 相同。 -->
+<resources>
+    <string name="p3_health_good">連線良好</string>
+    <string name="p3_health_slow">回應變慢</string>
+    <string name="p3_health_silent">伺服器沒有回應</string>
+    <string name="p3_health_connected">已連線</string>
+    <string name="p3_health_last_reply">%s前有回應</string>
+    <string name="p3_health_rtt">往返 %d 毫秒</string>
+    <string name="p3_health_ka_off">保持連線已關閉</string>
+    <string name="p3_health_no_drops">這次連線沒有中斷過</string>
+    <plurals name="p3_health_reconnected">
+        <item quantity="other">重新連線過 %d 次</item>
+    </plurals>
+    <string name="p3_health_last_drop">上次中斷在 %s前</string>
+    <plurals name="p3_health_frozen">
+        <item quantity="other">Android 暫停過 Consolu %d 次</item>
+    </plurals>
+    <string name="p3_diag_title">診斷資訊</string>
+    <string name="p3_diag_hint">供疑難排解的技術細節，不含密碼、金鑰或檔案內容。</string>
+    <string name="p3_diag_raw">連線計數（原始資料）</string>
+    <string name="p3_diag_copy">複製診斷資訊</string>
+    <string name="p3_diag_clip">Consolu 診斷資訊</string>
+    <string name="p3_set_diag_desc">最近的連線中斷紀錄，供疑難排解</string>
+    <plurals name="p3_diag_sheet_sub">
+        <item quantity="other">最多顯示這支手機最近 %d 次連線中斷，最新的在最上面。不含密碼、金鑰或檔案內容。</item>
+    </plurals>
+    <string name="p3_diag_sheet_sub_empty">Consolu 會在這裡保留這支手機最近 %d 次連線中斷的紀錄，幫助找出原因。</string>
+    <string name="p3_diag_empty_title">還沒有連線中斷紀錄</string>
+    <string name="p3_diag_empty_body">連線中斷時，這裡會出現一則簡短紀錄，記下當時的時間與計數。</string>
+    <string name="p3_diag_copy_all">全部複製</string>
+    <string name="p3_diag_unknown_host">不在主機清單中的主機</string>
+    <string name="p3_diag_ago">%s前</string>
+    <string name="p3_diag_copy_header">Consolu %1$s・Android %2$s・%3$d 次中斷</string>
+</resources>

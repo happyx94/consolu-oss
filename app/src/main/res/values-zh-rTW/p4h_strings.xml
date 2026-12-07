@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui04-hosts（Consolu 0.4「Power」）：台灣繁體中文。用詞依 POWER_CONTRACT §5：通訊埠轉送・本機轉送・動態轉送 (SOCKS)・
+     目的地・跳板主機・經由・匯入 SSH 設定檔・群組・標籤・顏色・匯入；路線 = Route；不用「忘記」（用移除／清除）。
+     與 values/p4h_strings.xml 相同的鍵。 -->
+<resources>
+    <!-- ================================================================ shared -->
+    <string name="p4h_list_sep">、</string>
+
+    <!-- ================================================================ FAB「+」選單 -->
+    <string name="p4h_add_title">加入主機</string>
+    <string name="p4h_add_new">新增主機</string>
+    <string name="p4h_add_new_note">手動填寫一台伺服器</string>
+    <string name="p4h_add_import">匯入 SSH 設定檔…</string>
+    <string name="p4h_add_import_note">貼上 ~/.ssh/config，挑選要加入的主機</string>
+
+    <!-- ================================================================ 顏色 -->
+    <string name="p4h_section_color">顏色</string>
+    <string name="p4h_color_none">無</string>
+    <string name="p4h_color_amber">琥珀色</string>
+    <string name="p4h_color_orange">橘色</string>
+    <string name="p4h_color_red">紅色</string>
+    <string name="p4h_color_pink">粉紅色</string>
+    <string name="p4h_color_purple">紫色</string>
+    <string name="p4h_color_blue">藍色</string>
+    <string name="p4h_color_teal">青綠色</string>
+    <string name="p4h_color_green">綠色</string>
+    <string name="p4h_color_gray">灰色</string>
+    <string name="p4h_color_a11y">顏色：%s</string>
+    <string name="p4h_color_a11y_selected">顏色：%s，已選取</string>
+    <string name="p4h_color_caption">已選：%s・會顯示在主機卡片和它的連線上</string>
+    <string name="p4h_color_tag_hint">也加上 prod 之類的標籤，就不必只靠顏色辨認。</string>
+
+    <!-- ================================================================ 刪除提醒／路線錯誤 -->
+    <string name="p4h_delete_hop_title">要刪除「%s」嗎？</string>
+    <plurals name="p4h_delete_hop_body">
+        <item quantity="other">有 %1$d 台主機經由這台跳板連線：%2$s。在你改選其他跳板主機之前，它們的路線將無法使用。刪除後可立即復原。</item>
+    </plurals>
+    <string name="p4h_delete_hop_cta">仍要刪除</string>
+    <string name="p4h_err_hop_in_use">其他主機經由這台跳板（%s），所以它本身不能使用跳板路線。</string>
+
+    <!-- ================================================================ 主機列表 -->
+    <plurals name="p4h_filter_tag_a11y">
+        <item quantity="other">標籤 %1$s，%2$d 台主機</item>
+    </plurals>
+    <string name="p4h_tags_more">+%d</string>
+    <string name="p4h_tags_a11y">標籤：%s</string>
+    <plurals name="p4h_fwd_count_a11y">
+        <item quantity="other">%d 個通訊埠轉送</item>
+    </plurals>
+    <string name="p4h_route_jump_via_a11y">經由 %s 跳板</string>
+
+    <!-- ================================================================ 群組 -->
+    <string name="p4h_group_manage">管理群組</string>
+    <string name="p4h_group_manage_a11y">重新命名或移除群組</string>
+    <string name="p4h_group_manage_title">群組</string>
+    <string name="p4h_group_manage_sub">重新命名或移除群組，會套用到群組內所有主機</string>
+    <string name="p4h_group_rename">重新命名…</string>
+    <string name="p4h_group_rename_title">重新命名群組</string>
+    <string name="p4h_group_rename_label">群組名稱</string>
+    <string name="p4h_group_rename_cta">重新命名</string>
+    <string name="p4h_group_remove">移除群組</string>
+    <string name="p4h_group_row_a11y">%1$s 群組，%2$s</string>
+    <plurals name="p4h_group_hosts">
+        <item quantity="other">%d 台主機</item>
+    </plurals>
+    <plurals name="p4h_group_renamed">
+        <item quantity="other">已將 %3$d 台主機的群組「%1$s」改為「%2$s」</item>
+    </plurals>
+    <plurals name="p4h_group_removed">
+        <item quantity="other">已從 %2$d 台主機移除群組「%1$s」</item>
+    </plurals>
+
+    <!-- ================================================================ 編輯主機：跳板 -->
+    <string name="p4h_route_jump_desc">經由一或多台已儲存的主機連線，如同 ProxyJump。</string>
+    <string name="p4h_jump_address_helper">由最後一台跳板主機連線，只有它看得到的名稱或位址也可以。</string>
+    <string name="p4h_jump_add">新增跳板主機</string>
+    <string name="p4h_jump_add_sub">從已儲存的主機選擇・最多 %d 台</string>
+    <string name="p4h_jump_add_full">最多 %d 台跳板主機</string>
+    <string name="p4h_jump_pick_title">選擇跳板主機</string>
+    <string name="p4h_jump_pick_sub">Consolu 會依序經由這些主機連線</string>
+    <string name="p4h_jump_pick_empty">目前沒有可當跳板的主機。跳板主機必須是已儲存的「直接連線」或「Cloudflare Access」主機。</string>
+    <string name="p4h_jump_phone">手機</string>
+    <string name="p4h_jump_this_host">這台主機</string>
+    <string name="p4h_jump_chain_empty">新增跳板主機：手機 → 跳板主機 → 這台主機</string>
+    <string name="p4h_jump_chain_a11y">路線：%s</string>
+    <string name="p4h_jump_chain_a11y_sep">，接著</string>
+    <string name="p4h_jump_up_a11y">將 %s 往前移</string>
+    <string name="p4h_jump_down_a11y">將 %s 往後移</string>
+    <string name="p4h_jump_remove_a11y">移除跳板主機 %s</string>
+    <string name="p4h_jump_missing">已刪除的主機</string>
+    <string name="p4h_jump_missing_short">已刪除的主機</string>
+    <string name="p4h_jump_is_hop_warn">其他主機經由這台跳板（%s）。跳板主機本身不能使用跳板路線。</string>
+
+    <!-- ================================================================ 編輯主機：測試跳板路線 -->
+    <string name="p4h_test_jump_desc">檢查到第一台跳板主機的路段，其餘路線會在連線時檢查。</string>
+    <string name="p4h_test_jump_needs">請先新增跳板主機</string>
+    <string name="p4h_test_jump_running">正在檢查 手機 → %s…</string>
+    <string name="p4h_test_jump_note">只檢查了 手機 → %1$s。其餘路段（%2$s）會在連線時檢查。</string>
+
+    <!-- ================================================================ 編輯主機：標籤 -->
+    <string name="p4h_section_tags">標籤</string>
+    <string name="p4h_tags_none">尚無標籤</string>
+    <string name="p4h_tags_add_label">新增標籤</string>
+    <string name="p4h_tags_add_hint">例如 prod</string>
+    <string name="p4h_tags_add_a11y">新增標籤 %s</string>
+    <string name="p4h_tags_remove_a11y">移除標籤 %s</string>
+    <string name="p4h_tags_count">%1$d / %2$d</string>
+    <string name="p4h_tags_suggest">其他主機使用的標籤</string>
+    <string name="p4h_tags_suggest_chip">+ %s</string>
+    <string name="p4h_tags_err_empty">請先輸入標籤</string>
+    <string name="p4h_tags_err_dup">已經加過了</string>
+    <string name="p4h_tags_err_full">最多 %d 個標籤</string>
+    <string name="p4h_tags_err_long">最多 %d 個字元</string>
+
+    <!-- ================================================================ 編輯主機：通訊埠轉送（含共用的編輯面板） -->
+    <string name="p4h_section_forwards">通訊埠轉送</string>
+    <string name="p4h_fwd_add">新增通訊埠轉送</string>
+    <string name="p4h_fwd_add_sub">本機轉送或 SOCKS・最多 %d 個</string>
+    <string name="p4h_fwd_add_full">每台主機最多 %d 個轉送</string>
+    <string name="p4h_fwd_add_title">新增通訊埠轉送</string>
+    <string name="p4h_fwd_edit_title">編輯通訊埠轉送</string>
+    <string name="p4h_fwd_sheet_sub">連線期間在這支手機上開啟</string>
+    <string name="p4h_fwd_add_cta">新增轉送</string>
+    <string name="p4h_fwd_kind_local">本機轉送</string>
+    <string name="p4h_fwd_kind_local_desc">手機上的通訊埠會連到伺服器能連到的通訊埠。</string>
+    <string name="p4h_fwd_kind_socks">動態轉送 (SOCKS)</string>
+    <string name="p4h_fwd_kind_socks_desc">在手機上開一個 SOCKS 代理，設定使用它的 App 會經由伺服器連線。</string>
+    <string name="p4h_fwd_local_port">本機通訊埠</string>
+    <string name="p4h_fwd_local_port_helper">這支手機上的通訊埠，範圍 1024–65535</string>
+    <string name="p4h_fwd_dest_host">目的地主機</string>
+    <string name="p4h_fwd_dest_host_hint">localhost</string>
+    <string name="p4h_fwd_dest_host_helper">以伺服器的角度來看：localhost 就是伺服器本身</string>
+    <string name="p4h_fwd_dest_port">通訊埠</string>
+    <string name="p4h_fwd_label">名稱（選填）</string>
+    <string name="p4h_fwd_label_hint">例如 Grafana</string>
+    <string name="p4h_fwd_autostart">連線時自動開始</string>
+    <string name="p4h_fwd_autostart_desc">否則可在工作階段的「通訊埠轉送」中開始</string>
+    <string name="p4h_fwd_autostart_short">自動開始</string>
+    <string name="p4h_fwd_note_apps">轉送開啟期間，這支手機上的任何 App 都能使用它。</string>
+    <string name="p4h_fwd_delete">刪除轉送</string>
+    <string name="p4h_fwd_deleted">已刪除 %s</string>
+    <string name="p4h_fwd_row_local">本機 %1$d → %2$s</string>
+    <string name="p4h_fwd_row_socks">SOCKS %d</string>
+    <string name="p4h_fwd_a11y_local">本機轉送，手機通訊埠 %1$d 到 %2$s 的通訊埠 %3$d</string>
+    <string name="p4h_fwd_a11y_socks">動態轉送 (SOCKS)，手機通訊埠 %d</string>
+
+    <!-- ================================================================ 匯入：入口 -->
+    <string name="p4h_imp_title">匯入 SSH 設定檔</string>
+    <string name="p4h_imp_from_server">從這台伺服器匯入 SSH 設定檔</string>
+    <string name="p4h_imp_from_server_note">讀取 ~/.ssh/config，絕不讀取金鑰檔</string>
+
+    <!-- ================================================================ 匯入：貼上 -->
+    <string name="p4h_imp_paste_sub">貼上 ssh_config 檔案的內容</string>
+    <string name="p4h_imp_paste_hint">"Host nas\n    HostName 192.0.2.10\n    User admin"</string>
+    <string name="p4h_imp_paste_a11y">SSH 設定檔內容</string>
+    <string name="p4h_imp_paste_size">%1$s／上限 %2$s</string>
+    <string name="p4h_imp_paste_tip">貼上的內容無法讀取 Include 行。若要一併讀取，請在主機的 ⋮ 選單選擇「從這台伺服器匯入 SSH 設定檔」。</string>
+    <string name="p4h_imp_paste_clip">從剪貼簿貼上</string>
+    <string name="p4h_imp_clip_empty">剪貼簿裡沒有文字</string>
+    <string name="p4h_imp_paste_empty">請先貼上設定檔內容</string>
+    <string name="p4h_imp_too_big">超過 %s 上限，請改用較小的檔案。</string>
+    <string name="p4h_imp_preview_cta">預覽</string>
+    <string name="p4h_imp_source_paste">貼上的內容</string>
+
+    <!-- ================================================================ 匯入：從伺服器 -->
+    <string name="p4h_imp_source_server">%s 的 ~/.ssh/config</string>
+    <string name="p4h_imp_srv_title">正在讀取 SSH 設定檔</string>
+    <string name="p4h_imp_srv_connecting">正在連線…</string>
+    <string name="p4h_imp_srv_reading">正在讀取 ~/.ssh/config…</string>
+    <string name="p4h_imp_srv_note">只會讀取設定檔，絕不讀取金鑰檔。</string>
+    <string name="p4h_imp_srv_need_user">請先為 %s 設定使用者名稱，再匯入。</string>
+    <string name="p4h_imp_srv_failed_title">無法讀取設定檔</string>
+    <string name="p4h_imp_srv_failed">讀取檔案時發生問題，請再試一次。</string>
+    <string name="p4h_imp_srv_no_sftp">這台伺服器不提供 SFTP，無法在這裡讀取設定檔。請複製檔案內容，改用「匯入 SSH 設定檔…」貼上。</string>
+    <string name="p4h_imp_srv_denied">伺服器不允許讀取 ~/.ssh/config。</string>
+    <string name="p4h_imp_srv_lost">讀取時連線中斷，請再試一次。</string>
+    <string name="p4h_imp_srv_missing">%s 沒有 ~/.ssh/config。</string>
+    <string name="p4h_imp_srv_not_connected">無法連線到 %s。</string>
+
+    <!-- ================================================================ 匯入預覽 -->
+    <plurals name="p4h_imp_found">
+        <item quantity="other">在 %2$s 中找到 %1$d 台主機</item>
+    </plurals>
+    <plurals name="p4h_imp_keys_skipped">
+        <item quantity="other">已略過 %d 個金鑰檔，絕不匯入或顯示金鑰。</item>
+    </plurals>
+    <plurals name="p4h_imp_included">
+        <item quantity="other">也讀取了 %d 個 Include 檔案</item>
+    </plurals>
+    <string name="p4h_imp_ignored">未匯入（Consolu 不使用這些設定）：%s</string>
+    <string name="p4h_imp_kw_count">%1$s ×%2$d</string>
+    <string name="p4h_imp_none">沒有可匯入的主機。主機來自具名的 Host 行，例如 Host nas。</string>
+    <string name="p4h_imp_hosts_label">主機</string>
+    <string name="p4h_imp_dup">已在主機列表中</string>
+    <string name="p4h_imp_dup_adds">會再新增一份副本</string>
+    <string name="p4h_imp_via">經由 %s</string>
+    <string name="p4h_imp_from_jump">來自 ProxyJump</string>
+    <plurals name="p4h_imp_forwards">
+        <item quantity="other">%d 個轉送</item>
+    </plurals>
+    <string name="p4h_imp_cant">無法匯入</string>
+    <plurals name="p4h_imp_notes">
+        <item quantity="other">%d 則說明</item>
+    </plurals>
+    <string name="p4h_imp_notes_open">已展開</string>
+    <string name="p4h_imp_notes_closed">已收合</string>
+    <string name="p4h_imp_detail">（%s）</string>
+    <string name="p4h_imp_user_label">使用者名稱</string>
+    <string name="p4h_imp_user_hint">ubuntu</string>
+    <string name="p4h_imp_user_helper">設定檔沒有為這台主機指定使用者</string>
+    <string name="p4h_imp_user_needed">請輸入使用者名稱才能匯入這台主機</string>
+    <string name="p4h_imp_hop_needs_user">%s 是必要的跳板主機，但沒有使用者名稱。請在上方輸入。</string>
+    <string name="p4h_imp_deps_off">也取消勾選了 %1$s（經由 %2$s 連線）</string>
+    <plurals name="p4h_imp_cta">
+        <item quantity="other">匯入 %d 台主機</item>
+    </plurals>
+    <string name="p4h_imp_cta_none">請選擇要匯入的主機</string>
+    <plurals name="p4h_imp_done">
+        <item quantity="other">已匯入 %d 台主機</item>
+    </plurals>
+    <!-- secfix04 (review-sec-0.4 I-1 / I-2 / I-3) -->
+    <string name="p4h_imp_planning">讀取中…</string>
+    <string name="p4h_imp_plan_failed">無法讀取這份設定，請檢查後再試一次。</string>
+    <string name="p4h_imp_direct_warn">會直接連線：不支援它的代理設定</string>
+    <plurals name="p4h_imp_unreadable">
+        <item quantity="other">已略過 %d 行 Consolu 無法讀取的內容</item>
+    </plurals>
+    <plurals name="p4h_imp_kw_more">
+        <item quantity="other">%1$s，以及另外 %2$d 個</item>
+    </plurals>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.3 lane polish03: connection health in plain words (UX N15), Diagnostics (host-info expander + Settings → About,
+     conn03 REQUEST b). Prefix p3_. zh-TW twin: values-zh-rTW/p3_strings.xml (same names). -->
+<resources>
+    <!-- Host info → Connection health: status word (coloured) -->
+    <string name="p3_health_good">Healthy</string>
+    <string name="p3_health_slow">Slow to respond</string>
+    <string name="p3_health_silent">Server not responding</string>
+    <string name="p3_health_connected">Connected</string>
+    <!-- detail line; %s = a duration such as "1.2 s" / "4 min" (cl_secs / cl_dur_*) -->
+    <string name="p3_health_last_reply">Last reply %s ago</string>
+    <string name="p3_health_rtt">Round trip %d ms</string>
+    <string name="p3_health_ka_off">Keep-alive off</string>
+    <!-- history line -->
+    <string name="p3_health_no_drops">No drops this session</string>
+    <plurals name="p3_health_reconnected">
+        <item quantity="one">Reconnected %d time</item>
+        <item quantity="other">Reconnected %d times</item>
+    </plurals>
+    <string name="p3_health_last_drop">last drop %s ago</string>
+    <plurals name="p3_health_frozen">
+        <item quantity="one">Android paused Consolu %d time</item>
+        <item quantity="other">Android paused Consolu %d times</item>
+    </plurals>
+    <!-- Diagnostics expander (host info sheet) -->
+    <string name="p3_diag_title">Diagnostics</string>
+    <string name="p3_diag_hint">Technical details for troubleshooting. No passwords, keys or file contents.</string>
+    <string name="p3_diag_raw">Connection counters (raw)</string>
+    <string name="p3_diag_copy">Copy diagnostics</string>
+    <string name="p3_diag_clip">Consolu diagnostics</string>
+    <!-- Settings → About → Diagnostics -->
+    <string name="p3_set_diag_desc">Recent connection drops, for troubleshooting</string>
+    <!-- 1.2.15 (rev-vc61 NIT-7): always called with DropLog.CAPACITY (20) as both quantity and %d, so "other" is the form
+         shown; "one" stays for completeness (unreachable while the cap is 20). -->
+    <plurals name="p3_diag_sheet_sub">
+        <item quantity="one">Up to %d recent connection drop on this phone, newest first. No passwords, keys or file contents.</item>
+        <item quantity="other">Up to %d recent connection drops on this phone, newest first. No passwords, keys or file contents.</item>
+    </plurals>
+    <string name="p3_diag_sheet_sub_empty">Consolu keeps the last %d connection drops on this phone here, to help find the cause.</string>
+    <string name="p3_diag_empty_title">No drops recorded</string>
+    <string name="p3_diag_empty_body">When a connection drops, a short note with its timings and counters shows up here.</string>
+    <string name="p3_diag_copy_all">Copy all</string>
+    <string name="p3_diag_unknown_host">Host not in your list</string>
+    <string name="p3_diag_ago">%s ago</string>
+    <!-- first line of the copied text: app version, Android version, record count -->
+    <string name="p3_diag_copy_header">Consolu %1$s · Android %2$s · %3$d drops</string>
+</resources>

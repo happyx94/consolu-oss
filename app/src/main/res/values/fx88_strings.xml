@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.25 C60-B (fix88): phone report 1.2.24 notes + rev-vc71c carry-overs. -->
+<resources>
+    <!-- item 1: next start after Android ended the process with sessions open. _perm = Android's exit record says the
+         permission changed (notifications turned off); _other = any other or unknown reason (names no reason). -->
+    <string name="fx88_exit_perm_t">Consolu was closed by Android when notifications were turned off</string>
+    <string name="fx88_exit_other_t">Consolu was closed while sessions were open</string>
+    <!-- C60-B2 (rev-vc72 N5): counts servers (hosts it can reconnect to), not sessions -->
+    <plurals name="fx88_exit_body">
+        <item quantity="one">%d server was connected. Reconnect?</item>
+        <item quantity="other">%d servers were connected. Reconnect?</item>
+    </plurals>
+    <!-- item 1: added under the body when the editor kept unsaved text (drafts) for those hosts -->
+    <plurals name="fx88_exit_drafts">
+        <item quantity="one">Unsaved editor text in %d file was kept. Open the file again to get it back.</item>
+        <item quantity="other">Unsaved editor text in %d files was kept. Open each file again to get it back.</item>
+    </plurals>
+    <!-- item 2: the session card when the server refused the shell / terminal (was "Unexpected reply"); C60-B2 (rev-vc72
+         N7): no "Try again." in the body, the card has its own Try again button -->
+    <string name="fx88_err_shell_t">Couldn\'t open a shell</string>
+    <string name="fx88_err_shell_b">The server accepted the sign-in but refused to open a terminal. If it keeps happening, the server may limit sessions per connection (MaxSessions in sshd_config) or not allow a terminal for this key or account (for example no-pty in authorized_keys).</string>
+    <!-- item 4: Reconnect failed, no reason known, nothing unsaved in the tab -->
+    <string name="fx88_reconnect_failed_plain_clean">Couldn\'t reconnect to %1$s.</string>
+    <!-- items 5 + 9: changed-on-server banner of a read-only view (Files View, or the editor in Read-only with nothing unsaved) -->
+    <string name="fx88_view_removed">No longer on the server. This is the copy you opened.</string>
+    <string name="fx88_view_notfile">On the server this is no longer a regular file. This is the copy you opened.</string>
+    <!-- item 8: the sudo check got no answer, shown right above its own Try again button -->
+    <string name="fx88_root_no_answer_btn">The server didn\'t answer the sudo check.</string>
+    <!-- item 9: Go to line field label -->
+    <string name="fx88_goto_hint">Line or line:column</string>
+    <!-- item 9: its helper under the field (after "Lines 1–N · " when the count is known) -->
+    <string name="fx88_goto_eg">e.g. 42 or 42:7</string>
+</resources>

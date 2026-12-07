@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 "Workspace", lane files05 (Nov 14 2026): Files entry points (Find in folder, Git status, Follow log) and
+     project labels (W-11). zh-TW twin with the same keys: values-zh-rTW/p5f_strings.xml (terms: WORKSPACE_CONTRACT §6). -->
+<resources>
+    <!-- folder ⋮ + pin sheet entries -->
+    <string name="p5f_find_in_folder">Find in folder</string>
+    <string name="p5f_git_status">Git status</string>
+    <string name="p5f_open_folder">Open</string>
+    <string name="p5f_label_action">Label…</string>
+
+    <!-- ★ chips -->
+    <string name="p5f_chip_project_a11y">Project %1$s, %2$s</string>
+    <string name="p5f_project_options">Project options</string>
+
+    <!-- pin snack -->
+    <string name="p5f_add_label">Add label</string>
+
+    <!-- label dialog -->
+    <string name="p5f_label_title">Project label</string>
+    <string name="p5f_label_msg">Shown on the shortcut instead of the folder name. Leave it empty to show the folder name again.</string>
+    <string name="p5f_label_field">Label</string>
+    <string name="p5f_label_count">%1$d of %2$d characters</string>
+    <string name="p5f_label_too_long">Up to %1$d characters. This one has %2$d.</string>
+    <string name="p5f_label_hidden">A label can\'t contain control or text-direction characters.</string>
+    <string name="p5f_label_saved">Label saved</string>
+    <string name="p5f_label_removed">Label removed</string>
+    <string name="p5f_label_gone">This folder isn\'t pinned any more.</string>
+
+    <!-- file sheet: Follow log -->
+    <string name="p5f_follow_log">Follow log</string>
+    <string name="p5f_follow_log_sudo">Follow log with sudo</string>
+    <string name="p5f_follow_checking">Checking whether this account can read it…</string>
+    <string name="p5f_denied_title">This account can\'t read this log</string>
+    <string name="p5f_sudo_msg">%1$s is readable only by root or another group. Consolu can follow it with sudo -n instead: read-only, and no password is sent.</string>
+    <string name="p5f_denied_msg">%1$s is readable only by root or another group, and passwordless sudo (sudo -n) doesn\'t work for this account. Ask for read access (on many servers the adm group can read /var/log), or use the terminal.</string>
+    <string name="p5f_follow_failed">Couldn\'t open the log: %1$s</string>
+
+    <!-- states -->
+    <string name="p5f_needs_connection">Connect first. The session isn\'t open.</string>
+</resources>

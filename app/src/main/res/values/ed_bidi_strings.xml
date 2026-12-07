@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane bidi03 (sec-0.3 SHOULD-3 "Trojan Source"): the Review note above the diff when lines hold
+     invisible / bidi / zero-width characters (shown as ⟨U+202B⟩ tokens by DiffView + InvisibleChars). EN and zh-TW keep
+     the same keys. -->
+<resources>
+    <string name="ed_bidi_title_added">This change contains invisible characters</string>
+    <string name="ed_bidi_title_context">Invisible characters in the lines below</string>
+    <plurals name="ed_bidi_body_added">
+        <item quantity="one">%1$d line below has characters that are normally invisible, marked like %2$s. Characters like these can make a line look different from what the server reads. Make sure you meant them.</item>
+        <item quantity="other">%1$d lines below have characters that are normally invisible, marked like %2$s. Characters like these can make a line look different from what the server reads. Make sure you meant them.</item>
+    </plurals>
+    <plurals name="ed_bidi_body_context">
+        <item quantity="one">%1$d line below has characters that are normally invisible, marked like %2$s. This change doesn\'t add any.</item>
+        <item quantity="other">%1$d lines below have characters that are normally invisible, marked like %2$s. This change doesn\'t add any.</item>
+    </plurals>
+    <!-- TalkBack text for one ⟨U+202B⟩ token in a diff row or the note; %1$s = "U+202B" -->
+    <string name="ed_bidi_char_a11y">invisible character %1$s</string>
+</resources>

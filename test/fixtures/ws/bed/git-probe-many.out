@@ -1,0 +1,58 @@
+@@dir 0
+@@top
+/home/consolu/ws-fixtures/git/proj-clean
+@@head
+main
+@@oid
+2a1ab7b
+@@track
+	
+@@last
+config: more workers13 days ago
+@@done
+@@dir 1
+@@top
+/home/consolu/ws-fixtures/git/proj-dirty
+@@head
+main
+@@oid
+bc6153d
+@@track
+	
+@@last
+main: line 3, add both-added.txt, edit deleted-by-them.txt13 days ago
+@@done
+@@dir 2
+@@top
+/home/consolu/ws-fixtures/git/proj-ahead
+@@head
+main
+@@oid
+2b32ee5
+@@track
+origin/main	[ahead 2, behind 1]
+@@last
+Local commit 2 (not pushed)13 days ago
+@@done
+@@dir 3
+@@top
+/home/consolu/ws-fixtures/git/proj-detached
+@@head
+@@oid
+7a4c333
+@@track
+@@last
+docs: 加入中文說明13 days ago
+@@done
+@@dir 4
+@@err
+fatal: not a git repository (or any of the parent directories): .git
+@@done
+@@dir 5
+@@err
+fatal: detected dubious ownership in repository at '/srv/ws-other/proj-other'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /srv/ws-other/proj-other
+@@done
+@@end

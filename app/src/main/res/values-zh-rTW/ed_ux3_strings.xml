@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3「Edit」— 編輯畫面 UX 修正（lane editux03）。台灣繁體中文；用詞依 DESIGN §8 / EDITOR_CONTRACT §5；分隔符號「・」。 -->
+<resources>
+    <string name="ed_readonly_replace">點「編輯」後才能取代</string>
+    <string name="ed_review_save_cd">%1$s，%2$s</string>
+    <string name="ed_reconnect_hosts">無法在這裡重新連線。請先全部複製，再從「主機」重新連線並重新開啟這個檔案。</string>
+    <string name="ed_draft_found">有上次（%1$s）未儲存的變更</string>
+    <string name="ed_draft_restore">還原</string>
+    <string name="ed_draft_restored">已還原未儲存的變更</string>
+    <string name="ed_draft_stale">有上次（%1$s）未儲存的變更，但伺服器上的檔案之後已變更。請先複製，再自行比對。</string>
+    <string name="ed_draft_copied">已複製未儲存的變更</string>
+    <string name="ed_draft_bad">這支手機上保留的未儲存變更無法讀取，已移除。</string>
+    <string name="ed_draft_unavailable">先前未儲存的變更目前無法讀取，仍保留在這支手機上。</string>
+    <string name="ed_changed_kept">你開啟這個檔案後，伺服器上的檔案已變更。你的變更仍保留，儲存時會先詢問是否覆寫。</string>
+    <string name="ed_reconnect_moved">這個主機現在指向另一台伺服器，因此編輯器不會重新連線。請先全部複製，再從「主機」重新開啟檔案。</string>
+    <string name="ed_draft_waiting">上次（%1$s）未儲存的變更仍保留著。可以先複製；捨棄後，才會改為保留你現在的變更。</string>
+</resources>

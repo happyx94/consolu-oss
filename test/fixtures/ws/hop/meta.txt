@@ -1,0 +1,5 @@
+fx=/home/hopper/ws-fixtures
+uname=Linux 7.0.0-1009-oracle
+git=git version 2.54.1
+rg=absent
+busybox=BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.

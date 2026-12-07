@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane ui-helper (Vault tab, Settings, About/licenses). Names prefixed vs_; keep EN and zh-TW in step. -->
+<resources>
+    <string name="vs_cap_esc">esc</string>
+    <string name="vs_cap_tab">tab</string>
+    <string name="vs_cap_ctrl">ctrl</string>
+    <string name="vs_cap_alt">alt</string>
+    <string name="vs_cap_home">home</string>
+    <string name="vs_cap_end">end</string>
+    <string name="vs_cap_pgup">pgup</string>
+    <string name="vs_cap_pgdn">pgdn</string>
+    <string name="vs_cap_del">del</string>
+    <string name="vs_cap_ins">ins</string>
+    <string name="vs_cf_secret_masked">••••</string>
+    <string name="vs_cf_secret_line">Client secret %s</string>
+    <string name="vs_cf_signout_title">Sign out of %s?</string>
+    <string name="vs_cf_signout_body">Consolu forgets this Cloudflare Access sign-in. You’ll sign in again in the browser the next time you connect.</string>
+    <string name="vs_collapsed">Collapsed</string>
+    <string name="vs_expanded">Expanded</string>
+    <string name="vs_colon">": "</string>
+    <string name="vs_list_sep">", "</string>
+    <string name="vs_dot_pair">%1$s · %2$s</string>
+    <string name="vs_fp_short">%1$s…%2$s</string>
+    <string name="vs_confirm_exit_desc">Asks before Back or a swipe in Sessions closes a live session</string>
+    <string name="vs_copy_fp">Copy fingerprint</string>
+    <string name="vs_font_preview_a11y">Preview of the terminal text size</string>
+    <string name="vs_font_preview_out">drwxr-xr-x 3 ubuntu 4.0K .config</string>
+    <string name="vs_install_open">Open terminal</string>
+    <string name="vs_install_paste_title">Paste it in the terminal</string>
+    <string name="vs_install_paste_body">The install command is copied. In the terminal for %s, long-press, choose Paste, then press Enter.</string>
+    <string name="vs_install_paste_note">It only adds your public key to ~/.ssh/authorized_keys. Running it twice changes nothing.</string>
+    <string name="vs_keepalive_desc">How often an idle connection checks in, so networks don’t drop it</string>
+    <string name="vs_keepalive_off_desc">Idle connections may drop after a while</string>
+    <string name="vs_keepalive_recommended">Recommended</string>
+    <string name="vs_keepalive_sheet_body">Used for new hosts. Each host can change it in its own settings.</string>
+    <string name="vs_key_delete_hosts_note">Those hosts will ask for a password instead.</string>
+    <string name="vs_key_details">Show details</string>
+    <string name="vs_key_had_pp">Imported from a protected file</string>
+    <string name="vs_key_origin_generated">Made on this phone</string>
+    <string name="vs_key_origin_imported">Imported</string>
+    <string name="vs_key_type_bits">%1$s %2$d</string>
+    <string name="vs_key_unused">Not used by a host yet</string>
+    <string name="vs_key_unused_long">No host signs in with this key yet</string>
+    <string name="vs_keybar_all_on">Every key is on the bar.</string>
+    <string name="vs_keybar_arrows">Arrow keys</string>
+    <string name="vs_keybar_auto">Automatic</string>
+    <string name="vs_keybar_auto_note">Automatic: these keys on a phone, more on wide screens. Any change makes it your own layout.</string>
+    <string name="vs_keybar_custom_note">Your own layout, used on every screen size.</string>
+    <string name="vs_keybar_more">More keys</string>
+    <string name="vs_keybar_moved">%1$s moved to position %2$d of %3$d</string>
+    <string name="vs_keybar_need_one">Keep at least one key on the bar</string>
+    <string name="vs_keybar_on">On the bar</string>
+    <string name="vs_keybar_preview_a11y">Key bar preview: %s</string>
+    <string name="vs_keybar_reset_done">Key bar reset to automatic</string>
+    <string name="vs_license_title">%1$s · %2$s</string>
+    <string name="vs_license_editor">Editor (CodeMirror and parsers)</string>
+    <string name="vs_license_editor_kinds">MIT, BSD 3-Clause</string>
+    <string name="vs_licenses_intro">Consolu is built with these open-source projects. Thank you to their authors.</string>
+    <string name="vs_name_empty">Enter a name</string>
+    <string name="vs_password_unnamed">Saved password</string>
+    <string name="vs_row_actions">Show actions</string>
+    <string name="vs_screen_on_desc">While a session is connected</string>
+    <string name="vs_share_none">No app can share text</string>
+    <string name="vs_theme_system_note">System follows your phone’s dark theme setting.</string>
+    <string name="vs_tmux_desc">Reattach to the same tmux session after a drop</string>
+    <string name="vs_unused">Not used by any host</string>
+    <string name="vs_used_by_names">Used by %s</string>
+    <string name="vs_version_unknown">unknown</string>
+    <plurals name="vs_cf_token_used_by">
+        <item quantity="one">Used by %d host</item>
+        <item quantity="other">Used by %d hosts</item>
+    </plurals>
+    <plurals name="vs_key_used_by_short">
+        <item quantity="one">Used by %d host</item>
+        <item quantity="other">Used by %d hosts</item>
+    </plurals>
+    <plurals name="vs_keybar_count">
+        <item quantity="one">%d key</item>
+        <item quantity="other">%d keys</item>
+    </plurals>
+    <plurals name="vs_licenses_count">
+        <item quantity="one">%d license</item>
+        <item quantity="other">%d licenses</item>
+    </plurals>
+</resources>

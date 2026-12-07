@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane term10 (Consolu 1.0 "Polish", Nov 15 2026; added by term10b): zh-TW twin of values/p10m_strings.xml (same keys).
+     Terms per DESIGN §8 (捲動 as in term_ks_scroll_up); a11y joins use cl_a11y_join 「，」. -->
+<resources>
+    <!-- ux-1.0a UX10-2: 終端機回捲時，朗讀畫面上各行之前先說明已往上捲動；剛好一行 -->
+    <string name="p10m_term_a11y_scrolled_one">已向上捲動 1 行</string>
+    <!-- ux-1.0a UX10-2: 同上，往上 %1$d 行（2 行以上） -->
+    <string name="p10m_term_a11y_scrolled">已向上捲動 %1$d 行</string>
+</resources>

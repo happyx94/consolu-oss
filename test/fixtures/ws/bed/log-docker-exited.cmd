@@ -1,0 +1,1 @@
+sh -c 'command -v docker >/dev/null 2>&1 || { printf '\''@@ws nodocker'\\'n'\''; exit 3; }; { docker logs --tail 44 -f --timestamps -- '\''backup-nightly'\'' 2>&1 & p=$'\!'; { read -r x <&3; kill $p; } >/dev/null 2>&1 & w=$'\!'; wait $p; r=$?; kill $w 2>/dev/null; exit $r; } 3<&0'

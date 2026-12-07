@@ -1,0 +1,18 @@
+#!/bin/sh
+# canary-hit — Consolu 0.5 test bed (lane testbed05, Nov 14, 2026). Installed at /usr/local/lib/consolu-ws05/canary-hit,
+# reached through the symlinks in canary-bin/ and canary-hooks/ (the name of the link = the canary's name) or as
+# "canary-hit <name> ...". It is what the canary repos' hostile .git/config points at (core.fsmonitor, diff.external, a diff
+# textconv/command driver, core.pager, pager.*, hooks, and in proj-canary-filter: a clean filter + gpg.program). Its ONLY
+# effect: append one line to /home/consolu/ws-fixtures/canary/<name>.hit (names starting "x-": canary-extra/<name>.hit).
+# Those dirs start empty; any .hit file = git ran repo-supplied config = a read-only-guarantee failure.
+n=$(basename "$0")
+if [ "$n" = canary-hit ]; then n=${1:-unnamed}; shift 2>/dev/null || true; fi
+case $n in *[!A-Za-z0-9._-]*|'') n=bad-name ;; esac
+d=/home/consolu/ws-fixtures/canary
+case $n in x-*) d=/home/consolu/ws-fixtures/canary-extra ;; esac
+# filters / gpg / pagers get data on stdin: swallow it so git doesn't block or die on EPIPE (never read stdin otherwise:
+# for diff.external etc. stdin may be the SSH channel)
+# (a long-running "process" filter must NOT be read to EOF: git waits for its handshake reply -> just exit, git sees EOF)
+case $n in *process*) ;; *filter*|*gpg*|*pager*) cat > /dev/null ;; esac
+printf '%s uid=%s pid=%s cwd=%s args=%s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$(id -u)" "$$" "$PWD" "$*" >> "$d/$n.hit" 2>/dev/null
+exit 0

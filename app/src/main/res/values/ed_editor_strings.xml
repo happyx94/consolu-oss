@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit" — editor screen strings (lane editor-host). zh-TW twin: values-zh-rTW/ed_editor_strings.xml. -->
+<resources>
+    <string name="ed_title">Editor</string>
+    <string name="ed_readonly">Read-only</string>
+    <string name="ed_editing">Editing</string>
+    <string name="ed_sudo_chip">saves with sudo</string>
+    <string name="ed_plain_text">Plain text</string>
+    <string name="ed_edit">Edit</string>
+    <string name="ed_review_save">Review &amp; save</string>
+    <string name="ed_no_changes">No changes yet</string>
+    <plurals name="ed_changes">
+        <item quantity="one">%d change</item>
+        <item quantity="other">%d changes</item>
+    </plurals>
+    <string name="ed_line_one">line %1$d</string>
+    <string name="ed_line_range">lines %1$d–%2$d</string>
+    <string name="ed_modified">Unsaved changes</string>
+    <string name="ed_back">Back</string>
+    <string name="ed_undo">Undo</string>
+    <string name="ed_redo">Redo</string>
+    <string name="ed_search">Search</string>
+    <string name="ed_more">More options</string>
+
+    <!-- ⋮ menu -->
+    <string name="ed_goto">Go to line</string>
+    <string name="ed_wrap">Wrap long lines</string>
+    <string name="ed_on">On</string>
+    <string name="ed_off">Off</string>
+    <string name="ed_recent">Recent files</string>
+    <string name="ed_backups">Backups</string>
+    <string name="ed_show_in_files">Show in Files</string>
+    <string name="ed_terminal_here">Terminal here</string>
+    <string name="ed_copy_path">Copy path</string>
+    <string name="ed_path_copied">Path copied</string>
+    <string name="ed_menu_soon">Soon</string>
+
+    <!-- Go to line (1.2.26 C61-B: ed_goto_hint removed, unused since 1.2.25's fx88_goto_hint) -->
+    <string name="ed_goto_range">Lines 1–%1$d</string>
+    <string name="ed_goto_go">Go</string>
+    <string name="ed_goto_bad">Enter a line from 1 to %1$d.</string>
+
+    <!-- Text size -->
+    <string name="ed_size_s">Small</string>
+    <string name="ed_size_m">Default</string>
+    <string name="ed_size_l">Large</string>
+    <string name="ed_size_xl">Larger</string>
+    <string name="ed_size_xxl">Largest</string>
+    <string name="ed_size_sample">server_name api.home.lan;</string>
+    <string name="ed_done">Done</string>
+
+    <!-- Search -->
+    <string name="ed_find_hint">Find</string>
+    <string name="ed_replace_hint">Replace with</string>
+    <string name="ed_find_count">%1$d of %2$d</string>
+    <string name="ed_find_none">No matches</string>
+    <string name="ed_find_prev">Previous match</string>
+    <string name="ed_find_next">Next match</string>
+    <string name="ed_find_close">Close search</string>
+    <string name="ed_find_case">Match case</string>
+    <string name="ed_find_regex">Regular expression</string>
+    <string name="ed_find_word">Whole word</string>
+    <string name="ed_find_replace">Replace</string>
+    <string name="ed_replace_one">Replace</string>
+    <string name="ed_replace_all">Replace all</string>
+    <plurals name="ed_replaced">
+        <item quantity="one">Replaced %d match</item>
+        <item quantity="other">Replaced %d matches</item>
+    </plurals>
+
+    <!-- Accessory row (spoken labels) -->
+    <string name="ed_key_tab">Tab</string>
+    <string name="ed_key_indent">Indent line</string>
+    <string name="ed_key_outdent">Outdent line</string>
+    <string name="ed_key_left">Move left</string>
+    <string name="ed_key_right">Move right</string>
+    <string name="ed_keys">Coding keys</string>
+
+    <!-- States -->
+    <string name="ed_opening">Opening %1$s…</string>
+    <string name="ed_lost">Reconnecting to %1$s… Your changes stay here.</string>
+    <string name="ed_ended">The session to %1$s ended. Your changes are still here: reconnect to save them, or copy them first.</string>
+    <string name="ed_copy_all">Copy all</string>
+    <string name="ed_copied_all">Copied the whole file</string>
+    <string name="ed_failed_title">Couldn\'t open %1$s</string>
+    <string name="ed_failed_body">%1$s</string>
+    <string name="ed_ref_title">This file can\'t be edited</string>
+    <string name="ed_ref_binary">It looks like a binary file, so it can\'t be edited as text.</string>
+    <string name="ed_ref_utf8">Not valid UTF-8 text, so it opens read-only (editing could damage it).</string>
+    <string name="ed_ref_big">It\'s %1$s; the editor opens files up to 1 MB. Download it from Files instead.</string>
+    <string name="ed_back_to_files">Back to Files</string>
+    <string name="ed_no_sudo_root">This file belongs to root and this account can\'t use sudo without a password.</string>
+    <string name="ed_no_sudo_other">This account can\'t write this file and can\'t use sudo without a password.</string>
+    <string name="ed_checking_access">Checking write access…</string>
+    <string name="ed_root_failed">Couldn\'t open the root channel: %1$s</string>
+    <string name="ed_missing_bundle">This build has no editor component</string>
+    <string name="ed_missing_bundle_body">Reinstall Consolu to get it back.</string>
+    <string name="ed_page_restarted">The editor restarted; your text from a moment ago is back.</string>
+    <string name="ed_page_restart_lost">The editor restarted and couldn\'t bring back your last edits.</string>
+    <string name="ed_page_failed">The editor page didn\'t load. Tap Try again. If it keeps happening, update Android System WebView from the app store.</string>
+    <string name="ed_discard_body">Your changes to %1$s haven\'t been saved.</string>
+    <string name="ed_not_connected">Not connected yet. Save once it reconnects.</string>
+    <string name="ed_save_unavailable">Saving isn\'t available in this build.</string>
+    <string name="ed_reloaded">Reloaded from the server</string>
+
+    <!-- Files entry points -->
+    <string name="ed_cant_edit_big">Too big to edit: the editor opens files up to 1 MB.</string>
+    <string name="ed_cant_edit_kind">This isn\'t a text file, so it can\'t be edited.</string>
+    <string name="ed_cant_edit_link">This link points nowhere, so there\'s nothing to edit.</string>
+    <string name="ed_check_at">Line %1$d, column %2$d: %3$s</string>
+    <string name="ed_editor_label">Code editor, %1$s</string>
+    <!-- 1.2.36 C71-B: BCP 47 tag of the editor page's words (the page sets <html lang>, so TalkBack reads them in this
+         language). Not UI text. -->
+    <string name="ed_page_lang">en</string>
+
+    <!-- fix20-host (0.4): Open as root (RC18-E05), native Copy (RC17-E01), ended wording (RC19-E01 / RC19-P05) -->
+    <string name="ed_open_as_root">Open as root</string>
+    <string name="ed_copy">Copy</string>
+    <plurals name="ed_copied_chars">
+        <item quantity="one">Copied %d character</item>
+        <item quantity="other">Copied %d characters</item>
+    </plurals>
+    <plurals name="ed_copied_chars_cut">
+        <item quantity="one">Copied the first %d character; the selection is longer</item>
+        <item quantity="other">Copied the first %d characters; the selection is longer</item>
+    </plurals>
+    <string name="ed_select_first">Select text first: touch and hold a word, then drag the handles.</string>
+    <string name="ed_copy_failed">Couldn\'t read the selection. Try again.</string>
+    <string name="ed_ended_clean">The session to %1$s ended. Nothing here is unsaved; reconnect to keep working.</string>
+    <string name="ed_tab_reconnect">Reconnect from Hosts to open the editor.</string>
+    <string name="ed_goto_bad_nomax">Enter a line number of 1 or more.</string>
+    <!-- fix20-host (bridge rev 3, EDITOR_CONTRACT §8b): find count when the page refused the pattern / stopped counting -->
+    <string name="ed_find_complex">Pattern too complex</string>
+    <string name="ed_find_partial">%1$d+ matches</string>
+    <string name="ed_find_slow">Search took too long</string>
+    <!-- fix20-host (drops04 F1): the file's open waits for the reconnect (nothing opened yet, so no "changes") -->
+    <string name="ed_lost_opening">Reconnecting to %1$s… %2$s opens when it\'s back.</string>
+    <!-- 1.2.16 fix75 (C49-B): the file changed on the server while this tab was in the background (one stat on return) -->
+    <string name="ed_drift_changed">Changed on the server since you opened it.</string>
+    <string name="ed_drift_removed">No longer on the server. Your text is still here.</string>
+    <string name="ed_drift_notfile">On the server this is no longer a regular file. Your text is still here.</string>
+    <string name="ed_drift_keep">Keep mine</string>
+    <string name="ed_drift_compare">Compare</string>
+    <string name="ed_drift_reload">Reload</string>
+    <string name="ed_drift_same">Same text as on the server. Only its modified time changed.</string>
+    <!-- 1.2.17 fix79: the YAML check failed on a line indented with a tab (YAML indents with spaces only) -->
+    <string name="ed_check_yaml_tab">Line %1$d is indented with a tab. YAML only allows spaces there: replace the tab with spaces.</string>
+    <!-- 1.2.18 C52-B: "Check syntax" (editor menu, JSON / YAML / TOML) and Go to line from a failed check -->
+    <string name="ed_check_syntax">Check syntax</string>
+    <string name="ed_check_ok">No %1$s syntax errors found. Nothing was saved.</string>
+    <string name="ed_check_not_run">Couldn\'t run the %1$s check. Try again in a moment.</string>
+    <string name="ed_check_failed">%1$s check failed: %2$s</string>
+    <string name="ed_check_goto">Go to line %1$d</string>
+</resources>

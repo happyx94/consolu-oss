@@ -1,0 +1,176 @@
+#!/bin/bash
+# /usr/local/bin/docker — Consolu 0.5 test-bed SHIM (lane testbed05, Nov 14, 2026). Lives only inside the throwaway
+# container consolu-testbed-sshd, which has NO Docker daemon, CLI or socket (the host's docker socket is never given to it).
+# Models the WORKSPACE_CONTRACT §3.0 docker forms:
+#   docker ps [-a|--all] [--no-trunc] [-q] [--format TEMPLATE]   3 synthetic containers (web, worker_queue.1 running;
+#        backup-nightly exited). TEMPLATE fields {{.ID}} {{.Names}} {{.Image}} {{.Command}} {{.CreatedAt}} {{.RunningFor}}
+#        {{.Ports}} {{.State}} {{.Status}} {{.Size}} {{.Labels}} {{.Mounts}} {{.Networks}} (also "{{ .X }}" and {{json .X}});
+#        a literal "\t" / "\n" in TEMPLATE becomes a tab / newline exactly like the docker CLI does.
+#   docker logs [--tail N|-n N|--tail all] [-f|--follow] [-t|--timestamps] [--] NAME   static lines + (running containers)
+#        live lines appended by the bed's ticker; stderr lines go to stderr, stdout lines to stdout, in file order; an exited
+#        container prints its logs and exits 0 even with -f (like real docker).
+#   docker --version
+# Users other than consolu/root get the real "no permission" answer (Docker 27.5 wording; shim-state/docker-v29 switches to the
+# Docker 29.x wording); shim-state/docker-down gives the real "daemon not running" answer. ANY other verb exits 1 and is
+# appended to ~consolu/ws-fixtures/shim-calls.log (REFUSED); an unknown flag exits 125 like docker (UNMODELLED, logged).
+# It never runs anything it is given.
+. /usr/local/lib/consolu-ws05/shimlib.sh
+tool=docker
+orig=("$@")
+sock=unix:///var/run/docker.sock
+api() { # $1 = API path for the 27.x wording
+  if [ -e "$ST/docker-down" ]; then
+    if shim_docker_v29; then
+      echo "failed to connect to the docker API at $sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory" >&2
+    else
+      echo "Cannot connect to the Docker daemon at $sock. Is the docker daemon running?" >&2
+    fi
+    exit 1
+  fi
+  if ! shim_privileged; then
+    if shim_docker_v29; then
+      echo "permission denied while trying to connect to the docker API at $sock" >&2
+    else
+      echo "permission denied while trying to connect to the Docker daemon socket at $sock: Get \"http://%2Fvar%2Frun%2Fdocker.sock/v1.47/$1\": dial unix /var/run/docker.sock: connect: permission denied" >&2
+    fi
+    exit 1
+  fi
+}
+refuse() {
+  shim_log REFUSED $tool "${orig[@]}"
+  printf 'docker (Consolu test bed shim): "%s" is not allowed here (read-only fixture); the attempt was recorded in %s\n' "$1" "$F/shim-calls.log" >&2
+  exit 1
+}
+unknown_flag() { # $1 flag, $2 subcommand
+  shim_log UNMODELLED $tool "${orig[@]}"
+  printf 'unknown flag: %s\n\nUsage:  docker %s [OPTIONS]%s\n\nRun '"'"'docker %s --help'"'"' for more information\n' "$1" "$2" \
+    "$([ "$2" = logs ] && echo ' CONTAINER')" "$2" >&2
+  exit 125
+}
+
+sub=${1:-}
+[ $# -gt 0 ] && shift
+case $sub in
+  --version|-v)
+    shim_log OK $tool "${orig[@]}"
+    if shim_docker_v29; then echo 'Docker version 29.8.1, build 0d9a1c3'; else echo 'Docker version 27.5.1, build 9f9e405'; fi
+    exit 0 ;;
+  ps) ;;
+  logs) ;;
+  "") shim_log UNMODELLED $tool; echo 'docker (Consolu test bed shim): no subcommand' >&2; exit 1 ;;
+  -*) shim_log UNMODELLED $tool "${orig[@]}"; printf 'unknown flag: %s\nSee '"'"'docker --help'"'"'.\n' "$sub" >&2; exit 125 ;;
+  *) refuse "$sub" ;;
+esac
+
+# ---------------------------------------------------------------- docker ps
+if [ "$sub" = ps ]; then
+  all=0; notrunc=0; quiet=0; fmt=""; hasfmt=0
+  while [ $# -gt 0 ]; do
+    case $1 in
+      -a|--all) all=1 ;;
+      --no-trunc) notrunc=1 ;;
+      -q|--quiet) quiet=1 ;;
+      -aq|-qa) all=1; quiet=1 ;;
+      --format) [ $# -ge 2 ] || unknown_flag "$1" ps; fmt=$2; hasfmt=1; shift ;;
+      --format=*) fmt=${1#--format=}; hasfmt=1 ;;
+      -*) unknown_flag "$1" ps ;;
+      *) shim_log UNMODELLED $tool "${orig[@]}"; echo "\"docker ps\" accepts no arguments." >&2; exit 1 ;;
+    esac
+    shift
+  done
+  if [ $all = 1 ]; then api 'containers/json?all=1'; else api 'containers/json'; fi
+  if [ $hasfmt = 1 ] && [[ $fmt == table* || $fmt == json ]]; then
+    shim_log UNMODELLED $tool "${orig[@]}"
+    echo "docker (Consolu test bed shim): --format table/json is not modelled; use a {{.Field}} template" >&2; exit 1
+  fi
+  shim_log OK $tool "${orig[@]}"
+  rows=()
+  while IFS= read -r r; do [ -n "$r" ] && rows+=("$r"); done < "$SD/docker-ps.tsv"
+  if [ $hasfmt = 0 ] && [ $quiet = 0 ]; then
+    printf '%-14s %-31s %-22s %-17s %-23s %-41s %s\n' 'CONTAINER ID' IMAGE COMMAND CREATED STATUS PORTS NAMES
+  fi
+  fmt=${fmt//\\t/$'\t'}; fmt=${fmt//\\n/$'\n'}
+  for r in "${rows[@]}"; do
+    IFS=$'\t' read -r id image cmd created runfor ports state status size names labels mounts networks <<< "$r"
+    [ "$ports" = - ] && ports=""; [ "$labels" = - ] && labels=""; [ "$mounts" = - ] && mounts=""
+    [ $all = 0 ] && [ "$state" != running ] && continue
+    if [ $notrunc = 1 ]; then sid=$id; qcmd="\"$cmd\""; else
+      sid=${id:0:12}
+      if [ ${#cmd} -gt 20 ]; then qcmd="\"${cmd:0:19}…\""; else qcmd="\"$cmd\""; fi
+    fi
+    if [ $quiet = 1 ] && [ $hasfmt = 0 ]; then echo "$sid"; continue; fi
+    if [ $hasfmt = 0 ]; then
+      printf '%-14s %-31s %-22s %-17s %-23s %-41s %s\n' "$sid" "$image" "$qcmd" "$runfor" "$status" "$ports" "$names"
+      continue
+    fi
+    o=$fmt
+    re='\{\{-?[[:space:]]*(json[[:space:]]+)?\.([A-Za-z]+)[[:space:]]*-?\}\}'
+    res=""
+    while [[ $o =~ $re ]]; do
+      whole=${BASH_REMATCH[0]}; isjson=${BASH_REMATCH[1]}; field=${BASH_REMATCH[2]}
+      case $field in
+        ID) v=$sid ;; Names) v=$names ;; Image) v=$image ;; Command) v=$qcmd ;; CreatedAt) v=$created ;;
+        RunningFor) v=$runfor ;; Ports) v=$ports ;; State) v=$state ;; Status) v=$status ;; Size) v=$size ;;
+        Labels) v=$labels ;; Mounts) v=$mounts ;; Networks) v=$networks ;;
+        *) pre=${o%%"$whole"*}
+           printf 'failed to execute template: template: :1:%d: executing "" at <.%s>: can'"'"'t evaluate field %s in type *formatter.ContainerContext\n' \
+             $(( ${#res} + ${#pre} + 3 )) "$field" "$field" >&2
+           exit 1 ;;
+      esac
+      if [ -n "$isjson" ]; then v=${v//\\/\\\\}; v=${v//\"/\\\"}; v="\"$v\""; fi
+      pre=${o%%"$whole"*}
+      res+=$pre$v
+      o=${o#*"$whole"}
+    done
+    res+=$o
+    if [[ $res == *'{{'* ]]; then
+      shim_log UNMODELLED $tool "${orig[@]}"
+      echo "docker (Consolu test bed shim): template action not modelled (only {{.Field}} and {{json .Field}})" >&2; exit 1
+    fi
+    printf '%s\n' "$res"
+  done
+  exit 0
+fi
+
+# ---------------------------------------------------------------- docker logs
+tail_n=all; follow=0; ts=0; name=""
+while [ $# -gt 0 ]; do
+  case $1 in
+    --tail|-n) [ $# -ge 2 ] || unknown_flag "$1" logs; tail_n=$2; shift ;;
+    --tail=*) tail_n=${1#--tail=} ;;
+    -n[0-9]*) tail_n=${1#-n} ;;
+    -f|--follow) follow=1 ;;
+    -t|--timestamps) ts=1 ;;
+    -ft|-tf) follow=1; ts=1 ;;
+    --) shift; [ $# -ge 1 ] && name=$1; [ $# -gt 1 ] && { shim_log UNMODELLED $tool "${orig[@]}"; echo '"docker logs" requires exactly 1 argument.' >&2; exit 1; }; break ;;
+    -*) unknown_flag "$1" logs ;;
+    *) [ -n "$name" ] && { shim_log UNMODELLED $tool "${orig[@]}"; echo '"docker logs" requires exactly 1 argument.' >&2; exit 1; }; name=$1 ;;
+  esac
+  shift
+done
+if [ -z "$name" ]; then shim_log UNMODELLED $tool "${orig[@]}"; echo '"docker logs" requires exactly 1 argument.' >&2; exit 1; fi
+if ! [[ $tail_n =~ ^[0-9]+$ || $tail_n == all ]]; then
+  shim_log UNMODELLED $tool "${orig[@]}"
+  echo "invalid value for \"tail\": strconv.Atoi: parsing \"$tail_n\": invalid syntax" >&2; exit 1
+fi
+api "containers/$name/json"
+shim_log OK $tool "${orig[@]}"
+state=""; cname=""
+while IFS=$'\t' read -r id image cmd created runfor ports st status size names rest; do
+  if [ "$name" = "$names" ] || { [ ${#name} -ge 4 ] && [[ $id == "$name"* ]] && [[ $name =~ ^[0-9a-f]+$ ]]; }; then state=$st; cname=$names; break; fi
+done < "$SD/docker-ps.tsv"
+if [ -z "$cname" ]; then echo "Error response from daemon: No such container: $name" >&2; exit 1; fi
+static=$SD/docker-$cname.log; live=$SD/live/docker-$cname.log
+emit() { # stream \t timestamp \t text
+  local s t x
+  while IFS=$'\t' read -r s t x; do
+    [ $ts = 1 ] && x="$t $x"
+    if [ "$s" = E ]; then printf '%s\n' "$x" >&2; else printf '%s\n' "$x"; fi
+  done
+}
+if [ "$tail_n" = all ]; then cat "$static" "$live.1" "$live" 2>/dev/null | emit
+elif [ "$tail_n" != 0 ]; then cat "$static" "$live.1" "$live" 2>/dev/null | tail -n "$tail_n" | emit
+fi
+[ $follow = 1 ] && [ "$state" = running ] || exit 0
+shim_follow 21600 "$live" emit
+exit 0

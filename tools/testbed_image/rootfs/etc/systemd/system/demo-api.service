@@ -1,0 +1,19 @@
+[Unit]
+Description=Demo API (Consolu test bed sample unit)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=demo
+WorkingDirectory=/srv/demo-api
+EnvironmentFile=-/etc/default/demo-api
+ExecStart=/usr/bin/node /srv/demo-api/server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/demo-api/data
+
+[Install]
+WantedBy=multi-user.target

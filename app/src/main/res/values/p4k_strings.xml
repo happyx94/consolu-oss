@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane keys04 (Consolu 0.4 "Power", P-10): hardware-keyboard shortcut labels for the system shortcut helper (Meta+/).
+     Rows: ui/kit/ChordSets.kt; mapping to R.string: ui/kit/Shortcuts.kt (Labels). Same keys in values-zh-rTW/p4k_strings.xml. -->
+<resources>
+    <!-- groups -->
+    <string name="p4k_ksg_hosts">Hosts</string>
+    <string name="p4k_ksg_terminal">Terminal</string>
+    <string name="p4k_ksg_files">Files</string>
+    <string name="p4k_ksg_editor">Editor</string>
+    <string name="p4k_ksg_editor_text">Editing text</string>
+    <string name="p4k_ksg_general">General</string>
+
+    <!-- Hosts tab and app -->
+    <string name="p4k_ks_new_host">New host</string>
+    <string name="p4k_ks_search_hosts">Search hosts</string>
+    <string name="p4k_ks_quick_connect">Quick connect: type user@host</string>
+    <string name="p4k_ks_import_ssh">Import SSH config</string>
+    <string name="p4k_ks_tab_hosts">Go to Hosts</string>
+    <string name="p4k_ks_tab_sessions">Go to Sessions</string>
+    <string name="p4k_ks_tab_snippets">Go to Snippets</string>
+    <string name="p4k_ks_tab_vault">Go to Vault</string>
+    <string name="p4k_ks_settings">Settings</string>
+
+    <!-- Terminal -->
+    <string name="p4k_ks_new_session">New session</string>
+    <string name="p4k_ks_disconnect_session">Disconnect this session</string>
+    <string name="p4k_ks_open_files">Open Files</string>
+    <string name="p4k_ks_open_editor">Open Editor</string>
+    <string name="p4k_ks_snippets">Snippets</string>
+    <string name="p4k_ks_port_forwards">Port forwards</string>
+
+    <!-- Files -->
+    <string name="p4k_ks_filter_folder">Filter this folder</string>
+    <string name="p4k_ks_parent_folder">Go up a folder</string>
+    <string name="p4k_ks_open_item">Open the selected item</string>
+    <string name="p4k_ks_refresh">Refresh</string>
+    <string name="p4k_ks_go_terminal">Go to Terminal</string>
+
+    <!-- Editor -->
+    <string name="p4k_ks_review_save">Review &amp; save</string>
+    <string name="p4k_ks_find_replace">Find and replace</string>
+    <string name="p4k_ks_goto_line">Go to line</string>
+
+    <!-- Editing text (the editor's own keys, listed only) -->
+    <string name="p4k_ks_undo">Undo</string>
+    <string name="p4k_ks_redo">Redo</string>
+    <string name="p4k_ks_indent">Indent</string>
+    <string name="p4k_ks_outdent">Outdent</string>
+    <string name="p4k_ks_line_up">Move line up</string>
+    <string name="p4k_ks_line_down">Move line down</string>
+    <string name="p4k_ks_delete_line">Delete line</string>
+    <string name="p4k_ks_toggle_comment">Comment or uncomment</string>
+
+    <!-- General -->
+    <string name="p4k_ks_close_or_back">Close a sheet or go back</string>
+</resources>

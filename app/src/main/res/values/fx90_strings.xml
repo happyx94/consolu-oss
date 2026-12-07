@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.27 C62-B2 (rev-vc74 NIT-3): the unsaved-files list with exactly two names (UnsavedNames.list's `two`),
+     used by the Disconnect confirm and the editor's Discard / Back-to-Hosts questions. -->
+<resources>
+    <!-- %1$s, %2$s = the two file names, e.g. "a.conf and b.conf" (3+ files use p5e_names_more) -->
+    <string name="fx90_names_two">%1$s and %2$s</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 "Workspace", lane files05 (Nov 14 2026): zh-TW twin of values/p5f_strings.xml (same keys). Terms per
+     WORKSPACE_CONTRACT §6: 在資料夾中尋找 · Git 狀態 · 追蹤日誌 · 以 sudo 讀取 · 標籤 · 專案 · 釘選 / 取消釘選. Separator 「・」. -->
+<resources>
+    <!-- folder ⋮ + pin sheet entries -->
+    <string name="p5f_find_in_folder">在資料夾中尋找</string>
+    <string name="p5f_git_status">Git 狀態</string>
+    <string name="p5f_open_folder">開啟</string>
+    <string name="p5f_label_action">標籤…</string>
+
+    <!-- ★ chips -->
+    <string name="p5f_chip_project_a11y">專案 %1$s，%2$s</string>
+    <string name="p5f_project_options">專案選項</string>
+
+    <!-- pin snack -->
+    <string name="p5f_add_label">加上標籤</string>
+
+    <!-- label dialog -->
+    <string name="p5f_label_title">專案標籤</string>
+    <string name="p5f_label_msg">捷徑上會顯示標籤，而不是資料夾名稱。留空就會再顯示資料夾名稱。</string>
+    <string name="p5f_label_field">標籤</string>
+    <string name="p5f_label_count">%1$d／%2$d 個字</string>
+    <string name="p5f_label_too_long">最多 %1$d 個字，目前有 %2$d 個。</string>
+    <string name="p5f_label_hidden">標籤不能包含控制字元或文字方向字元。</string>
+    <string name="p5f_label_saved">已儲存標籤</string>
+    <string name="p5f_label_removed">已移除標籤</string>
+    <string name="p5f_label_gone">這個資料夾已經取消釘選了。</string>
+
+    <!-- file sheet: Follow log -->
+    <string name="p5f_follow_log">追蹤日誌</string>
+    <string name="p5f_follow_log_sudo">以 sudo 追蹤日誌</string>
+    <string name="p5f_follow_checking">正在確認這個帳號能不能讀取…</string>
+    <string name="p5f_denied_title">這個帳號無法讀取這個日誌</string>
+    <string name="p5f_sudo_msg">只有 root 或其他群組能讀取 %1$s。Consolu 可以改用 sudo -n 追蹤：唯讀，也不會傳送密碼。</string>
+    <string name="p5f_denied_msg">只有 root 或其他群組能讀取 %1$s，而且這個帳號無法使用免密碼的 sudo（sudo -n）。請向管理員要讀取權限（許多伺服器上 adm 群組可以讀取 /var/log），或改用終端機。</string>
+    <string name="p5f_follow_failed">無法開啟日誌：%1$s</string>
+
+    <!-- states -->
+    <string name="p5f_needs_connection">請先連線，工作階段尚未開啟。</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui. Consolu design tokens, LIGHT. Source: the design mocks @media (prefers-color-scheme: light).
+     Deviation: cl_access darkened #B14F00 -> #A64A00 so Access badges stay >= 4.5:1
+     on the light page bg too (mock value measured 4.23 there); cl_ok #08744C -> #07704A (tmux badge on a pressed card 4.49 -> >= 4.5);
+     cl_err #C93030 -> #B42A2A (error title on err_soft over bg 4.16 -> >= 4.5). Dark tokens: values-night/colors.xml. -->
+<resources>
+    <color name="cl_bg">#FFF5F4F0</color>
+    <color name="cl_surface">#FFFFFFFF</color>
+    <color name="cl_surface2">#FFEFEDE8</color>
+    <color name="cl_surface3">#FFE6E3DC</color>
+    <color name="cl_line">#FFE2DED6</color>
+    <color name="cl_text">#FF14171C</color>
+    <color name="cl_muted">#FF555D6A</color>
+    <color name="cl_faint">#FF646C78</color>
+
+    <color name="cl_accent">#FFF4B544</color>
+    <color name="cl_accent_strong">#FFE9A52A</color>
+    <color name="cl_on_accent">#FF1B1305</color>
+    <color name="cl_accent_soft">#24D69114</color>
+    <color name="cl_accent_text">#FF8F5600</color>
+
+    <color name="cl_access">#FFA64A00</color>
+    <color name="cl_access_soft">#21F07814</color>
+    <color name="cl_ok">#FF07704A</color>
+    <color name="cl_ok_soft">#1A08744C</color>
+    <color name="cl_err">#FFB42A2A</color>
+    <color name="cl_err_soft">#1AC93030</color>
+    <color name="cl_info">#FF1F5FBF</color>
+    <color name="cl_info_soft">#1A1F5FBF</color>
+
+    <color name="cl_tile_term">#FF1B2028</color>
+    <color name="cl_tile_ok">#FF3FD49A</color>
+    <color name="cl_tile_accent">#FFF4B544</color>
+    <color name="cl_scrim">#52141008</color>
+    <color name="cl_shadow">#1F281E0A</color>
+    <color name="cl_ripple">#21D69114</color>
+    <color name="cl_ripple_neutral">#14000000</color>
+    <color name="cl_switch_track_off">#FFE6E3DC</color>
+    <color name="cl_switch_ring_off">#FF646C78</color>
+    <color name="cl_switch_thumb_on">#FF1B1305</color>
+    <color name="cl_switch_thumb_off">#FFFFFFFF</color>
+    <color name="cl_snack_bg">#FF232A35</color>
+    <color name="cl_snack_text">#FFE9EDF2</color>
+    <color name="cl_snack_action">#FFF6C15F</color>
+    <color name="cl_seg_on_shadow">#1F000000</color>
+</resources>

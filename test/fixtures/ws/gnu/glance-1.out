@@ -1,0 +1,44 @@
+@@uptime
+1532.96 2286.23
+@@load
+1.28 4.99 5.20 10/721 35317
+@@stat
+cpu  246843 1201 90538 228623 27802 0 6202 8520 0 0
+@@nproc
+4
+@@mem
+MemTotal:        8124900 kB
+MemFree:          309296 kB
+MemAvailable:    1945388 kB
+Buffers:              20 kB
+Cached:          1802344 kB
+SwapTotal:       1048572 kB
+SwapFree:         649360 kB
+@@disk
+Filesystem     1024-blocks     Used Available Capacity Mounted on
+overlay            7864320   165992   7692504       3% /
+tmpfs               524288    12480    511808       3% /tmp
+tmpfs                 4096        0      4096       0% /sys
+tmpfs                 4096        0      4096       0% /dev
+tmpfs               812492        0    812492       0% /dev/shm
+tmpfs              1624980       40   1624940       1% /run
+tmpfs              1624980     9896   1615084       1% /run/credentials
+/dev/vda1        157268972 47342008 109468440      31% /run/state
+tmpfs                 5120        0      5120       0% /run/lock
+/dev/vda1        157268972 47342008 109468440      31% /home/user
+overlay            1624980     9896   1615084       1% /opt/tools
+overlay            1624980     9896   1615084       1% /opt/plugins
+overlay            1624980     9896   1615084       1% /opt/bin
+tmpfs              2097152        0   2097152       0% /var/tmp
+@@rc 0
+@@os
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+@@kernel
+Linux 7.0.0-44-generic
+@@failed
+@@rc 0
+@@docker
+@@na
+@@end

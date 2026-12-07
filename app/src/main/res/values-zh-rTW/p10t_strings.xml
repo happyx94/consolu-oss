@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.0 "Polish"，tools10 lane：尋找 / Git / 日誌 新增字串（與 values/p10t_strings.xml 相同的鍵）。分隔符「・」。 -->
+<resources>
+    <!-- ======================================================== Git：未追蹤的符號連結（sec-0.5 N-1，合約 rev 5） -->
+    <string name="p10t_git_link_t">符號連結</string>
+    <string name="p10t_git_link_b">指向：%1$s</string>
+    <string name="p10t_git_link_none">這台伺服器沒有回報它指向哪裡。</string>
+    <string name="p10t_git_link_note">Consolu 只顯示未追蹤連結指向哪裡，絕不開啟它指向的內容。需要時請從「檔案」開啟目標。</string>
+
+    <!-- ======================================================== Git：衝突檔案（M9） -->
+    <string name="p10t_git_unmerged">尚未合併。請在編輯器中解決衝突，再從終端機暫存這個檔案。</string>
+    <plurals name="p10t_git_conflicts_n">
+        <item quantity="other">此檔案標有 %1$s 處衝突</item>
+    </plurals>
+    <string name="p10t_git_combined">合併差異：每一行同時與合併的兩邊比較。</string>
+    <string name="p10t_git_unmerged_nodiff">Git 沒有顯示這個未合併檔案的文字差異。請在編輯器中開啟查看內容。</string>
+    <string name="p10t_git_open_conflict_a11y">在編輯器中開啟第一處衝突，第 %1$d 行</string>
+
+    <!-- ======================================================== Git：狀態標頭（review-ux-0.5 S5） -->
+    <string name="p10t_git_untracked_hidden">未追蹤的檔案已隱藏（可從「⋮ 更多」顯示）。</string>
+
+    <!-- ======================================================== Git：錯誤（N11）＋重新連線（emu35-N5） -->
+    <string name="p10t_git_said">Git 的訊息：</string>
+    <string name="p10t_git_reconnecting">正在重新連線…終端機重新連上後，清單就會回來。</string>
+
+    <!-- ======================================================== 尋找：無效的規則運算式（N4） -->
+    <string name="p10t_find_said">搜尋工具的訊息：</string>
+
+    <!-- ======================================================== 日誌（emu35-N1） -->
+    <plurals name="p10t_log_st_scrolled">
+        <item quantity="other">已向上捲動・%1$s 行</item>
+    </plurals>
+
+    <!-- ======================================================== 無障礙：展開狀態（P-2：狀態寫在標籤裡） -->
+    <string name="p10t_state_expanded">已展開</string>
+    <string name="p10t_state_collapsed">已收合</string>
+</resources>

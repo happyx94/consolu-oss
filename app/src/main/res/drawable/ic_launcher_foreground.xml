@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui. Consolu launcher foreground: a shell prompt chevron ">" and a cursor "_" in the amber accent (#F4B544),
+     drawn by hand on the 108dp adaptive grid inside the 66dp safe zone (21..87). Deliberately off-centre: the chevron
+     sits a touch low-left, the cursor rests on the chevron's baseline like a real prompt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M36.5,39.5L51,54.5L36.5,69.5"
+        android:fillColor="#00000000" android:strokeColor="#FFF4B544" android:strokeWidth="8.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M58.5,69.5H72"
+        android:fillColor="#00000000" android:strokeColor="#FFF4B544" android:strokeWidth="8.4"
+        android:strokeLineCap="round"/>
+</vector>

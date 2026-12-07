@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.9 fix64 (C42-B): 主機編輯器中，使用者名稱含看不見的文字方向標記時的一鍵修正 (SHIP_REPORT_1.2.8 NIT-2)。與 values/fx64_strings.xml 同一組鍵。 -->
+<resources>
+    <string name="fx64_user_marks_remove">移除隱藏標記</string>
+    <string name="fx64_user_marks_removed">已移除隱藏標記。請確認使用者名稱後再儲存。</string>
+</resources>

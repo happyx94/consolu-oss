@@ -1,0 +1,23 @@
+#!/bin/bash
+# systemctl — Consolu 1.0 test bed, user glance2 only (lane testbed10, Nov 15, 2026). Installed at
+# /usr/local/lib/consolu-tb10/g2bin/systemctl; glance2's PATH puts g2bin first (sshd_config `Match User glance2` → SetEnv PATH, and
+# ~glance2/.bash_profile for terminals). A healthy host: no failed units. Runs nothing, writes nothing, touches no systemd.
+legend=1; failed=0; verb=""
+for a in "$@"; do
+  case $a in
+    --no-legend) legend=0 ;;
+    --failed|--state=failed) failed=1 ;;
+    -*) ;;
+    *) [ -z "$verb" ] && verb=$a ;;
+  esac
+done
+case $verb in
+  ""|list-units)
+    if [ $failed = 1 ]; then
+      [ $legend = 1 ] && printf '  UNIT LOAD ACTIVE SUB DESCRIPTION\n\n0 loaded units listed.\n'
+      exit 0
+    fi ;;
+  is-system-running) echo running; exit 0 ;;
+esac
+echo "systemctl (Consolu test bed, glance2): only 'list-units --failed' and 'is-system-running' are modelled" >&2
+exit 1

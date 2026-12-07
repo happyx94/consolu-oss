@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane editor-save: Review diff colours, dark theme (mock 07 values; marks get their own text
+     colour so marked characters stay >= 4.5:1). Measured: see the design notes. -->
+<resources>
+    <color name="ed_sv_del_bg">#24FF7070</color>
+    <color name="ed_sv_add_bg">#243FD49A</color>
+    <color name="ed_sv_del_fg">#FFFF7070</color>
+    <color name="ed_sv_add_fg">#FF3FD49A</color>
+    <color name="ed_sv_del_mark">#52FF7070</color>
+    <color name="ed_sv_add_mark">#523FD49A</color>
+    <color name="ed_sv_del_mark_fg">#FFFFE3E3</color>
+    <color name="ed_sv_add_mark_fg">#FFDDFBEE</color>
+</resources>

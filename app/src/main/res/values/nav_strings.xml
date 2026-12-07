@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane nav03: the workspace bottom bar (Terminal · Files · Editor) and Recent-files fixes. -->
+<resources>
+    <string name="nav_tab_terminal">Terminal</string>
+    <string name="nav_tab_files">Files</string>
+    <string name="nav_tab_editor">Editor</string>
+    <string name="nav_tab_glance">Glance</string>
+    <!-- 0.5 seam (C10): placeholder body of the skeleton Glance / Find / Git / Logs screens; removed when unused. -->
+    <string name="nav_seam_placeholder">Loading…</string>
+    <string name="nav_just_now">Just now</string>
+    <string name="nav_rc_browse">Browse files</string>
+    <string name="nav_leave_body">Your changes to %1$s haven\'t been saved. Going back to Hosts closes the editor.</string>
+</resources>

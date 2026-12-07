@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane files10 (Consolu 1.0 "Polish", Nov 15 2026): zh-TW twin of values/p10f_strings.xml (same keys). -->
+<resources>
+    <string name="p10f_this_server">這台伺服器</string>
+    <string name="p10f_selected_of">已選取 %1$d 個，共 %2$d 個</string>
+    <string name="p10f_open_new_tab">在新分頁開啟</string>
+    <string name="p10f_name_unchanged">名稱未變更</string>
+</resources>

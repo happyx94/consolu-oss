@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.6 fix59 (C39): connect-error cards that match their cause. Same keys as values-zh-rTW/fx59_strings.xml. -->
+<resources>
+    <string name="fx59_err_tls_drop_t">Secure connection interrupted</string>
+    <string name="fx59_err_tls_drop_b">The secure link to %1$s broke off while it was being set up. That’s usually a brief network drop. Try again.</string>
+    <string name="fx59_test_tls_drop_b">The secure link to %1$s broke off while it was being set up. That’s usually a brief network drop. Test again.</string>
+    <string name="fx59_errd_tls_drop">The secure (TLS) handshake with the Access hostname was cut off before it finished.</string>
+    <string name="fx59_err_proxy_b">This network’s proxy refused the connection. Try again, or use another network.</string>
+</resources>

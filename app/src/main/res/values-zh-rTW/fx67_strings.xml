@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.11 fix67 (C44-C, rev-vc58 SHOULD-1)：不會顯示。App 資源目前實際解析成的語言，供畫面以外的程式碼（金鑰匯入錯誤）
+     與介面使用同一種語言。必須維持 "zh-TW"（values/fx67_strings.xml 為 "en"）。 -->
+<resources>
+    <string name="fx67_text_lang">zh-TW</string>
+</resources>

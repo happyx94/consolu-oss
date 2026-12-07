@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 "Workspace", lane tabs05: editor tabs (WORKSPACE_CONTRACT W-10 / §5) + editor UX R4 / D-2. EN; zh-TW in
+     values-zh-rTW/p5e_strings.xml (same keys). -->
+<resources>
+    <!-- tab strip (TalkBack: "nginx.conf, modified, tab 2 of 3") -->
+    <string name="p5e_tab_cd">%1$s, tab %2$d of %3$d</string>
+    <string name="p5e_tab_cd_dirty">%1$s, modified, tab %2$d of %3$d</string>
+    <string name="p5e_tab_close">Close %1$s</string>
+    <string name="p5e_tab_show">Show this tab</string>
+    <string name="p5e_tab_options">Tab options</string>
+    <string name="p5e_tab_close_others">Close others</string>
+    <string name="p5e_tab_close_saved">Close saved</string>
+    <!-- a 9th file closed the least recently used tab without unsaved changes -->
+    <string name="p5e_tab_closed_lru">Closed %1$s (saved)</string>
+    <!-- a 9th file while all 8 tabs have unsaved changes: %1$s = the least recently used tab, %2$s = the file to open -->
+    <string name="p5e_tabs_full_title">All %1$d tabs have unsaved changes</string>
+    <string name="p5e_tabs_full_body">Save or close a tab to open %2$s, or discard the changes to %1$s.</string>
+    <string name="p5e_tabs_text_full">Too much text is open (8 MiB in all). Close a tab to open %1$s.</string>
+    <!-- leaving with unsaved changes in 2 or more tabs: %1$d = how many, %2$s = the first names -->
+    <plurals name="p5e_leave_tabs">
+        <item quantity="one">%1$d file has unsaved changes: %2$s.</item>
+        <item quantity="other">%1$d files have unsaved changes: %2$s.</item>
+    </plurals>
+    <plurals name="p5e_leave_tabs_hosts">
+        <item quantity="one">%1$d file has unsaved changes: %2$s. Going back to Hosts closes the editor.</item>
+        <item quantity="other">%1$d files have unsaved changes: %2$s. Going back to Hosts closes the editor.</item>
+    </plurals>
+    <string name="p5e_names_sep">", "</string>
+    <string name="p5e_names_more">%1$s and %2$d more</string>
+    <!-- R4: Go to line left the keyboard down (one time) -->
+    <string name="p5e_goto_hint">Tap the text to type</string>
+    <!-- D-2: the find bar's flags (Aa · .* · ab) while their row has no room -->
+    <string name="p5e_find_options">Search options</string>
+</resources>

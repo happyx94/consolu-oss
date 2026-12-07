@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5「工作區」，lane tabs05：編輯器分頁（WORKSPACE_CONTRACT W-10 / §5）與編輯器 UX R4 / D-2。與 values/p5e_strings.xml 同一組 key。 -->
+<resources>
+    <string name="p5e_tab_cd">%1$s，第 %2$d 個分頁，共 %3$d 個</string>
+    <string name="p5e_tab_cd_dirty">%1$s，已修改，第 %2$d 個分頁，共 %3$d 個</string>
+    <string name="p5e_tab_close">關閉 %1$s</string>
+    <string name="p5e_tab_show">顯示這個分頁</string>
+    <string name="p5e_tab_options">分頁選項</string>
+    <string name="p5e_tab_close_others">關閉其他分頁</string>
+    <string name="p5e_tab_close_saved">關閉已儲存的分頁</string>
+    <string name="p5e_tab_closed_lru">已關閉 %1$s（已儲存）</string>
+    <string name="p5e_tabs_full_title">%1$d 個分頁都有未儲存的變更</string>
+    <string name="p5e_tabs_full_body">請先儲存或關閉一個分頁再開啟 %2$s，或捨棄 %1$s 的變更。</string>
+    <string name="p5e_tabs_text_full">開啟的文字太多（合計 8 MiB）。請關閉一個分頁再開啟 %1$s。</string>
+    <plurals name="p5e_leave_tabs">
+        <item quantity="other">%1$d 個檔案有未儲存的變更：%2$s。</item>
+    </plurals>
+    <plurals name="p5e_leave_tabs_hosts">
+        <item quantity="other">%1$d 個檔案有未儲存的變更：%2$s。回到「主機」會關閉編輯器。</item>
+    </plurals>
+    <string name="p5e_names_sep">、</string>
+    <string name="p5e_names_more">%1$s 及另外 %2$d 個</string>
+    <string name="p5e_goto_hint">點一下文字即可輸入</string>
+    <string name="p5e_find_options">搜尋選項</string>
+</resources>

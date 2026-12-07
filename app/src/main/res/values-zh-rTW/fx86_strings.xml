@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.23 C57-B (fix86)：以 root 身分瀏覽（等待中的提示、沒有回應的列）、檢查變更的計數、刪除整行（scope i）。 -->
+<resources>
+    <string name="fl_lost_title_root">正在重新連線到 %1$s…連上後會以 root 身分開啟。</string>
+    <string name="fl_root_no_answer">伺服器沒有回應 sudo 檢查。點一下再試一次。</string>
+    <string name="ed_changes_lines">%1$s（%2$s）</string>
+    <plurals name="ed_changed_lines">
+        <item quantity="other">%d 行</item>
+    </plurals>
+    <string name="ed_del_lines">刪除整行</string>
+    <plurals name="ed_deleted_lines">
+        <item quantity="other">已刪除 %d 行</item>
+    </plurals>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- lane app-core. No cleartext HTTP anywhere (Access sign-in pages, WebSocket upgrade = TLS only); system CAs
+     only, no user-added CAs. Raw SSH over TCP is its own encrypted protocol and is not governed by this file. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

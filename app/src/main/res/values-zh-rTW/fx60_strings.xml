@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.7 fix60 (C40): 測試路線列的代理伺服器拒絕連線文字 (rev-vc53b NIT-C)。與 values/fx60_strings.xml 同一組鍵。 -->
+<resources>
+    <string name="fx60_test_proxy_b">這個網路的代理伺服器拒絕連線。請再測一次，或換個網路。</string>
+</resources>

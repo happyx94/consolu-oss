@@ -1,0 +1,5 @@
+nobody:x:65534:65534:nobody:/:/sbin/nologin
+hopper:x:1000:101::/home/hopper:/bin/sh
+hoppw:x:1001:102::/home/hoppw:/bin/sh
+hopfish:x:1002:103::/home/hopfish:/usr/bin/fish
+hopzsh:x:1003:104::/home/hopzsh:/bin/zsh

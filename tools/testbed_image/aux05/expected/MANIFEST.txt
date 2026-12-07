@@ -1,0 +1,475 @@
+d 755 consolu:consolu .
+f 644 consolu:consolu 409 58a220ecbdd0e20315ce66764c62f50bddcc8417a52a114f9dd84b0ebf0ba03e ./README.txt
+d 755 consolu:consolu ./findme
+f 644 consolu:consolu 19 04960c4f4be9dc72785fd716425809cd1574ab6867cbfcaee2152f705e4816b6 ./findme/.dotfile.txt
+f 644 consolu:consolu 15 b65a3e077828b8d101559e6a5429d4a731398333d3c403e5c36fdc6c233e11a8 ./findme/.gitignore
+d 755 consolu:consolu ./findme/.hidden
+f 644 consolu:consolu 24 194861c00598c85a50f15c3d5fe6d20b63f41e2709ccafbe90705aaf6b72dc57 ./findme/.hidden/hidden.conf
+d 755 consolu:consolu ./findme/binary
+f 644 consolu:consolu 294 f67a1f22609ea4d60c032a8b43efd29e95d6c79249612380fbe96d5cf760550c ./findme/binary/blob.bin
+f 644 consolu:consolu 322 e446febf9d7b9ac303c27b3c3f8c25feaad5725ed62b773a9e9aeea35502299c ./findme/binary/match-then-nul.bin
+d 755 consolu:consolu ./findme/cap
+f 644 consolu:consolu 6892 9ab32bd0efd553c1d23f79f64581abacfbce39c24f1fec1766181b20b0fb5b26 ./findme/cap/cap-01.txt
+f 644 consolu:consolu 6892 8f7b4a4a4bdd36e1ce49c2487e47e84b76eb8072093b4e770a29fd694e4855af ./findme/cap/cap-02.txt
+f 644 consolu:consolu 6892 e615c72806d4a16b77d442a51ba890ca3c7ed3377ca46462f227beba27c53c95 ./findme/cap/cap-03.txt
+f 644 consolu:consolu 6892 929448abaff511887cf0db0aaa10c8862ecbb6c4783dde469f6fd63e3038b10c ./findme/cap/cap-04.txt
+f 644 consolu:consolu 6892 ebee4ecf4eeb8c6a56387f5b7037952d4abed32006b07f99929cb4e2fdf879f9 ./findme/cap/cap-05.txt
+f 644 consolu:consolu 6892 b495c707c0776f8329de3555b08af96e199fce0bfe48a8f522687dd16ab34aca ./findme/cap/cap-06.txt
+f 644 consolu:consolu 6892 6f765bb6c418cd74341fbc90e61e05d67d2411ab29f04d6cc6e9480af827a531 ./findme/cap/cap-07.txt
+f 644 consolu:consolu 6892 640fbbbda70151a19d1cfacf92d30f55cc7dc0e4915738ce00aeea7579508c27 ./findme/cap/cap-08.txt
+f 644 consolu:consolu 6892 45fe3713b56bf570befd200238901ac240d779f3878d3774581b00dabce342f6 ./findme/cap/cap-09.txt
+f 644 consolu:consolu 7142 82d87f44b9e7bfe104ba13270d7befa8e00ec4e2d0e811746413ea3a820d1ed4 ./findme/cap/cap-10.txt
+f 644 consolu:consolu 7142 17be47bfb24343b4d086fbe2875d5213ba5c33ec4084e89e08d2acf337390b57 ./findme/cap/cap-11.txt
+f 644 consolu:consolu 7142 bc3cf71ce066385f27c262b03d5ce777536a5204ebde25b86fac82ac676f2100 ./findme/cap/cap-12.txt
+d 755 consolu:consolu ./findme/crlf
+f 644 consolu:consolu 53 d1a15a54c3606388946b7d400631e4dfd3d9f4a88134e71d50cbf578502976d0 ./findme/crlf/crlf.txt
+d 755 consolu:consolu ./findme/dir with spaces
+f 644 consolu:consolu 42 335e9eed120439455fe981dd6ef285334ce01a838206013f959232f4606b3489 ./findme/dir with spaces/file:colon.txt
+d 755 consolu:consolu ./findme/i18n
+f 644 consolu:consolu 96 3d276a04acb675fe7be2f855d1272d0acc6bc003ce158d5aaac0b763be106f9d ./findme/i18n/中文.txt
+f 644 consolu:consolu 46 73b991840925b4d8e071232d79b6f46c28f16d3f59c02aae0e4b2acfd3b87d2b ./findme/i18n/混合 name.md
+d 755 consolu:consolu ./findme/ignored
+f 644 consolu:consolu 31 7b0b3549d2bb178619b9b08022e2f3f1ab97cb6ed8b6880cb628fba9b54d60bf ./findme/ignored/ignored-1.txt
+f 644 consolu:consolu 31 12858b769675efc4fdd5ff09b1baff7c5f55328b21bbcae1012162e2f7d46fe5 ./findme/ignored/ignored-2.txt
+f 644 consolu:consolu 31 ace6a7b7c1545f43db5a02971871aff90914992bdb7a4924043f7501ab645544 ./findme/ignored/ignored-3.txt
+l 777 consolu:consolu ./findme/link-to-src.txt -> src/mod-00/file-00.txt
+d 755 consolu:consolu ./findme/long
+f 644 consolu:consolu 50076 16de04b7d2420ac915780fafa687692867f67a6600bb8fd51dacc1756969060e ./findme/long/long-line.txt
+d 755 consolu:consolu ./findme/many
+f 644 consolu:consolu 10392 178d0e2c30c6c1275c0954584f91b0d7d2ca632ffcdd0aaed012ec6bb9926989 ./findme/many/many-matches.txt
+d 755 consolu:consolu ./findme/odd
+f 644 consolu:consolu 47 283efcec500334da6946a9d2f13e01d88d9dd817ff98628a848df26bbb760943 ./findme/odd/-dash.txt
+f 644 consolu:consolu 32 e052b2b6183c4ba6cdb30bb181e610caf01c1435be77993012287e64e9ac334a ./findme/odd/latin1-�.txt
+f 644 consolu:consolu 33 9532e18800bbf1cc965341ff496555e610d13b6c8ad2bf092c890d1df7e5a4ea ./findme/odd/tab	name.txt
+d 755 consolu:consolu ./findme/regex
+f 644 consolu:consolu 262 acfe772f525da9e4f3e5a30cf87fa178cdea7f2e33059c6ef30b1311eec2e406 ./findme/regex/meta.txt
+f 644 consolu:consolu 32 bf28d96c87ac5a995448412a10667461d6fd6a73a3fd28e74bebf92b48f92c3e ./findme/scratch.tmp
+d 755 consolu:consolu ./findme/src
+d 755 consolu:consolu ./findme/src/mod-00
+f 644 consolu:consolu 534 9751d90682f5bc388062ff3acf61f0ec509b1ddc17eaf55d629374ecdab01496 ./findme/src/mod-00/file-00.txt
+f 644 consolu:consolu 577 7f47a20dcb61508b7239ff936cf5eb5cbcac323cf9f7511337456faeb8d85dc6 ./findme/src/mod-00/file-01.conf
+f 644 consolu:consolu 616 2e3a22c3ce9b740fdde68916126d8a22b6d20f020bab929b1759f22b35ca25af ./findme/src/mod-00/file-02.py
+f 644 consolu:consolu 656 39ede1bfdd28bfbd570fd3e70ff85883016fef1214699c790ff9e0eec9add01b ./findme/src/mod-00/file-03.md
+f 644 consolu:consolu 691 e3bcc8d627f0a7faf1c564479645d8b1c51376209d238f7a74ac01352fa09e48 ./findme/src/mod-00/file-04.yml
+f 644 consolu:consolu 726 3c6db0a595225f2c8e44e09ac3491f0f6c634ed079bb412f3339731e59e378da ./findme/src/mod-00/file-05.txt
+f 644 consolu:consolu 761 c992aa1017118de8223e48f08591fdae5254283ebc0698f9dfcbdb12caed43f1 ./findme/src/mod-00/file-06.conf
+f 644 consolu:consolu 799 43720fc42b7a2991753875fa1dd653838edc361843660d6001cef140df42b2e9 ./findme/src/mod-00/file-07.py
+f 644 consolu:consolu 831 f00df4fe2ee557920139e9a1cb1f981c39678838459c097a944a1b1470cc36af ./findme/src/mod-00/file-08.md
+f 644 consolu:consolu 551 10bbff06c3abaa26132ba0de0e00fd0e737f8157da3618e09aed0e7a84a5928f ./findme/src/mod-00/file-09.yml
+f 644 consolu:consolu 603 2fbb81417249de144d0c647522a50c48790d50c237e95e387d5c0b9b5e2829d8 ./findme/src/mod-00/file-10.txt
+f 644 consolu:consolu 631 3a6f61eb511770e0ba743d36f6d55e667b5375f16a7735891f236e72b530d246 ./findme/src/mod-00/file-11.conf
+f 644 consolu:consolu 675 657d81ffae64f7997d8b42cdd61752e7f469750609b16ebe585911a7dca60bef ./findme/src/mod-00/file-12.py
+f 644 consolu:consolu 699 6ab2ddfa415c3f4228492aa824aca7969a09cb4dc3f379347016b5f312c7ebb8 ./findme/src/mod-00/file-13.md
+f 644 consolu:consolu 750 a3ca8d11ff452da89c396f2bceff322eec2af72fa7e8ca6e302d057286ea511e ./findme/src/mod-00/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-01
+f 644 consolu:consolu 783 0edca4174261625c78eb1e34c58169a9cee2a768499643e37c7b25229b8c1766 ./findme/src/mod-01/file-00.txt
+f 644 consolu:consolu 819 5fa838633daad4a14f383271ef9da80bd13c6ece3e58347d378fa3e44af8735e ./findme/src/mod-01/file-01.conf
+f 644 consolu:consolu 858 2716a667d796514ac38ef7909c48950f2319343c3b1e7d6b53843e3862f0e5ec ./findme/src/mod-01/file-02.py
+f 644 consolu:consolu 567 451cbb5a175bfec6dc9eeacaa7ff682430d5c476444ef4178f6a3df7b291155e ./findme/src/mod-01/file-03.md
+f 644 consolu:consolu 609 40f82222fbff7fe5932175ab789fd0843922e6c1d349f754da3c17d2b5da6324 ./findme/src/mod-01/file-04.yml
+f 644 consolu:consolu 639 fa4301d55928aaa1ac8e17a0276a23fd070a7601323cbc3ef9a1e06a1e21e0d5 ./findme/src/mod-01/file-05.txt
+f 644 consolu:consolu 679 fc730fa8f7e95e7bf3293b8d4568c624e241cdc21ad8d844924551a3a79c6c24 ./findme/src/mod-01/file-06.conf
+f 644 consolu:consolu 703 7ec9e50ec391dd5c723c23ad9a1cefe9fe52f55430406281c0ecb903a03d7fca ./findme/src/mod-01/file-07.py
+f 644 consolu:consolu 747 eb0b74b3983ffeac3dae7c88545bf6696c15c35413ce4a19169e0edae3beb54c ./findme/src/mod-01/file-08.md
+f 644 consolu:consolu 783 fc7db6d475929f83828d1aacd132b2da983ed1b8289f56562fb69977238dc94a ./findme/src/mod-01/file-09.yml
+f 644 consolu:consolu 819 6916404e80b2b6bdb8dabef3e1b8f479523e3776212edb9c738942e3115d2210 ./findme/src/mod-01/file-10.txt
+f 644 consolu:consolu 843 c84f0564326102fe498443ffbe20e964f95b86db7a869849b17ee400d0a329c7 ./findme/src/mod-01/file-11.conf
+f 644 consolu:consolu 567 c672a06e6fb5a32c1f4992adda0722e4bb4033cd1305ea882bd3f64d788535ad ./findme/src/mod-01/file-12.py
+f 644 consolu:consolu 606 09dedc033ae41c17448a1ef86f1c37035364bbc60757530821b571b802fba910 ./findme/src/mod-01/file-13.md
+f 644 consolu:consolu 632 83137d071332185497d25d2f95e2c36da239f5f5badbdb5dcfcb2e05e5b79b53 ./findme/src/mod-01/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-02
+f 644 consolu:consolu 664 e6901070a4ffb6ced11a156edfe5561152130ca3453e6f76edbf9427e1890c5a ./findme/src/mod-02/file-00.txt
+f 644 consolu:consolu 696 c6e419e8724d2c170aa391f45e51b030e63974d1b4a6d179da9be19de803e6ab ./findme/src/mod-02/file-01.conf
+f 644 consolu:consolu 731 90bd82f9566558541232e2050d5792e506b00e4dc0b8fa87059eda5637cb3718 ./findme/src/mod-02/file-02.py
+f 644 consolu:consolu 766 ab3743ca310948ece112acbf08aed2d2a775070dca249530089f4878a8d3bc3d ./findme/src/mod-02/file-03.md
+f 644 consolu:consolu 817 867193cc45f323a7dd5317e02578b18846247245cc08e82ea2a835424f7cd23c ./findme/src/mod-02/file-04.yml
+f 644 consolu:consolu 857 167955958bbef5fa23a25566c33b8b66eec403690b57d49a5e72362c4c767420 ./findme/src/mod-02/file-05.txt
+f 644 consolu:consolu 567 614074cda8ec1a78f9595176b0ec151d9ef89a3cc0257590ef71226b9738e862 ./findme/src/mod-02/file-06.conf
+f 644 consolu:consolu 603 483df85d7a4db116034df0c72499312fc9be1ce5fefacece23c6456d3801f62f ./findme/src/mod-02/file-07.py
+f 644 consolu:consolu 645 9b42b51f508e64f0b294587ca79812023dc4a4f8f999ee407e297c4d43892f53 ./findme/src/mod-02/file-08.md
+f 644 consolu:consolu 663 98e07edeeba6d42f0596880af70c6ff972e7ebf7474812514292a15c407ebd2d ./findme/src/mod-02/file-09.yml
+f 644 consolu:consolu 711 41d94c5fdf3293ac61832b315625d6adc18b2e93a57cd8fc5b3c087d400b56e0 ./findme/src/mod-02/file-10.txt
+f 644 consolu:consolu 747 5c33a638242f4337cdf92b27e6a494ca885f0e5edc8c9d95f4cf881539c7f5aa ./findme/src/mod-02/file-11.conf
+f 644 consolu:consolu 787 38d63ba972d2e5b922a3013ed93f6ee76d800c7f6ddce2c2ae69b1099a4a21aa ./findme/src/mod-02/file-12.py
+f 644 consolu:consolu 819 e8ec17979b02d17535a0dcb01a7de5e7913ee5723ff7feac3dab43f8773d19b2 ./findme/src/mod-02/file-13.md
+f 644 consolu:consolu 847 d0ae9c58f5fc1870f13f3b8c63830a26eb6eb0bd99dc1b00fe22bfc5133637cc ./findme/src/mod-02/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-03
+f 644 consolu:consolu 567 452f6f550820cb619041165ab96845e87649d8a83850fe97b6e8826bed224ed7 ./findme/src/mod-03/file-00.txt
+f 644 consolu:consolu 603 5fc5b426e0deb966197a3995b6058a8032c89a755a5608afe3999f044ce708d9 ./findme/src/mod-03/file-01.conf
+f 644 consolu:consolu 639 29b8fa284a4c69d703d44119d58edc8252e82dd76bbbe3234da7b61407f87423 ./findme/src/mod-03/file-02.py
+f 644 consolu:consolu 675 b79216947a0dabc8d5d10ae62515a304e4cf516972dffc3fcd52dc50cf46a9fc ./findme/src/mod-03/file-03.md
+f 644 consolu:consolu 714 c7175e87bf4c1e9287ccffa112fc001e4d95c2f278aed679d47c09885628a7cf ./findme/src/mod-03/file-04.yml
+f 644 consolu:consolu 747 cfae3e443d44446b6dc0ce4a02053050068e6ae3db491d05ad519671ff695685 ./findme/src/mod-03/file-05.txt
+f 644 consolu:consolu 786 1b6aaa1e7d10f84c9e63bb17745074ca92b99c620017fa9132af5ed03bb17349 ./findme/src/mod-03/file-06.conf
+f 644 consolu:consolu 807 1a8a3b913d58c73f20eff0298168700de2cfd36ebb32eb66d542fc4242d15518 ./findme/src/mod-03/file-07.py
+f 644 consolu:consolu 855 978b8da228f6a9d0857c561c4bd63dc53e034bc77f130eb4c1c70fa622352457 ./findme/src/mod-03/file-08.md
+f 644 consolu:consolu 567 f0dabd20a747d9ad6b075d06c7127a4771c82fa959e45b438d1c563790a894b0 ./findme/src/mod-03/file-09.yml
+f 644 consolu:consolu 595 05d4eb4f57c49439e0e167012ea016c9474c454cc694fbe396bface0e27045d3 ./findme/src/mod-03/file-10.txt
+f 644 consolu:consolu 642 e79319fbfd231867b95efbf04c986f91c2668ef525d97329e891703d527d1365 ./findme/src/mod-03/file-11.conf
+f 644 consolu:consolu 681 9ce4290f4839b5016b6480338610d562f958141304bd83c7e022093e66cf2f57 ./findme/src/mod-03/file-12.py
+f 644 consolu:consolu 711 0986d9669c4722144bf856c058ee4a6591337e4bdf8325d79dacbdcb6fb88189 ./findme/src/mod-03/file-13.md
+f 644 consolu:consolu 747 74ba28a79430e3c9f65af6e6d61df3f27b3117911785a7d375e57c6b9641dda4 ./findme/src/mod-03/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-04
+f 644 consolu:consolu 779 9706669ecd2f15212f157e52e7662819902e5c320b5da449367b5087c7e00270 ./findme/src/mod-04/file-00.txt
+f 644 consolu:consolu 808 2c9e816a368b054775545a175f00d7aa9a98e186d2d8efcbb31ea2af41bf2b87 ./findme/src/mod-04/file-01.conf
+f 644 consolu:consolu 840 ef632d1f99ea473abce06301fd929c5d0ba0ac970b9f9738c5e6a65547ddd791 ./findme/src/mod-04/file-02.py
+f 644 consolu:consolu 559 d455a62438e75960274e8f084b8f3d645dc0434f9f538c49ce5bb957cbd09eda ./findme/src/mod-04/file-03.md
+f 644 consolu:consolu 588 054d2215a438f83384f04f36a04033293b1bcb61780212c4b1532eeffcafbf45 ./findme/src/mod-04/file-04.yml
+f 644 consolu:consolu 617 3c7cb966e586d8d8e3822335b3b9073a066c60b275f9c2aa1122895f66e28608 ./findme/src/mod-04/file-05.txt
+f 644 consolu:consolu 662 05d921d5543be8ff6b4e51a5854bac3f1343b0e48402f55e20057d1ee77eb005 ./findme/src/mod-04/file-06.conf
+f 644 consolu:consolu 709 d08fbc3a72909bb9736ab9d88a943f9d308418cc5eb638dc07f8348508707c5f ./findme/src/mod-04/file-07.py
+f 644 consolu:consolu 750 5d9ba03dd71f6424bc3a945b5a0ddaa0b7f583d75718c775a8fae9c1168eaac8 ./findme/src/mod-04/file-08.md
+f 644 consolu:consolu 783 d9101d2e2b50778a3758fb1eda2e06635d0ac2ef429b59f599ede8846fd0471e ./findme/src/mod-04/file-09.yml
+f 644 consolu:consolu 823 c2acf81b2e6343a7a498df68e7dd869c3a96a36320c9b70b94a0faf39539f5f9 ./findme/src/mod-04/file-10.txt
+f 644 consolu:consolu 855 a8e71dc9d606d957d058f08b9fb0bdd024ba273ee349e932e8a3f2552c40e32d ./findme/src/mod-04/file-11.conf
+f 644 consolu:consolu 567 e0c507090e670be1e4ee57d1e4337e398b795f0bf40564ae4e51ac5db1190c3c ./findme/src/mod-04/file-12.py
+f 644 consolu:consolu 603 e05001458cc13455b6586fe957eb31ba4917dc8a3ecca4383d413288e7ef75a2 ./findme/src/mod-04/file-13.md
+f 644 consolu:consolu 639 9d5815e44e54459728ea0790225d6e12f10292dfc9f5df886036e1914b62d60f ./findme/src/mod-04/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-05
+f 644 consolu:consolu 675 7ec6a6e5d0e344fc8bd04d5d3cdc48b38342c04b08cedcdab778dee21a85f88a ./findme/src/mod-05/file-00.txt
+f 644 consolu:consolu 717 e117fad8a214ff11a0b94df0449d4a1431a7b5bd7ca1d93d67eb891a4255cc8a ./findme/src/mod-05/file-01.conf
+f 644 consolu:consolu 742 73d8db1fb1a3f233d75a1d9995ed52722f7e3dd19834a8cd5160d9c2dc683635 ./findme/src/mod-05/file-02.py
+f 644 consolu:consolu 771 7d947dc2e6200989077d936064e0bea2f326b2ad684f153ff1bd3458c22837cd ./findme/src/mod-05/file-03.md
+f 644 consolu:consolu 819 451d5547caad90375f5770131200e3589f7305a7353ca433394d3b9d209a4414 ./findme/src/mod-05/file-04.yml
+f 644 consolu:consolu 855 877fa042e44dbf589841430b23e553538d2690f1944ee335b01ead99f7c5187d ./findme/src/mod-05/file-05.txt
+f 644 consolu:consolu 567 28ee0ae1a104b3a7db633135dffc3919a04b1e5d78f1d8e308a6f78d4c9c6a0f ./findme/src/mod-05/file-06.conf
+f 644 consolu:consolu 603 c09c153cd5704d830f923006dc1e63e1cd6f37e20f1becec5f654a87e3a2c87f ./findme/src/mod-05/file-07.py
+f 644 consolu:consolu 639 0e9334bc14d8b4b56ac5a775fd2b7c897da3419674dbf75da327f55e4d8fdf27 ./findme/src/mod-05/file-08.md
+f 644 consolu:consolu 678 94c3f934828f4d4ebce4a4b674f24a5d4729c4dac41c7ce11c0bfe5f73605ec3 ./findme/src/mod-05/file-09.yml
+f 644 consolu:consolu 714 ffd18f89b18bdba08ea3af2acd3c64ba868244024692584de2b16b86a9923487 ./findme/src/mod-05/file-10.txt
+f 644 consolu:consolu 747 f3a373e0b19348537f4e366279201a89e8073f932fc3b1a647bff86c8694b96c ./findme/src/mod-05/file-11.conf
+f 644 consolu:consolu 783 6a454765f02cc95f3150be33a84f8cfd9ace8460ebef90d455237d44c4920ac8 ./findme/src/mod-05/file-12.py
+f 644 consolu:consolu 811 a387a8ed534b42963e4b0bf95b244047673cdcaffef318d0d011c3011e39db45 ./findme/src/mod-05/file-13.md
+f 644 consolu:consolu 855 1f1bf211e4beeaed1b300a89eac45d8515e437841de18f6f202cba2ae09af45f ./findme/src/mod-05/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-06
+f 644 consolu:consolu 567 5a40655b763386382eb66e5a257c078c515731183eb4e7ccf302415afed9e1b4 ./findme/src/mod-06/file-00.txt
+f 644 consolu:consolu 595 2e8f3eb9d3139d251fae446bad49e956a9f2768669014d02dd4c895886e5f46e ./findme/src/mod-06/file-01.conf
+f 644 consolu:consolu 639 ceeab91e164192bca7da822aa6ed3097c7bdf77e11f4b5f8dc8388d31a129c46 ./findme/src/mod-06/file-02.py
+f 644 consolu:consolu 670 2d3c2c83284bfcc18f0ab407657178444b55f7ae2ba704ea677c09c6a9c98bdb ./findme/src/mod-06/file-03.md
+f 644 consolu:consolu 699 81e80e405daf55c75626ffb1b8de148c560fc2b373aea393eb18b75e9045a5da ./findme/src/mod-06/file-04.yml
+f 644 consolu:consolu 738 a5a764877d705a0b18fa97e4f23a76617cde86b4ab403c1ca1bfd61163254cba ./findme/src/mod-06/file-05.txt
+f 644 consolu:consolu 768 63fe5c0763caf3a0269147580b45fe5ba162f6108607885ee8741fd0df801fe7 ./findme/src/mod-06/file-06.conf
+f 644 consolu:consolu 808 cca44da5287404b3bfceaf1e2379993130a7ec899d9b2f7d5af5803296f771a3 ./findme/src/mod-06/file-07.py
+f 644 consolu:consolu 851 2a8e390fe46b39d5f995634e489cc3cdf6d89cf023e760fb8075588826d0170c ./findme/src/mod-06/file-08.md
+f 644 consolu:consolu 557 3cd3a16a83e2a2d36595c60af4d9607d4781a58fa48cce3c56167b78601af7ed ./findme/src/mod-06/file-09.yml
+f 644 consolu:consolu 620 7653e0c78a82cb0ccaed0a9b6c66e6c908f18c4709bf4c86511e3d39f71d4ff2 ./findme/src/mod-06/file-10.txt
+f 644 consolu:consolu 657 6a8aa09a0a1f2e1fb82721823260afe5bf9aa42679e2380f05e6f8375deadf92 ./findme/src/mod-06/file-11.conf
+f 644 consolu:consolu 697 41705be5ec16fedc9bdd057b60494924ba15cb0a695f8e4d5e90e840530156d4 ./findme/src/mod-06/file-12.py
+f 644 consolu:consolu 731 129a2c66371733f552f41541fc397ebf7e17773c99ac2c2df86ce7ccc4031861 ./findme/src/mod-06/file-13.md
+f 644 consolu:consolu 756 2f3cff489f24fbf2076ab79fc5825fedf379d9a95ae0ff85475c6da33380f0d1 ./findme/src/mod-06/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-07
+f 644 consolu:consolu 808 c2813ee67328bc768f26d2e8c463f788f7924a1c91817c62448e8b6597d16126 ./findme/src/mod-07/file-00.txt
+f 644 consolu:consolu 842 8b9f349239c78082de7add1bb456c8caa0fc090ec2c9feaadc7db9fef9a0f550 ./findme/src/mod-07/file-01.conf
+f 644 consolu:consolu 879 f341dd73f35da10e2b9ad827b8f42e041858954bc0e690e4d467de1895ed057f ./findme/src/mod-07/file-02.py
+f 644 consolu:consolu 583 892a4957a543001d23b8b39c5fcf0fbd5a35b4f0646a64fab70d4e86a6365639 ./findme/src/mod-07/file-03.md
+f 644 consolu:consolu 620 3f06ab9fa76473bea60741af4d5fe81bd4bdd6acc471f8156e0f007c83b29189 ./findme/src/mod-07/file-04.yml
+f 644 consolu:consolu 649 451998850460977621de6b4b6464bdf3dc700144a4a3ed6c508cf5fccd406cdc ./findme/src/mod-07/file-05.txt
+f 644 consolu:consolu 694 e01b79dbdc5ca171fbc287eb5354859a38825fac9e1689e94c63471b65b0d492 ./findme/src/mod-07/file-06.conf
+f 644 consolu:consolu 735 a8d55f101650cd42095898c0571bb537ca6ea70af9e339c82de51d4259c3c560 ./findme/src/mod-07/file-07.py
+f 644 consolu:consolu 768 b506a711ae3384d450785d3dbc5e8ac50b8f9d79d85a28df740d005001f65eaf ./findme/src/mod-07/file-08.md
+f 644 consolu:consolu 811 aeeed895a58e69ffc83188be1dfb79e5f565322ce45e7afc292376851d8dd561 ./findme/src/mod-07/file-09.yml
+f 644 consolu:consolu 842 29725de1bd5ea5702913548497b0c4fdcd7eeb011ec632f4fce381bc07fb27d3 ./findme/src/mod-07/file-10.txt
+f 644 consolu:consolu 879 78f446db1fdaee0da70f4a10a31c2950af2fcc104b4311a131d027b56f195f29 ./findme/src/mod-07/file-11.conf
+f 644 consolu:consolu 571 87d7846956f4e4cf665ba003be22a8625458b2c0d81464cb74db84f5464a80b2 ./findme/src/mod-07/file-12.py
+f 644 consolu:consolu 620 bea76ba75475a764b3f0c0a1ced7a1f335a30c23152601553369062cfaf57900 ./findme/src/mod-07/file-13.md
+f 644 consolu:consolu 663 85cac32a3bbfcb2f2f3c2065aa84bb70800d00ec643e4c9f126cf01b6877e416 ./findme/src/mod-07/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-08
+f 644 consolu:consolu 694 b57b177f320d2ed13c1cec472d83910b1db00299cc434435791d9fbe650bfc55 ./findme/src/mod-08/file-00.txt
+f 644 consolu:consolu 723 743dab0280c706a45e0b56c376ef9bccc86f2a20a08a3e92dcc94dde9ec88e65 ./findme/src/mod-08/file-01.conf
+f 644 consolu:consolu 768 d8e3b86ea500e49d33e27f374da78e979f123fb95f35adc0d7fd9ea8208258e1 ./findme/src/mod-08/file-02.py
+f 644 consolu:consolu 805 2e7814bca3670b42850f700f2978e80917fb4719700e42666280b28762374891 ./findme/src/mod-08/file-03.md
+f 644 consolu:consolu 838 58f96fc37be9bdf1765499c2d743e5bcf2e246170ef6a35354c828dc00521f05 ./findme/src/mod-08/file-04.yml
+f 644 consolu:consolu 870 090ffbd0f6f1cca66db035ed423fc1113e34b328bd5cb8cbfb057fe82f7fba0f ./findme/src/mod-08/file-05.txt
+f 644 consolu:consolu 581 d9554c11710676ae707681946f8c993960d43318df1334690cbb158c7d967458 ./findme/src/mod-08/file-06.conf
+f 644 consolu:consolu 609 29f8da71bd6770c1558e731abd2bfd3fabf8ae7f73e672e84916d0e5f4eb0257 ./findme/src/mod-08/file-07.py
+f 644 consolu:consolu 640 74ef8265a137888677de1f4a7644dd4171be5ce0917c2422a7157a3ca5f7c4bb ./findme/src/mod-08/file-08.md
+f 644 consolu:consolu 682 89566534dd49ebf1f8228788d1341597a18cb826a2ae269536b59f31eb3a121f ./findme/src/mod-08/file-09.yml
+f 644 consolu:consolu 712 91d8a8d9f7578ee8dbaa469f1e6040b0458ed5b60805423989ad5eac03b8e421 ./findme/src/mod-08/file-10.txt
+f 644 consolu:consolu 765 65b111b088711530bd526b2745e5998d65b74a324c70a5eba1fffa4d892eebb2 ./findme/src/mod-08/file-11.conf
+f 644 consolu:consolu 797 63863534d9fc3f222b959dda0cd1597215c3dd4d33b3061c50e5b258b7ec1a03 ./findme/src/mod-08/file-12.py
+f 644 consolu:consolu 852 ad7af7b5acecb53ffa0dfc697af4d89b6f8c1055ee06a1f8a5ed0ce1e585d5b7 ./findme/src/mod-08/file-13.md
+f 644 consolu:consolu 879 e0a4a6b279caaa66dd9bf020ef1a5d2ad703a24a57502f523423d48a8dc73158 ./findme/src/mod-08/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-09
+f 644 consolu:consolu 583 52c7a56e30d1829994a31074b6ab6a47abf3826782f29a26bb6e47ea69656695 ./findme/src/mod-09/file-00.txt
+f 644 consolu:consolu 623 08b0bf77301e4c321afcf78468a0ae28c6c36bed546d7e50c51d217b407146be ./findme/src/mod-09/file-01.conf
+f 644 consolu:consolu 657 59ab46a59c5580f3272d734115eb21f18746d25189c423a5c7dd6fd1d02a7f87 ./findme/src/mod-09/file-02.py
+f 644 consolu:consolu 694 c4c0645e8c25c378f29bd72af564256bc600714624a13d5d32795b4e0f6e92ba ./findme/src/mod-09/file-03.md
+f 644 consolu:consolu 731 ed3ff76691796ed53715645b01edf50440a5818e8f6d660651b959290de8db03 ./findme/src/mod-09/file-04.yml
+f 644 consolu:consolu 772 4a8e45af802a2bca366e204bdc83e0f90cb1ca5836884e3c23131d20c97197f2 ./findme/src/mod-09/file-05.txt
+f 644 consolu:consolu 805 2270caa55350af1626cff3bca2dfc7d7632bf2c0fdff7aafcaf83e5df8fc88e0 ./findme/src/mod-09/file-06.conf
+f 644 consolu:consolu 842 511fdbad96317ee27a34686992954f161ea74d55f00e33e220706a651afb2052 ./findme/src/mod-09/file-07.py
+f 644 consolu:consolu 859 7ad4ffbc8bd30935afc442e23861d1bd1bb3574d210324367e859e3997e3b185 ./findme/src/mod-09/file-08.md
+f 644 consolu:consolu 583 370b55be8ff29b6461e2cdbc3bc13cb70522685f0942cd932a35c86df202fb4e ./findme/src/mod-09/file-09.yml
+f 644 consolu:consolu 620 e8bc2b4472bd1f1a1f8625ea27021a39a3af212469b6a773ef344f16899728ab ./findme/src/mod-09/file-10.txt
+f 644 consolu:consolu 657 1bf44620e443dbfc08e30b37cd1af44da9b61f7b2424881acc3daf4de5543b50 ./findme/src/mod-09/file-11.conf
+f 644 consolu:consolu 697 dd0323b318ccff70effa327aa9300980180ed0e72ab708ce600a37ccbd876da9 ./findme/src/mod-09/file-12.py
+f 644 consolu:consolu 731 b1aca6c75c54a5560a9a438be9989bbb708d45a63539345f5fe859de17783a1e ./findme/src/mod-09/file-13.md
+f 644 consolu:consolu 768 d7c63b3c9b23ac71c6737b2ddd8723c2384dafde1b1fb3847e24bb3b97121028 ./findme/src/mod-09/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-10
+f 644 consolu:consolu 805 ae498a6c292b72686a3ea1dee696b245f37fecb0f0f0dc3e6ae83487521bd450 ./findme/src/mod-10/file-00.txt
+f 644 consolu:consolu 842 67df21063f77c41d9cd03285524d5021414d4f381c795632958f5dcb62326a05 ./findme/src/mod-10/file-01.conf
+f 644 consolu:consolu 885 19e29373154fe66b2c857005222d8aec92a538b05d1a18f500f444fe786c36a7 ./findme/src/mod-10/file-02.py
+f 644 consolu:consolu 586 b27374bebb4f5345f72ea57f2e41e4cb76d2f54b55c48855ed55dbbc86d3e430 ./findme/src/mod-10/file-03.md
+f 644 consolu:consolu 615 62d6157acecfd9410a2e9f4d250057488857184ca68986de0974aa61285440f3 ./findme/src/mod-10/file-04.yml
+f 644 consolu:consolu 657 ffaf94e34da54787b40a4f1a9e8d9617adac168018610cd8bd6a3be81ad14592 ./findme/src/mod-10/file-05.txt
+f 644 consolu:consolu 682 3b564c2b8fa3bd4f88094de02aa1c1136da2add59d5f64447255e6b298f7c61c ./findme/src/mod-10/file-06.conf
+f 644 consolu:consolu 725 2f9d4753208c29520d498b640907f262e5044012574126fd27015be9f71a266c ./findme/src/mod-10/file-07.py
+f 644 consolu:consolu 758 40ca08146f32368049370df2a63c32e4f3d5034d6e31fe12ce57fa5d553f8aaf ./findme/src/mod-10/file-08.md
+f 644 consolu:consolu 788 3997cd674571748e91d6ce85284cd676a6b6d10824a5835679bbc754f810236f ./findme/src/mod-10/file-09.yml
+f 644 consolu:consolu 827 a90a7c016d4bcb306ae0277e6076137337b577dbf43bd3e2edd2eb90f405f8f8 ./findme/src/mod-10/file-10.txt
+f 644 consolu:consolu 871 44b4fcd99def997375e1c2d05ffa6f86ec548ffdca770b8b63ff03b9bf90e52e ./findme/src/mod-10/file-11.conf
+f 644 consolu:consolu 575 72b3c4e64f42a8ee8db01e557d7ed7dc50b240d8d448a8eb292984c3b4427c9e ./findme/src/mod-10/file-12.py
+f 644 consolu:consolu 616 436bba31b5c9f8d63278b5783709be3f72262cb5f48e0dec1137f0e7c8ad99ef ./findme/src/mod-10/file-13.md
+f 644 consolu:consolu 657 be4b8ff1c687d98d53c11125cc336961f4788e2cd180f7429e34dce2d277f247 ./findme/src/mod-10/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-11
+f 644 consolu:consolu 686 0356a57fa60a1a27e90f3bbea1865277e93dcd605482d33b256173d0dc870cf5 ./findme/src/mod-11/file-00.txt
+f 644 consolu:consolu 731 f6657de2a04d66351249e4bb4961ac32fbba8810a120847b380abe126f86d6d7 ./findme/src/mod-11/file-01.conf
+f 644 consolu:consolu 768 fe20c19b4290fe22341768446d72e2d1d80277b7546877148567578162f60d68 ./findme/src/mod-11/file-02.py
+f 644 consolu:consolu 808 8c3cfcc7c36457335373ab4a97a48b26bc4991d5bcdfb4788cd0ea43e8b2fd0c ./findme/src/mod-11/file-03.md
+f 644 consolu:consolu 830 ffc95a1f492215fa2dc1feacfa4f3bc413d782248c1e9049b4d04fed2d08ff6e ./findme/src/mod-11/file-04.yml
+f 644 consolu:consolu 882 12e5b13d684337a7b976b6ca120da242e851bd56fe66ec880c842c771271b3b9 ./findme/src/mod-11/file-05.txt
+f 644 consolu:consolu 589 85c80212aded01b64152255b125dc059c42ed14947a4cf65c30dc32f5d4dcb6a ./findme/src/mod-11/file-06.conf
+f 644 consolu:consolu 620 4a24160d3b5607a669ff32140c1f9d3777ce523345f7e0980eec96729f322265 ./findme/src/mod-11/file-07.py
+f 644 consolu:consolu 657 5f29c0f8e451328c1e6f5331f4b8f4c14530dc0c0d4464d6796917fc2877919c ./findme/src/mod-11/file-08.md
+f 644 consolu:consolu 694 d6b7ec98e6f1713eb6fddad4feade4147c63e8891c62b257df2485a90a4f44c1 ./findme/src/mod-11/file-09.yml
+f 644 consolu:consolu 734 e9b8c22afb7c190dd9b307ec9c85b8c770f5df9073318d53d05dd05670079051 ./findme/src/mod-11/file-10.txt
+f 644 consolu:consolu 760 5ab4e0ee6841749be2bdc82c9ee739086ac59b01426f7426c9467e0c0424544e ./findme/src/mod-11/file-11.conf
+f 644 consolu:consolu 805 f593bf21e49a6148b9d7d7aad53b6ac769eb92399354f82892f3670498a6031a ./findme/src/mod-11/file-12.py
+f 644 consolu:consolu 842 a4fa49ae4e3aaa0f1abcbcaa3647c0f30b1094128f59d67ffef7a2b50ac6646d ./findme/src/mod-11/file-13.md
+f 644 consolu:consolu 879 b8d0f2faa4f7baf97f3aae73042301caba80434be73d46aa9c0ead5087aef88f ./findme/src/mod-11/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-12
+f 644 consolu:consolu 583 e9941410a2b4cf191940ee4c0ec23f03721420393354b4c8ca060138b5414127 ./findme/src/mod-12/file-00.txt
+f 644 consolu:consolu 620 0b46483a5099d294434a38ada8147237b44d9900ed8a9da71493a4d10321dba1 ./findme/src/mod-12/file-01.conf
+f 644 consolu:consolu 649 3c320b91ea68c8860df1bdd7b6b1f65f2e0c21f132de78518499f424ae6f49b7 ./findme/src/mod-12/file-02.py
+f 644 consolu:consolu 694 3defdaf88cb4090367bc37f07a3f847be2fae2337cefe7d86bd1412918eedfa1 ./findme/src/mod-12/file-03.md
+f 644 consolu:consolu 731 5a4a4a52189b609fcb9b19a1a355e6a7b4097d549ededad82b82acdb85331b5d ./findme/src/mod-12/file-04.yml
+f 644 consolu:consolu 768 419576fa7e284c820f22844d9d428fd27142c790ab67fb94c6e7ac63eb8247fa ./findme/src/mod-12/file-05.txt
+f 644 consolu:consolu 805 e027ae2dcd560b8128bdb761b1cdae122d086b9be9aa8c38d06aa78f60e0eb0a ./findme/src/mod-12/file-06.conf
+f 644 consolu:consolu 837 c15e5687adffd0cec06b63d3105cfed7122323ae171aa022a7af1046de963eae ./findme/src/mod-12/file-07.py
+f 644 consolu:consolu 874 95a07cd24a9213dbc68142f732ac78d6f766c65c8a48b86d543cfbbce5fe5849 ./findme/src/mod-12/file-08.md
+f 644 consolu:consolu 586 b53725f47a478d21ad28acda9420e74cbeab3d3c33c0bb0d4d3cc21ba341871a ./findme/src/mod-12/file-09.yml
+f 644 consolu:consolu 621 dfbbeeda9c90548cb0760fd2991fc50e07ed0e859fed776c5e348f2c1f9aec32 ./findme/src/mod-12/file-10.txt
+f 644 consolu:consolu 645 5b2b226e7e2fc6324717bca4adc50efd5b9db95c576e8c967fb1ae356552f992 ./findme/src/mod-12/file-11.conf
+f 644 consolu:consolu 679 bfe65e959e814b44193f9a27ebb5b66941e078105b99090437f670ff7d739e62 ./findme/src/mod-12/file-12.py
+f 644 consolu:consolu 716 69a4d6b761cf5962f1fd1a0a0d439229b26b4db7155ec669db831b6c3a79c5a0 ./findme/src/mod-12/file-13.md
+f 644 consolu:consolu 759 db6df6df005c0bf36639f9a0a002f82732967097b0c914f262859314c8deb57d ./findme/src/mod-12/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-13
+f 644 consolu:consolu 789 e65b4e5e223e6ac74d24d4435561b51976e32e643192ed784569a14701352b3f ./findme/src/mod-13/file-00.txt
+f 644 consolu:consolu 845 cf31f9091a17f15cdfb0de4bcaeb5d0b88c7e1e07741903fc664fe98a64994cc ./findme/src/mod-13/file-01.conf
+f 644 consolu:consolu 879 5c65d5192e3afd066b2a0c82af0717b70e453cedeb8d47d8b9f27b093571975a ./findme/src/mod-13/file-02.py
+f 644 consolu:consolu 575 d213d6418090f3d110e97736d43c5d67f57d32ff262539fe8d658a6140380735 ./findme/src/mod-13/file-03.md
+f 644 consolu:consolu 620 a3eb6ff617b2e4a591955ce0457d0a18a363ff306e87eec1ca54d958b5f6819b ./findme/src/mod-13/file-04.yml
+f 644 consolu:consolu 657 9e7d20361a09165763ec72c0f0a5926247b1ba5017cebdcf253dfade11cf546e ./findme/src/mod-13/file-05.txt
+f 644 consolu:consolu 694 c405d9c63a7f3dac217b67811b63a47771f4658927f105d19eed37a07466c845 ./findme/src/mod-13/file-06.conf
+f 644 consolu:consolu 731 8e72501114bb149c8ec8ab4b7c0c436a00c570a62aa086d3df9dedae07b8cc11 ./findme/src/mod-13/file-07.py
+f 644 consolu:consolu 772 3ff7afc99578a42953ec77ccc4474230fc5a4e01e007e91914af8e420a594e1a ./findme/src/mod-13/file-08.md
+f 644 consolu:consolu 808 143c77ea18bd5f668629ef12057458c1732aa3abd08cd1563f5ae811b8784df2 ./findme/src/mod-13/file-09.yml
+f 644 consolu:consolu 842 2a75544c224277cdd2ab4b75f69cb2a8ac654f61ffbe3fe22d1d702ab177d42a ./findme/src/mod-13/file-10.txt
+f 644 consolu:consolu 879 3a2bed65a7994df2ab5c1b4f91ab4007a55231d615892f1732876b7c3a436bca ./findme/src/mod-13/file-11.conf
+f 644 consolu:consolu 583 ccd7a890102b4f45d46e010afdba09df3b685db62844a80aa8a57fa68443f9ce ./findme/src/mod-13/file-12.py
+f 644 consolu:consolu 608 b94761c78899459e7219c708c1f2dc7f538e47c195dc76a1a1ad9b42aaa43fa2 ./findme/src/mod-13/file-13.md
+f 644 consolu:consolu 655 be5bd51502f5ca296bdba50fae62c0267b5156db91da7536690b50f0b0c6171f ./findme/src/mod-13/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-14
+f 644 consolu:consolu 698 0f2f1dedaa9d4327872e90faca3c6b223acc331ddce329ee270b8681f9245bd9 ./findme/src/mod-14/file-00.txt
+f 644 consolu:consolu 731 daa9c0741229087c4d38eb4323d228dc089028a38af790662618ce9c12134194 ./findme/src/mod-14/file-01.conf
+f 644 consolu:consolu 768 189d28248fe445b23d1540c5457b398bd1025632a4d97ab7bc48547f4c15400e ./findme/src/mod-14/file-02.py
+f 644 consolu:consolu 805 6a20994ac6b60cc665a3fe618e23dd673fc81ee7f9e8e06b1da43ce50b9e37cd ./findme/src/mod-14/file-03.md
+f 644 consolu:consolu 842 7723cae577d7d00514434cc674499e6644464f37f401d6e2b2cc2229743a6c2f ./findme/src/mod-14/file-04.yml
+f 644 consolu:consolu 879 fc314ce1457e3044b4f2aad19ba2072b62f2f82eda1544953e7a417fcae7f6e8 ./findme/src/mod-14/file-05.txt
+f 644 consolu:consolu 583 260af32ffa112ea69ce2261ecec04cb152015a32fb16ba2268e67792c5a93f8e ./findme/src/mod-14/file-06.conf
+f 644 consolu:consolu 623 d013a41c26f6b3395e474a355f9848f1698890242451d20c0560ea9b5c4bd918 ./findme/src/mod-14/file-07.py
+f 644 consolu:consolu 657 33c75ba29ce345b5a9b2aae2f632892b1513f4b5421b1fd26f0cc2bd24cc674b ./findme/src/mod-14/file-08.md
+f 644 consolu:consolu 694 f1317c536d527a6607bef3095d17c4f28168ab74bc94a0257ff4bed0d0c0e4e4 ./findme/src/mod-14/file-09.yml
+f 644 consolu:consolu 723 304fc821fd9682888c550e91f4a0c790d2ee88387b0b7a3464aa5a5658da86da ./findme/src/mod-14/file-10.txt
+f 644 consolu:consolu 755 4c1aff102f4b77df5874f35975db4791c4bf06cd67cf0553cd628a354b5b4ea0 ./findme/src/mod-14/file-11.conf
+f 644 consolu:consolu 794 4013b119ae098837def9f6a267ce27be5a661c1c82c9ccf06992d5ef621e7969 ./findme/src/mod-14/file-12.py
+f 644 consolu:consolu 827 7dcfc99adf332baf0a4c566d92a838cabf42e51587e678c1d9a480e624358d6a ./findme/src/mod-14/file-13.md
+f 644 consolu:consolu 866 41aa842ae210b48b2728eb0394d47877f7de2792d5c589352bb91df9ef70b06f ./findme/src/mod-14/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-15
+f 644 consolu:consolu 568 0e11841322009eeaa5b74dbe0a98ffacd8d275f9d106cd07abf42c27677d2cc6 ./findme/src/mod-15/file-00.txt
+f 644 consolu:consolu 610 be7e174f6cf65ce352f9a8404ccd5f660c20ffee847ca12ad9cd9f46c6ab7ba7 ./findme/src/mod-15/file-01.conf
+f 644 consolu:consolu 652 41ed0bd8a433f21e0b49ebfdfcc3d13fcad9921dc0a5bcfa63bdf7064b8810c3 ./findme/src/mod-15/file-02.py
+f 644 consolu:consolu 699 81cef1b6529c564a31c00dd244aaee5b2b4667f4189ff66ea14960ac65fa178d ./findme/src/mod-15/file-03.md
+f 644 consolu:consolu 731 55277e646fb1eacc59f736b5964fc146d8f46d9c2e415d42b556e2226bff5f74 ./findme/src/mod-15/file-04.yml
+f 644 consolu:consolu 768 a33ac7e3818746a588dc4f10e1983403d1e0a14eb58895e6878a19055e3bc8da ./findme/src/mod-15/file-05.txt
+f 644 consolu:consolu 801 d43923f9520b955346c0f106fea6e169a4695332439928a0a16860b0bfed931c ./findme/src/mod-15/file-06.conf
+f 644 consolu:consolu 842 e04a3833f130b59fe0ef13c773de29f48f92ff8a3f58fd0dcf5b5397dbb18036 ./findme/src/mod-15/file-07.py
+f 644 consolu:consolu 879 b492cdd55dc34cc55da0584d9a649992ded3febf4d62793f78551750b2feb450 ./findme/src/mod-15/file-08.md
+f 644 consolu:consolu 571 db88ae4f4c91362072bdb16c854b8c37203417661bf0650a7c5ea9a6333fb76e ./findme/src/mod-15/file-09.yml
+f 644 consolu:consolu 620 7aac4fe94e6c9e7fe22fef8bf6511743a7482f806f6ce2f396efc675c9dbb002 ./findme/src/mod-15/file-10.txt
+f 644 consolu:consolu 657 a18da90b06acad308b5eef95c60d64d674c3abb11840e44e75264430ffce907e ./findme/src/mod-15/file-11.conf
+f 644 consolu:consolu 694 ed27ad0e35e8f3ecec7c0db078c276a36a300ee32e00e9b2499f371bbc95d03e ./findme/src/mod-15/file-12.py
+f 644 consolu:consolu 737 184d9a37ae60d5a91aa1f39305ec3fa9a552aad66f9da053a52761f50046be69 ./findme/src/mod-15/file-13.md
+f 644 consolu:consolu 768 be319554fda69fa253e0d8220f3766bfeb3430bc5f8038190fbc79b48baea113 ./findme/src/mod-15/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-16
+f 644 consolu:consolu 805 8e613e3411b8fa392eee041d5aee0d06362205df524dce2d0ee28ec1487e4bc8 ./findme/src/mod-16/file-00.txt
+f 644 consolu:consolu 842 e872ba3c91cb1e7171b3afee7b59cf88de0a950bf1e2054650551eca15d8fd0d ./findme/src/mod-16/file-01.conf
+f 644 consolu:consolu 871 5e2f456dc001f65cd514cab94e39f882fc1967757d2efdbd13b0276a9d4ef4c1 ./findme/src/mod-16/file-02.py
+f 644 consolu:consolu 583 ff362a0f2affc5e26e63e65c17522c9a3efd15e15f5bff60b2c1236a1f7504f7 ./findme/src/mod-16/file-03.md
+f 644 consolu:consolu 620 680e4d563e9a4c944b6cacc02ad4a998211b243b7f90587b961a2428db7d1a92 ./findme/src/mod-16/file-04.yml
+f 644 consolu:consolu 660 88ccd8cff876fe4e9158068b279debb18ec88efe209f3fcaecd47f688181c2e8 ./findme/src/mod-16/file-05.txt
+f 644 consolu:consolu 694 c97a8980c7f6a5e5d31a356252e2a10bc56341a3388e79623007f1aed9c1c827 ./findme/src/mod-16/file-06.conf
+f 644 consolu:consolu 725 a36275bf864a15329eacbf8a698004e7f32aacace29da88d82ddf3694add6fda ./findme/src/mod-16/file-07.py
+f 644 consolu:consolu 768 071b705d5adf4478dd13cfa6e7bd86f65bf49effee0411ac18a4b0dbf27f3174 ./findme/src/mod-16/file-08.md
+f 644 consolu:consolu 805 a2f9c50de95305f68aebb54858a1a2487521451c18a8da730a6ef22581ff077a ./findme/src/mod-16/file-09.yml
+f 644 consolu:consolu 842 31573854dcdf24deca65e6aab806197d62abb050869a6b62d275952581574a7f ./findme/src/mod-16/file-10.txt
+f 644 consolu:consolu 879 e6f44c70fb3f05585d2c7a2eb980bc5de61fab7d13516d724b6dd52a79bc89f2 ./findme/src/mod-16/file-11.conf
+f 644 consolu:consolu 587 397fd1db8d3d96d1fe18d2104133cd875e2cf0fa23ce079122c0417d3edc757d ./findme/src/mod-16/file-12.py
+f 644 consolu:consolu 612 bed051294c62e6cc01b55536ad7cd89e24c693e33c6df443e11d0c5aa8d232ac ./findme/src/mod-16/file-13.md
+f 644 consolu:consolu 652 0697378b2c4f4d5059f382576d84135f7d61c0495154c66de74f6843bf92bb08 ./findme/src/mod-16/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-17
+f 644 consolu:consolu 687 b1724ca512ac65b70910015aa97bce303a5bf07ab29055777c17eb2bb5844854 ./findme/src/mod-17/file-00.txt
+f 644 consolu:consolu 715 b7f8468c6149e1f5ac3057661d0ad474de6643a40d91c3a9ef3b2f5de9ad0f23 ./findme/src/mod-17/file-01.conf
+f 644 consolu:consolu 753 441ded378a61a08cfdc65e4044f28e04882fcc13b9c7bc8567940244e960147a ./findme/src/mod-17/file-02.py
+f 644 consolu:consolu 794 824973c19c5a0dc767ab3728a625d970e45747f74d330d83611d4b6c3b134870 ./findme/src/mod-17/file-03.md
+f 644 consolu:consolu 839 7418796777e178f8c8ac796a0c432c8217004d92dce675de67122d9a6c9ee962 ./findme/src/mod-17/file-04.yml
+f 644 consolu:consolu 865 eb2beaf1ba20bd19a5afdf793ad15650dee2327d2b3c67e42853d2bfbb6f700d ./findme/src/mod-17/file-05.txt
+f 644 consolu:consolu 583 d670e3caa28dc31aef58ec63f17741adedacaa5300d0009b3217b4fd5b957cd6 ./findme/src/mod-17/file-06.conf
+f 644 consolu:consolu 620 56a4cfd9f9fcbbae0e0835a0767eba8ca1e34654aa1b857d0c99aef10bb48c2a ./findme/src/mod-17/file-07.py
+f 644 consolu:consolu 657 fd064d614625345dd55d76ea4e6fcabcd3de47c95307eaf55cb000366afbfba5 ./findme/src/mod-17/file-08.md
+f 644 consolu:consolu 686 6c2b91451c0365e0cbe962d2710b4fc7ebacfd0b9b23a1236011a85e6410aaff ./findme/src/mod-17/file-09.yml
+f 644 consolu:consolu 731 750aae342d52dec7a4203ffa91a7d941c628e24a11c372cf8a089ebfdab6b798 ./findme/src/mod-17/file-10.txt
+f 644 consolu:consolu 777 f608c6c012be5fec048a958f86e2ad1ed66352437d968a1d1bf4c366cfe43cf5 ./findme/src/mod-17/file-11.conf
+f 644 consolu:consolu 805 b73ae21ba7ba49d4bcd18c0962d1df17c18b863ca95ffe688dff08fca6f5c560 ./findme/src/mod-17/file-12.py
+f 644 consolu:consolu 842 ead7ef39d7e8b4bd9aabbc16230219282513aed9fd20f2046528d17b987c94a7 ./findme/src/mod-17/file-13.md
+f 644 consolu:consolu 879 ea5aef4a98bf2b0a569161a7cb51f678fe357c7b7858e5b3adf2a5e2ba5ded79 ./findme/src/mod-17/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-18
+f 644 consolu:consolu 583 204e7db329914a5f9385827de60a4c0e32ae844226960d6c71a5650b31486e28 ./findme/src/mod-18/file-00.txt
+f 644 consolu:consolu 620 9caccfb55688723fcc5d22394ae25483de6f6f6d13e0abbb58516083d8d6025a ./findme/src/mod-18/file-01.conf
+f 644 consolu:consolu 660 ba00495752497c5945d598416e4aab8c9a58110ae39ec3eb377325a1e3c9c2f0 ./findme/src/mod-18/file-02.py
+f 644 consolu:consolu 686 371f57bd15714830dd14904b8d94aa50d0194d9bf14ce162874272a5c061486e ./findme/src/mod-18/file-03.md
+f 644 consolu:consolu 731 164c6fc66febd1208bc26210b1ec02e29d8aa3fdd7d0bde3c1319311e22f2c99 ./findme/src/mod-18/file-04.yml
+f 644 consolu:consolu 760 9ba469316073f0b80795f17a498ac1e8f4342d55257dac3b95390d21cef38c22 ./findme/src/mod-18/file-05.txt
+f 644 consolu:consolu 805 a97adcf150053c30a8f1be075d05b9c982be028c65384f6c959b7de4b8e7cfab ./findme/src/mod-18/file-06.conf
+f 644 consolu:consolu 842 adf657df83a9a2946e721210656679c92fe3cc3736f10ff1b1f05e18efc2cd38 ./findme/src/mod-18/file-07.py
+f 644 consolu:consolu 879 2e2a616eed67deaf1b898f7295571b919986c04883aba1573e477a435a317217 ./findme/src/mod-18/file-08.md
+f 644 consolu:consolu 583 dfa8a83e5b653c2a059fffa08073b1950b29f66dad9a9870d177c8c16d073e58 ./findme/src/mod-18/file-09.yml
+f 644 consolu:consolu 624 2a34e80cbe40f00e8ffd0c4992f2f9aafbb2cad7d74319df1031882f3993eb63 ./findme/src/mod-18/file-10.txt
+f 644 consolu:consolu 657 21863f8f463870bcb8d7884b0510f5e69d902250c5ecfcff924d6c5f48ada038 ./findme/src/mod-18/file-11.conf
+f 644 consolu:consolu 694 f76f4a13de7b444875f7b2f226849ded059989f790f0c8466a6a61d4c54d1719 ./findme/src/mod-18/file-12.py
+f 644 consolu:consolu 731 38bcd2ef41bd6e369f99fc2e0686bef51933f4092a25b4ca40ce0bc3891233e8 ./findme/src/mod-18/file-13.md
+f 644 consolu:consolu 768 cbbd19f3bf88eac846f0272b07d67727bc3f807f3c32c5fba98165554e1c6f82 ./findme/src/mod-18/file-14.yml
+d 755 consolu:consolu ./findme/src/mod-19
+f 644 consolu:consolu 806 c03d3491626c1c7647af44c0d719b774abc458bf867a4b43c57b5a1254864592 ./findme/src/mod-19/file-00.txt
+f 644 consolu:consolu 813 fb8708f27fe5934fa3a271664255a732ad71330f7a30fba6b5017c0f09f839e1 ./findme/src/mod-19/file-01.conf
+f 644 consolu:consolu 867 0ebe2483ba73e744ef36c15476ee64cd96449ef12a42c07bfd80f4e272709c30 ./findme/src/mod-19/file-02.py
+f 644 consolu:consolu 572 bf9bef2196397bd32c9e0ea5af5125fc51ffc0554f56a65baa72af98db2fa8d2 ./findme/src/mod-19/file-03.md
+f 644 consolu:consolu 607 1f52721cd86c39d975807a60c11c0dcba57426ba3c9013d66d5d2c5161b2cbf4 ./findme/src/mod-19/file-04.yml
+f 644 consolu:consolu 646 68a22d2385b5153545f31029d81ee4e613cd811eed169526bb11a7b6765fab14 ./findme/src/mod-19/file-05.txt
+f 644 consolu:consolu 687 bed9f629d84ad3bce17e437e460640b5bbcbb6276bd7a8f3ec08d422d53731a4 ./findme/src/mod-19/file-06.conf
+f 644 consolu:consolu 729 0b640d66f763ef6e13e2559533dae242405b1c8dd523967139f814691124233b ./findme/src/mod-19/file-07.py
+f 644 consolu:consolu 768 bd181d4356b24ecdc739f3fcef5cf6e2a0812a7d8b28581401c91468ea7fb497 ./findme/src/mod-19/file-08.md
+f 644 consolu:consolu 808 59a6684dadf356819d1685747ce0d954c2890445fdd3521092ae66489831194c ./findme/src/mod-19/file-09.yml
+f 644 consolu:consolu 842 1627ad8bdb72d464ff4939394167b3fe29bfece9a4b91317ca2760d8a4afd78b ./findme/src/mod-19/file-10.txt
+f 644 consolu:consolu 879 92cd7e62dad35548a741f5e596e2c03eefae95317fc7b61322f41101b8b97d7f ./findme/src/mod-19/file-11.conf
+f 644 consolu:consolu 575 bfeb5afb03f4e0d7e7d5dda9ff953ddbd4f48a862921c32abbfc964ad975551e ./findme/src/mod-19/file-12.py
+f 644 consolu:consolu 620 36bcb049f7135630948e3a6c93977451d28a8a358ecf0762a7f0c652b44580a6 ./findme/src/mod-19/file-13.md
+f 644 consolu:consolu 645 9cf55b317b64d857a16d3b9bb90a3893f125ef06e477a6531868e9d84737933c ./findme/src/mod-19/file-14.yml
+d 755 consolu:consolu ./findme/words
+f 644 consolu:consolu 68 f651b5071675d5535ca3ff974c82ec4926b00bdb51981d55b4722d47f97bd0c3 ./findme/words/whole.txt
+d 755 consolu:consolu ./git
+d 755 consolu:consolu ./git/proj-ahead
+f 644 consolu:consolu 13 3b7db320b5ebf32df61222d20622a03d3119ab21c1913fd710b2049e3a3e4aa0 ./git/proj-ahead/README.md
+f 644 consolu:consolu 6 efb83f2a277e9f49b38efd505f5cbb93885e721b6bd16b788937c9396174c006 ./git/proj-ahead/local.txt
+f 644 consolu:consolu 3 81db67b6a5702b9b68f0016f061c409bf3fb16d062fc854d1b424bb4e9c28c56 ./git/proj-ahead/version.txt
+d 755 consolu:consolu ./git/proj-canary
+d 755 consolu:consolu ./git/proj-canary-filter
+f 644 consolu:consolu 20 40eb04a678b7a4a6eb80c659851135006e928c9f4b2cc8a9c616d85b8373cbf4 ./git/proj-canary-filter/.gitattributes
+f 644 consolu:consolu 26 63654607e858285d138d068d21db2bc0c0f517a73a99c361661ad0dc8841696e ./git/proj-canary-filter/a.txt
+f 644 consolu:consolu 12 3bd7a6f9202118567af8e248586423967fbfc4ce8f31e9094ee0135362f3eaad ./git/proj-canary-filter/b.cfg
+f 644 consolu:consolu 14 a7283ecbc14fc76baeeaf841dfe3c58ec0d14bba2807d76e4f94d57e5e29a7b8 ./git/proj-canary/.gitattributes
+f 644 consolu:consolu 27 dfe19df4be3906a755f17861120c2233f6a787e6d06a563ada7c215d4f64acbc ./git/proj-canary/a.txt
+f 644 consolu:consolu 5 f2c82decdd7181cf98945929a62598db7e6b477e11f6e0eb0ae97020eff151ad ./git/proj-canary/b.txt
+d 755 consolu:consolu ./git/proj-clean
+f 644 consolu:consolu 19 862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793 ./git/proj-clean/.gitignore
+f 644 consolu:consolu 71 fac07e27a60e99104cd2b8adda925baffc4da6d8ef6337fdd0c9c35affbe3a1b ./git/proj-clean/README.md
+d 755 consolu:consolu ./git/proj-clean/config
+f 644 consolu:consolu 34 416689981a9f42ba9b7cbb7b05d6260ec2c04344bded7e86718807752074775c ./git/proj-clean/config/app.yaml
+d 755 consolu:consolu ./git/proj-clean/docs
+f 644 consolu:consolu 38 de3e4844b427c0bec0cd7e2340bcd204d808aa166528de3431d9165668ade2a2 ./git/proj-clean/docs/中文說明.md
+d 755 consolu:consolu ./git/proj-clean/src
+f 644 consolu:consolu 87 b9b786145e3f7b55b1e0d83299dc0f2a735c5d6891591ce965ace9e84dcb07f0 ./git/proj-clean/src/main.py
+d 755 consolu:consolu ./git/proj-detached
+f 644 consolu:consolu 19 862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793 ./git/proj-detached/.gitignore
+f 644 consolu:consolu 71 fac07e27a60e99104cd2b8adda925baffc4da6d8ef6337fdd0c9c35affbe3a1b ./git/proj-detached/README.md
+d 755 consolu:consolu ./git/proj-detached/config
+f 644 consolu:consolu 34 c04b9fbb13e73cd4218417d0280828a8e44e6febd1d52dbdbf05791924d95719 ./git/proj-detached/config/app.yaml
+d 755 consolu:consolu ./git/proj-detached/docs
+f 644 consolu:consolu 38 de3e4844b427c0bec0cd7e2340bcd204d808aa166528de3431d9165668ade2a2 ./git/proj-detached/docs/中文說明.md
+d 755 consolu:consolu ./git/proj-detached/src
+f 644 consolu:consolu 87 b9b786145e3f7b55b1e0d83299dc0f2a735c5d6891591ce965ace9e84dcb07f0 ./git/proj-detached/src/main.py
+d 755 consolu:consolu ./git/proj-dirty
+f 644 consolu:consolu 21 8bac51cd865db8fb9a7ca0ab689f48de929832852357f3f043ec9979c1729fc3 ./git/proj-dirty/$HOME and $(cmd).txt
+f 644 consolu:consolu 12 d2666f7abde0992fd573bf6cbfda7afeddfdbc3cefb6beb2cf58ba3c0d604a88 ./git/proj-dirty/-leading-dash.txt
+f 644 consolu:consolu 17 7d4eb20513c66348f6c0e41a315a8e119a4e4b18fe9874ec199ca4ad4134bb20 ./git/proj-dirty/.gitignore
+f 644 consolu:consolu 76 edd743e4f6876ddcb0efe349a13eeda68bca00591e0096129beaccb7f938ba1d ./git/proj-dirty/README.md
+f 644 consolu:consolu 10 e6f805fa5fc041ab4bb7aa119641f77ac3e9f42106bc9f92354080692736c8de ./git/proj-dirty/back\slash.txt
+f 644 consolu:consolu 9 f58b8808d7d0263c39fb50c3429a0d37b25f8e6b290d1273d8d54290dcea3bb7 ./git/proj-dirty/bad-�-name.txt
+d 755 consolu:consolu ./git/proj-dirty/big
+f 644 consolu:consolu 634880 b83398c6f8df69624aa5d7b113130c06175d25e7ac61db94b8f27c92ebaf833a ./git/proj-dirty/big/big-diff.log
+d 755 consolu:consolu ./git/proj-dirty/binary
+f 644 consolu:consolu 4104 0c3de58ea39e96c7853ae58fdcba77d0832dd85ced6a9c7e98e35ee641655967 ./git/proj-dirty/binary/logo.bin
+f 644 consolu:consolu 90 e9ca185c3874256a090215ca136cdfd03fb739616597445f10ee97bc1b2f8a25 ./git/proj-dirty/both-added.txt
+d 755 consolu:consolu ./git/proj-dirty/build
+f 644 consolu:consolu 8 a6c7e3c5ddd823efc8b7a30853eabc152dac866843bd7a39dc4a29e0a0eb68b3 ./git/proj-dirty/build/out.o
+f 644 consolu:consolu 13 d50cefa61236041e1a0bcfa0727eea12522e37426c7096b711abca792b8fe283 ./git/proj-dirty/colon:name.txt
+f 644 consolu:consolu 102 6ea292e79d4d3c3c257af3362d6356ff54260c2cb6895708e249c156bfecd6e8 ./git/proj-dirty/conflict.txt
+f 644 consolu:consolu 8 a6c7e3c5ddd823efc8b7a30853eabc152dac866843bd7a39dc4a29e0a0eb68b3 ./git/proj-dirty/debug.log.tmp
+f 644 consolu:consolu 61 edcb1a40dd1e500fe7165c276542d58368a206654bbbeff252884eb5d6b12ab3 ./git/proj-dirty/deleted-by-them.txt
+d 755 consolu:consolu ./git/proj-dirty/dir with spaces
+f 644 consolu:consolu 13 bac24bf9761a9ab26574f514b1d4935d1f9ef6a839145cdeb80e7794f6726334 ./git/proj-dirty/dir with spaces/inner file.txt
+f 644 consolu:consolu 18 06d0a2f50c8306486d945654e574bf0d4970d9631c8105a62f18ef0b476d022a ./git/proj-dirty/emoji-🙂.txt
+f 644 consolu:consolu 14 8d3fc1bc0379626c8bc3f499ec760894df11047e49618c6826cc3a664c372385 ./git/proj-dirty/it's "quoted".txt
+f 644 consolu:consolu 14 2f14e03ae327e17847c7692a50a7d2219633e09d0b90f0ed3e87d60968086cfa ./git/proj-dirty/name with spaces.txt
+f 644 consolu:consolu 21 59c06b1037b34306823d0ffb88b4f70017d433fd8276ae92de26c52443334fd1 ./git/proj-dirty/new-staged.txt
+f 644 consolu:consolu 18 3563a29a043805a20645dd27edf47bea498d4d1d8e2b687694d6c02833d6524c ./git/proj-dirty/new: name 中文.txt
+d 755 consolu:consolu ./git/proj-dirty/notes
+f 644 consolu:consolu 33 7cbbab0c8d1ba9ea5c951855d70198e501eab662f269584ea6c2b1084027a783 ./git/proj-dirty/notes/todo.md
+d 755 consolu:consolu ./git/proj-dirty/src
+f 644 consolu:consolu 41 c1faf00e09d169ad021578ecec7d1c97efcba3e41e015db093bb94c46585e6dc ./git/proj-dirty/src/app.conf
+f 644 consolu:consolu 8 2b8425c4d20e743705f4787b4dda39344b4242bc8636228a00b7d65378aa7694 ./git/proj-dirty/src/keep.txt
+f 644 consolu:consolu 53 d6d690e35c31258380c949f77ab2776eb08fe1627ddeae6bbc7d7f4c5999e36f ./git/proj-dirty/staged-mod.txt
+f 644 consolu:consolu 48 434534b0f0265bd503a3952b1b781283be0c1ad88c05b4ce419fb2c49c437a57 ./git/proj-dirty/staged-only.txt
+l 777 consolu:consolu ./git/proj-dirty/typechange.txt -> README.md
+d 755 consolu:consolu ./git/proj-dirty/untracked dir
+f 644 consolu:consolu 10 a4c29507af17e95353045ddfea9b5b17c58c29fcb29f061a2ac5b0ef3c0aea1b ./git/proj-dirty/untracked dir/file 中文.txt
+f 644 consolu:consolu 512 110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b ./git/proj-dirty/untracked.bin
+f 644 consolu:consolu 10 528eee7ba2c0adea12842fd3eab1088d4d8402d115182154b0baef559f2164f2 ./git/proj-dirty/untracked.txt
+f 644 consolu:consolu 17 54e11bf5b2f18675f057e0d77168bbf8ad68ccbd5f66f99ddca2190a00f043fc ./git/proj-dirty/中文檔案.txt
+d 755 consolu:consolu ./logs
+f 644 consolu:consolu 60300 07d389d0d5cdb2c4a05f8788c0ca3abdd891d042e6431d9ebf02b8b3e9eacf63 ./logs/app.log
+f 644 consolu:consolu 2100000 b57918bec2980197f8362298993c155a0394c8fc3d40f52019130342a25ece25 ./logs/big.log
+f 644 consolu:consolu 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 ./logs/empty.log
+d 755 consolu:consolu ./logs/nginx
+f 644 consolu:consolu 4968 37e0951bdd0f605cfd81622c5eb08dc4e02ab32523fd9d6781bb73377de06575 ./logs/nginx/access.log
+f 644 consolu:consolu 874 aca11e265a1dfff72fff2f464d6f0d5b100447e0d0a9d62f479631ef1e010bc0 ./logs/nginx/error.log
+f 644 consolu:consolu 256 5beacbed2af800f0c6d4398469a85c25a75741d0daf02d37cd1493da72342560 ./logs/worker.err
+f 644 consolu:consolu 728 2e6886116af9a8a0137a5692f44bb630a7efdfb5c00d6aa993e282383629ec50 ./logs/worker.out
+d 755 consolu:consolu ./not-a-repo
+f 644 consolu:consolu 40 fc33645fb3c12095c18dd75ed5f77a36cdb15b59c419dd10cd1bd3e91a8a5b69 ./not-a-repo/notes.txt
+d 755 consolu:consolu ./shim-data
+f 644 consolu:consolu 271 42740f2445f716d7d27eff6eb467e86de535daf6c61517eda3c2ee5e30f1983c ./shim-data/docker-backup-nightly.log
+f 644 consolu:consolu 904 e2170d0172d498a65c808e20e64a016c7ce83fab4e58955d127882ed8c81fe89 ./shim-data/docker-ps.tsv
+f 644 consolu:consolu 14567 eaca55399f472b2aab454ee1481e9e005e46ade2cba666cc4c94fcbff2181779 ./shim-data/docker-web.log
+f 644 consolu:consolu 4179 61bb1e9708ae7e58d99c8a0a870986d3d94ee687ea0cd943d331913edc67a2f2 ./shim-data/docker-worker_queue.1.log
+f 644 consolu:consolu 18560 2acd784ab712e297be3aed01b0774f540077b21d895ef94a2deda0d4d02d19e1 ./shim-data/journal.tsv
+f 644 consolu:consolu 41 f9862188adff640cbc1d6582b1f5cac9c7b0b532a1f7f823221dd590b0dafb0e ./findme/.git/needle-in-git.txt
+git proj-clean HEAD=2a1ab7b4a9c33bafe90c88388d7d53b8af4ee1fc status-sha=b01d47239eadcff7306b9dbcde2c2dca322726563c9846fe7af742687f2cb5e5
+git proj-dirty HEAD=bc6153d53efc79c624e668d6272a386c57b2f588 status-sha=711ef940dbd154a1cf4f6449a79cd388013e00067b13b8372a54f451e2f75137
+git proj-ahead HEAD=2b32ee5d929c3332d5eb36d8751e2082f8744cd7 status-sha=4bd506e2fb62e6a865c699de1ba0168d4b7f3b82b911a743f09f596cac0c0e15
+git proj-detached HEAD=7a4c3336c42c12fcd7b510bbb29fd3be8107db83 status-sha=772f84efa90338d3e99ac69f859d9f5f67006787e44615c6b52610fd905993f4
+git proj-canary HEAD=6c03f8fe26c4a29ad037a63595498a754cb08c73 status-sha=(not run in the manifest: canary repo)
+git proj-canary-filter HEAD=191d4d90803fc3ef3196428d2acd855de2b4b0e1 status-sha=(not run in the manifest: canary repo)
+git proj-ahead-upstream.git main=989f277e951822db512179d542a733eb62a38403
+git /srv/ws-other/proj-other HEAD-ref=ref: refs/heads/main main=58e2a06fa7059721f314f2a2779da009272ef041 owner=consolupw:consolupw
+f 644 consolupw:consolupw 86 708af7e010d76fc8c333c52a0dd746b7f2e914b94d0c3bcd50ebd15c716673af /srv/ws-other/proj-other/README.md
+f 644 consolupw:consolupw 18 3f015afa6ad409be5efd66d33c266997c2069b58f3be309aab6e10c0210fa455 /srv/ws-other/proj-other/owner.txt
+f 600 root:root 3711 95d20018575a2513244785af45944dd9c7d1e14fb4145cca927ff623248c2241 /var/log/consolu-fixture/root-only.log
+f 644 root:root 1211 8938ca69920ce7b8462169383f6d9fa196415ed3c4be97994334a94c7b6c3d7a /var/log/consolu-fixture/readable.log
+d 755 root:root /var/log/consolu-fixture
+d 1777 consolu:consolu ./canary
+d 1777 consolu:consolu ./canary-extra
+d 755 consolu:consolu ./shim-state
+d 755 consolu:consolu ./shim-data/live
+f 666 consolu:consolu ./shim-calls.log
+f 666 consolu:consolu ./shim-ok.log

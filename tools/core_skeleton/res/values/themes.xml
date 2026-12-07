@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app-core skeleton build only (CONSOLU_SKELETON=1): placeholder theme. The real one is lane ui's res/values/themes.xml. -->
+<resources>
+    <style name="Theme.Consolu" parent="@android:style/Theme.DeviceDefault.DayNight" />
+    <color name="ic_launcher_bg_placeholder">#FFF2A93B</color>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui: view ids used from code (custom accessibility actions, saved state). -->
+<resources>
+    <item name="cl_a11y_0" type="id"/>
+    <item name="cl_a11y_1" type="id"/>
+    <item name="cl_a11y_2" type="id"/>
+    <item name="cl_a11y_3" type="id"/>
+    <item name="cl_a11y_4" type="id"/>
+    <item name="cl_a11y_5" type="id"/>
+    <item name="cl_a11y_6" type="id"/>
+    <item name="cl_a11y_7" type="id"/>
+    <item name="cl_hosts_scroll" type="id"/>
+    <item name="cl_editor_scroll" type="id"/>
+    <item name="cl_vault_scroll" type="id"/>
+    <item name="cl_settings_scroll" type="id"/>
+    <item name="cl_sessions_scroll" type="id"/>
+</resources>

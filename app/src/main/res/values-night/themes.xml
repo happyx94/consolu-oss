@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui. Dark variant of Theme.Consolu (see values/themes.xml). -->
+<resources>
+    <style name="Theme.Consolu.Base" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/cl_bg</item>
+        <item name="android:colorBackground">@color/cl_bg</item>
+        <item name="android:colorAccent">@color/cl_accent_text</item>
+        <item name="android:colorPrimary">@color/cl_accent</item>
+        <item name="android:colorControlActivated">@color/cl_accent_text</item>
+        <item name="android:colorControlHighlight">@color/cl_ripple</item>
+        <item name="android:colorEdgeEffect">@color/cl_accent</item>
+        <item name="android:textColorPrimary">@color/cl_text</item>
+        <item name="android:textColorSecondary">@color/cl_muted</item>
+        <item name="android:textColorHint">@color/cl_muted</item>
+        <item name="android:textColorHighlight">@color/cl_accent_soft</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowSplashScreenBackground">@color/cl_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/cl_launcher_ink</item>
+    </style>
+</resources>

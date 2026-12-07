@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lu Labs · Consolu 1.0「Polish」，lane settings10：設定（文字大小、終端機文字大小、備份數量）與無障礙標籤。
+     與 values/p10s_strings.xml 相同的鍵。 -->
+<resources>
+    <!-- P-1：設定 › 外觀 › 文字大小 -->
+    <string name="p10s_textsize_title">文字大小</string>
+    <string name="p10s_textsize_follow">跟隨系統</string>
+    <string name="p10s_textsize_large">大</string>
+    <string name="p10s_textsize_largest">最大</string>
+    <string name="p10s_textsize_follow_desc">與手機的字型大小相同</string>
+    <string name="p10s_textsize_large_desc">約為標準大小的 1.3 倍</string>
+    <string name="p10s_textsize_largest_desc">約為標準大小的 2 倍</string>
+    <string name="p10s_textsize_sheet_body">調整 Consolu 每個畫面的文字大小，不會小於手機本身的字型大小。</string>
+    <string name="p10s_textsize_note">終端機文字的大小另外在下方的「終端機」區段設定。</string>
+    <string name="p10s_term_font_title">終端機文字大小</string>
+
+    <!-- 備份：這支手機上的數量 -->
+    <string name="p10s_backup_on_phone">這支手機上：%1$s</string>
+    <plurals name="p10s_n_projects">
+        <item quantity="other">%d 個專案資料夾</item>
+    </plurals>
+    <string name="p10s_imp_projects">專案資料夾</string>
+
+    <!-- 1.0 settings10r2（ux-1.0a UX10-12）：工作階段「通訊埠轉送」面板空白時，連到主機本身的轉送規則。%1$s = 主機名稱。 -->
+    <string name="p10s_fwd_edit_host">編輯 %1$s 的通訊埠轉送</string>
+</resources>

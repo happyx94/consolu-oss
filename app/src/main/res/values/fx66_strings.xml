@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.10 fix66 (C43-B, rev-vc56b NIT-2): the backup restore result's note for restored hosts whose user name has a hidden text-direction mark (they are restored as stored; the editor offers Remove hidden marks). Same keys as values-zh-rTW/fx66_strings.xml. -->
+<resources>
+    <plurals name="fx66_imp_hidden_marks">
+        <item quantity="one">%d host has a hidden mark in its user name — open it to fix</item>
+        <item quantity="other">%d hosts have a hidden mark in their user names — open each to fix</item>
+    </plurals>
+    <!-- rev-vc57 NIT-3: exactly one such host → named. %1$s = the host's name as shown in the Hosts list. -->
+    <string name="fx66_imp_hidden_mark_named">“%1$s” has a hidden mark in its user name — open it to fix</string>
+</resources>

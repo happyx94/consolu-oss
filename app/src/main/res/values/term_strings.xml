@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane term (Consolu 0.1): strings for com.lulabs.consolu.term (looked up by name; English fallbacks in code). -->
+<resources>
+    <string name="term_a11y_terminal">Terminal</string>
+    <string name="term_clip_label">Terminal</string>
+    <string name="term_copy">Copy</string>
+    <string name="term_paste">Paste</string>
+    <string name="term_close">Close</string>
+    <string name="term_reconnect">Reconnect</string>
+    <!-- fix12 (RC10-E01): dim line after the old shell's text when a reconnect brings a new shell. -->
+    <string name="term_reconnected_divider">── Reconnected · new shell ──</string>
+    <string name="term_restart">Restart</string>
+
+    <string name="term_exit_status">Shell ended (exit %1$d)</string>
+    <string name="term_exit_signal">Shell ended (%1$s)</string>
+    <string name="term_exit_disconnected">Disconnected</string>
+    <string name="term_exit_disconnected_reason">Disconnected: %1$s</string>
+    <string name="term_exit_error">Connection error</string>
+    <string name="term_exit_error_reason">Connection error: %1$s</string>
+    <string name="term_exit_closed">Session closed</string>
+
+    <string name="term_status_live">connected</string>
+    <string name="term_status_connecting">connecting</string>
+    <string name="term_status_disconnected">disconnected</string>
+    <string name="term_status_ended">ended</string>
+    <string name="term_tab_current">current</string>
+    <string name="term_tab_new">New session</string>
+
+    <string name="term_sugg_history">From history</string>
+    <string name="term_sugg_snippet">Snippet</string>
+    <string name="term_sugg_key">Key</string>
+    <string name="term_kb_toggle">Show or hide keyboard</string>
+
+    <string name="term_key_esc">Escape</string>
+    <string name="term_key_tab">Tab</string>
+    <string name="term_key_ctrl">Control</string>
+    <string name="term_key_alt">Alt</string>
+    <string name="term_key_home">Home</string>
+    <string name="term_key_end">End</string>
+    <string name="term_key_pgup">Page up</string>
+    <string name="term_key_pgdn">Page down</string>
+    <string name="term_key_del">Delete</string>
+    <string name="term_key_ins">Insert</string>
+    <string name="term_key_left">Left arrow</string>
+    <string name="term_key_up">Up arrow</string>
+    <string name="term_key_down">Down arrow</string>
+    <string name="term_key_right">Right arrow</string>
+    <string name="term_key_char">%1$s key</string>
+    <string name="term_state_off">Off</string>
+    <string name="term_state_on">On, next key only</string>
+    <string name="term_state_locked">Locked on</string>
+
+    <!-- lane ux-fix (Nov 11 2026): key bar alternates + D-pad (M2/S9), Settings key bar compact + Language (L1) -->
+    <string name="term_key_alt_a11y">%1$s, long-press for %2$s</string>
+    <string name="term_key_dpad">Arrow pad</string>
+    <string name="term_kb_compact_title">Compact key bar (one row)</string>
+    <string name="term_kb_compact_desc">The four arrows share one key: tap its edge or swipe.</string>
+    <string name="term_kb_wrap_note">Keys that don\'t fit one row move to a second row, so every key stays easy to tap.</string>
+    <string name="term_kb_summary_compact">%1$s · one row</string>
+    <string name="term_lang_title">Language</string>
+    <string name="term_lang_system">System default</string>
+    <string name="term_lang_en">English</string>
+    <string name="term_lang_zh_tw">繁體中文</string>
+
+    <!-- lane fix4-ws (Nov 11 2026): RC3-01 notification, RC3-10 connect step line, RC3-11 neutral cancel card -->
+    <string name="term_notif_none">No open sessions</string>
+    <string name="term_stage_access_ok">Cloudflare Access passed</string>
+    <string name="term_stage_access_sign_in">Waiting for you to sign in to Cloudflare Access</string>
+    <string name="term_stage_hostkey">Waiting for you to check the host key</string>
+    <string name="term_stage_password">Waiting for your password</string>
+    <string name="term_stage_answers">Waiting for your sign-in answers</string>
+    <string name="term_cancelled_title">Sign-in canceled</string>
+    <string name="term_cancelled_body">Signing in to %1$s was canceled before it finished. Try again when you\'re ready.</string>
+
+    <!-- lane fix4-ws (Nov 11 2026): RC3-06 key bar editor, keys that are on but not drawn -->
+    <string name="term_kb_not_in_compact">Not shown in the one-row bar</string>
+    <string name="term_kb_not_on_screen">Doesn\'t fit on this screen</string>
+    <string name="term_kb_hidden_a11y">%1$s, %2$s</string>
+
+    <!-- lane fix4-polish (Nov 11 2026): F4-NIT-9 prompt nobody answered (10-minute timeout), not a user cancel -->
+    <string name="term_prompt_timeout_title">Sign-in timed out</string>
+    <string name="term_prompt_timeout_body">Consolu waited 10 minutes for your answer, then stopped signing in to %1$s. Try again when you\'re ready.</string>
+
+    <!-- lane fix7-ws (Nov 11 2026): RC5-04 keyboard shortcuts list (Meta+/): Shift+PageUp / PageDown scroll the scrollback -->
+    <string name="term_ks_scroll_up">Scroll up one screen</string>
+    <string name="term_ks_scroll_down">Scroll down one screen</string>
+
+    <!-- lane term-polish (Consolu 0.2, Nov 11 2026): Files entry points, cd into a folder from Files, terminal colours -->
+    <string name="term_ws_show_in_files">Show in Files</string>
+    <string name="term_ws_files_offline">Files opens once this session is connected</string>
+    <string name="term_cd_copied">The shell isn\'t at a prompt, so the cd command was copied. Paste it when you\'re ready.</string>
+    <string name="term_cd_unsafe">That folder\'s name has a control character or a backslash, so Consolu didn\'t type it. Use cd yourself.</string>
+    <string name="term_colours_title">Colors</string>
+    <string name="term_colours_follow">Match app</string>
+    <string name="term_colours_note">Match app uses the theme above. The key bar and session chips change with the terminal.</string>
+    <!-- 0.5 SN-6 (term05 REQUEST 1): one-time toast on the first long-press that only types -->
+    <string name="term_hold_typed_hint">Typed — press Enter to run</string>
+</resources>

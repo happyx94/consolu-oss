@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.20 C54-B (fix83): Files back-off cap (rev-vc66b NIT-2), Review's blocked Save (rev-vc66 NIT-5), Duplicate lines (scope i). -->
+<resources>
+    <string name="fl_sftp_keeps_closing">The server\'s file service (sftp-server) keeps closing right after it starts.</string>
+    <string name="ed_sv_save_blocked">Save… (check failed)</string>
+    <string name="ed_sv_save_blocked_a11y">Save is blocked: the syntax check failed. Opens a sheet with the reason and Go to line.</string>
+    <string name="ed_dup_lines">Duplicate lines</string>
+</resources>

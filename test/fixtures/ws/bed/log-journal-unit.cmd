@@ -1,0 +1,1 @@
+sh -c 'command -v journalctl >/dev/null 2>&1 || { printf '\''@@ws nojournal'\\'n'\''; exit 3; }; { journalctl --no-pager -o short-iso -n 41 -f -u '\''demo-api.service'\'' 2>&1 & p=$'\!'; { read -r x <&3; kill $p; } >/dev/null 2>&1 & w=$'\!'; wait $p; r=$?; kill $w 2>/dev/null; exit $r; } 3<&0'

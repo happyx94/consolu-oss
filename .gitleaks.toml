@@ -1,0 +1,9 @@
+# gitleaks config: default rules, plus one reviewed path allowlist.
+# test/jvm/net/vectors/nacl_box_vectors.txt holds throwaway NaCl test vectors (random keys, fake unsigned JWTs);
+# its line format can't carry inline gitleaks:allow markers.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "NaCl crypto_box test vectors (synthetic)"
+paths = ['''^test/jvm/net/vectors/nacl_box_vectors\.txt$''']

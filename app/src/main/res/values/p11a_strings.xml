@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.1, lane fix47 (NIT polish for 1.1.0 vc45). EN; zh-TW has the same keys (values-zh-rTW/p11a_strings.xml). -->
+<resources>
+    <!-- UX43-7: host editor plain Save (not Save & connect) on a host with a live session, after a connection field changed;
+         a snack on the screen the editor returns to (Workspace or Hosts), no action. Count-neutral on purpose. -->
+    <string name="p11a_saved_old_settings">Saved. Open sessions keep the old settings until you reconnect.</string>
+</resources>

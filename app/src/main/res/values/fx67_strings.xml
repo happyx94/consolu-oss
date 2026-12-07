@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.11 fix67 (C44-C, rev-vc58 SHOULD-1): never shown. The language the app's resources RESOLVE to right now, read
+     through AppText so code outside a screen (key-import errors built in core/keys with en + zhTW texts) picks the same
+     language as the UI, by the system's own resource matching (zh-CN → English, zh-HK → 繁體). Must stay "en" here and
+     "zh-TW" in values-zh-rTW/fx67_strings.xml. -->
+<resources>
+    <string name="fx67_text_lang">en</string>
+</resources>

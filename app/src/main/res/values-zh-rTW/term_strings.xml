@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane term (Consolu 0.1): 繁體中文（台灣）. Terms follow lane ui's strings (工作階段、指令片段、已中斷連線). -->
+<resources>
+    <string name="term_a11y_terminal">終端機</string>
+    <string name="term_clip_label">終端機</string>
+    <string name="term_copy">複製</string>
+    <string name="term_paste">貼上</string>
+    <string name="term_close">關閉</string>
+    <string name="term_reconnect">重新連線</string>
+    <!-- 1.2.8 fix61: same words as p10h_ws_reconnected_shell (「已重新連線・新的 shell」). -->
+    <string name="term_reconnected_divider">── 已重新連線・新的 shell ──</string>
+    <string name="term_restart">重新開始</string>
+
+    <string name="term_exit_status">shell 已結束（結束代碼 %1$d）</string>
+    <string name="term_exit_signal">shell 已結束（%1$s）</string>
+    <string name="term_exit_disconnected">已中斷連線</string>
+    <string name="term_exit_disconnected_reason">已中斷連線：%1$s</string>
+    <string name="term_exit_error">連線錯誤</string>
+    <string name="term_exit_error_reason">連線錯誤：%1$s</string>
+    <string name="term_exit_closed">工作階段已關閉</string>
+
+    <string name="term_status_live">已連線</string>
+    <string name="term_status_connecting">連線中</string>
+    <string name="term_status_disconnected">已中斷連線</string>
+    <string name="term_status_ended">已結束</string>
+    <string name="term_tab_current">目前</string>
+    <string name="term_tab_new">新工作階段</string>
+
+    <string name="term_sugg_history">來自記錄</string>
+    <string name="term_sugg_snippet">指令片段</string>
+    <string name="term_sugg_key">按鍵</string>
+    <string name="term_kb_toggle">顯示或隱藏鍵盤</string>
+
+    <string name="term_key_esc">Esc 鍵</string>
+    <string name="term_key_tab">Tab 鍵</string>
+    <string name="term_key_ctrl">Ctrl 鍵</string>
+    <string name="term_key_alt">Alt 鍵</string>
+    <string name="term_key_home">Home 鍵</string>
+    <string name="term_key_end">End 鍵</string>
+    <string name="term_key_pgup">上一頁</string>
+    <string name="term_key_pgdn">下一頁</string>
+    <string name="term_key_del">刪除</string>
+    <string name="term_key_ins">插入</string>
+    <string name="term_key_left">向左鍵</string>
+    <string name="term_key_up">向上鍵</string>
+    <string name="term_key_down">向下鍵</string>
+    <string name="term_key_right">向右鍵</string>
+    <string name="term_key_char">「%1$s」鍵</string>
+    <string name="term_state_off">關閉</string>
+    <string name="term_state_on">開啟，僅套用下一個按鍵</string>
+    <string name="term_state_locked">已鎖定開啟</string>
+
+    <!-- lane ux-fix (Nov 11 2026): key bar alternates + D-pad (M2/S9), Settings key bar compact + Language (L1) -->
+    <string name="term_key_alt_a11y">%1$s，長按可輸入 %2$s</string>
+    <string name="term_key_dpad">方向鍵</string>
+    <string name="term_kb_compact_title">精簡按鍵列（單列）</string>
+    <string name="term_kb_compact_desc">四個方向鍵合併成一個鍵：點按邊緣或滑動即可。</string>
+    <string name="term_kb_wrap_note">一列放不下的按鍵會移到第二列，每個鍵都好按。</string>
+    <string name="term_kb_summary_compact">%1$s・單列</string>
+    <string name="term_lang_title">語言</string>
+    <string name="term_lang_system">系統預設</string>
+    <string name="term_lang_en">English</string>
+    <string name="term_lang_zh_tw">繁體中文</string>
+
+    <!-- lane fix4-ws (Nov 11 2026): RC3-01 notification, RC3-10 connect step line, RC3-11 neutral cancel card -->
+    <string name="term_notif_none">沒有開啟中的工作階段</string>
+    <string name="term_stage_access_ok">已通過 Cloudflare Access</string>
+    <string name="term_stage_access_sign_in">正在等你登入 Cloudflare Access</string>
+    <string name="term_stage_hostkey">正在等你確認主機金鑰</string>
+    <string name="term_stage_password">正在等你輸入密碼</string>
+    <string name="term_stage_answers">正在等你回答登入問題</string>
+    <string name="term_cancelled_title">已取消登入</string>
+    <string name="term_cancelled_body">%1$s 的登入在完成前就取消了。準備好時再試一次。</string>
+
+    <!-- lane fix4-ws (Nov 11 2026): RC3-06 key bar editor, keys that are on but not drawn -->
+    <string name="term_kb_not_in_compact">單列按鍵列不會顯示這個鍵</string>
+    <string name="term_kb_not_on_screen">這個螢幕放不下這個鍵</string>
+    <string name="term_kb_hidden_a11y">%1$s，%2$s</string>
+
+    <!-- lane fix4-polish (Nov 11 2026): F4-NIT-9 prompt nobody answered (10-minute timeout), not a user cancel -->
+    <string name="term_prompt_timeout_title">登入逾時</string>
+    <string name="term_prompt_timeout_body">Consolu 等了 10 分鐘都沒收到你的回答，所以先停止登入 %1$s。準備好時再試一次。</string>
+
+    <!-- lane fix7-ws (Nov 11 2026): RC5-04 鍵盤快速鍵清單 (Meta+/)：Shift+PageUp / PageDown 捲動終端機的捲動記錄 -->
+    <string name="term_ks_scroll_up">向上捲動一個畫面</string>
+    <string name="term_ks_scroll_down">向下捲動一個畫面</string>
+
+    <!-- lane term-polish (Consolu 0.2, Nov 11 2026)：「檔案」入口、從「檔案」cd 到資料夾、終端機配色 -->
+    <string name="term_ws_show_in_files">在「檔案」中顯示</string>
+    <string name="term_ws_files_offline">這個工作階段連線後才能開啟「檔案」</string>
+    <string name="term_cd_copied">shell 目前不在提示字元，所以已複製 cd 指令。準備好時再貼上。</string>
+    <string name="term_cd_unsafe">這個資料夾名稱含有控制字元或反斜線，所以 Consolu 沒有輸入它。請自行輸入 cd。</string>
+    <string name="term_colours_title">配色</string>
+    <string name="term_colours_follow">跟隨 App</string>
+    <string name="term_colours_note">「跟隨 App」會使用上方的主題。按鍵列和工作階段標籤會跟著終端機一起變色。</string>
+    <!-- 0.5 SN-6 (term05 REQUEST 1) -->
+    <string name="term_hold_typed_hint">已輸入，按 Enter 執行</string>
+</resources>

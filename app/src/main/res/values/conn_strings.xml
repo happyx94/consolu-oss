@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2 lane conn-fix: connection layer strings (prompt queue OBS-RC7-1, connection health). Prefix cn_. -->
+<resources>
+    <plurals name="cn_pw_share">
+        <item quantity="one">Use for %1$d waiting session of %2$s</item>
+        <item quantity="other">Use for %1$d waiting sessions of %2$s</item>
+    </plurals>
+    <string name="cn_pw_share_desc">Kept in memory only for those sign-ins, then erased</string>
+    <string name="cn_ws_info_health">Connection health</string>
+    <!-- Settings → Background connections section, switch row above Battery -->
+    <string name="cn_set_bg_title">Stay connected in the background</string>
+    <string name="cn_set_bg_summary">While a session is open and you use other apps, keeps the phone awake for up to an hour. Uses a little more battery.</string>
+    <!-- D1: a new Client ID needs its Client Secret (host editor field error / route test summary) -->
+    <string name="cn_err_cf_secret_needed">Enter the Client Secret for this new Client ID</string>
+    <string name="cn_rt_secret_needed">To test a new Client ID, enter its Client Secret too</string>
+    <!-- U4 (C03): Vault "Remove this service token?" when no host uses it -->
+    <string name="cn_vault_token_remove_unused">No host uses it. Removing it only deletes the saved Client ID and Client Secret from this phone.</string>
+    <!-- RC9-E16 (fix10b-core): Files / Browse as root when the server refuses a new channel (MaxSessions used up on this connection) -->
+    <string name="cn_err_channel_refused">The server won\'t open more channels on this connection. Try again to start a fresh connection.</string>
+    <!-- 0.3 lane conn03 (RC12-X03): keys typed while RECONNECTING are held, then offered without Enter -->
+    <plurals name="cn_held_keys">
+        <item quantity="one">%d key held for after reconnecting</item>
+        <item quantity="other">%d keys held for after reconnecting</item>
+    </plurals>
+    <string name="cn_held_title">Typed while reconnecting · not run</string>
+    <string name="cn_held_paste">Paste</string>
+    <string name="cn_held_discard">Discard</string>
+    <plurals name="cn_held_more">
+        <item quantity="one">+%d more line</item>
+        <item quantity="other">+%d more lines</item>
+    </plurals>
+    <string name="cn_held_a11y">Typed while reconnecting, not run: %1$s. Paste puts it at the new prompt without pressing Enter.</string>
+    <string name="cn_held_discarded">Discarded what you typed while reconnecting</string>
+    <!-- 0.3 conn03 (RC12-X02): after an automatic reconnect of a host without tmux (once per host per app start) -->
+    <string name="cn_tmux_tip">Reconnected in a new shell. Turn on “Attach to tmux” for this host to keep your work across drops.</string>
+    <!-- 0.3 conn03 (RC12-X03): workspace Host info sheet, this host's last drops (QA) -->
+    <string name="cn_ws_info_drops">Recent drops</string>
+    <!-- 0.3 conn03 (RC11-X02): Xiaomi HyperOS needs a second switch besides battery saver -->
+    <string name="cn_bat_xiaomi_autostart">On Xiaomi phones also turn on Autostart (App info → Autostart). Consolu never changes these settings itself.</string>
+    <!-- 0.4 lane net04 (P-5): jump hosts. Prompt sheets (host key, password, one-time code, Cloudflare sign-in) of a hop -->
+    <string name="cn_hop_prompt">Jump host %1$d of %2$d · on the way to %3$s</string>
+    <!-- connecting card / stage line while a hop connects: "via bastion (1/2)" -->
+    <string name="cn_hop_stage">via %1$s (%2$d/%3$d)</string>
+    <!-- failure card: which hop the failure happened on -->
+    <string name="cn_hop_failed_on">On jump host %1$d of %2$d · %3$s</string>
+    <!-- error card for FailureCause.JUMP_INVALID and the jump_* netCodes (ui/common Fmt.error, REQUEST R1) -->
+    <string name="cn_err_jump_title">Can\'t use the jump hosts</string>
+    <string name="cn_err_jump_no_hops">No jump hosts are set for this host. Edit the host and pick at least one.</string>
+    <string name="cn_err_jump_too_many">Consolu goes through at most 3 jump hosts. Edit the host and remove some.</string>
+    <string name="cn_err_jump_self">This host is set as its own jump host. Edit the host and pick another one.</string>
+    <string name="cn_err_jump_duplicate">The same jump host is in the route twice. Edit the host and remove the repeat.</string>
+    <string name="cn_err_jump_unknown_hop">A jump host of this host was deleted. Edit the host and pick another one.</string>
+    <string name="cn_err_jump_hop_is_jump">%s goes through jump hosts itself. A jump host has to connect directly or through Cloudflare.</string>
+    <string name="cn_err_jump_unsupported">This connection can\'t go through jump hosts.</string>
+    <string name="cn_err_jump_prohibited">%s doesn\'t allow forwarding (AllowTcpForwarding is off on that server).</string>
+    <string name="cn_err_jump_unreachable">%s couldn\'t reach the next server. Check that server\'s name and port.</string>
+    <string name="cn_err_jump_unreachable_to">%1$s couldn\'t reach %2$s. Check its name and port.</string>
+    <!-- "Test route" on a Jump host (ui/port, REQUEST R2) -->
+    <string name="cn_rt_jump">A route test checks one server. Test the first jump host instead.</string>
+    <!-- 0.4 net04 (drops04 F3): snack after an automatic reconnect whose drop was a reset on the way through Cloudflare (SessionInfo.pathChanged) -->
+    <string name="cn_reconnected_path">The network path to Cloudflare changed — reconnected</string>
+    <!-- 0.4 net04: ongoing notification (P-9 counts-only while the app lock is on; forward count always) -->
+    <plurals name="cn_notif_forwards">
+        <item quantity="one">%d port forward on</item>
+        <item quantity="other">%d port forwards on</item>
+    </plurals>
+    <plurals name="cn_notif_reconnecting_n">
+        <item quantity="one">%d reconnecting</item>
+        <item quantity="other">%d reconnecting</item>
+    </plurals>
+    <!-- 0.4 net04 (ui04-power R1): key bar Snippets key — editor cap label / spoken name -->
+    <string name="cn_key_snip">Snip</string>
+    <string name="cn_key_snip_name">Open snippets</string>
+</resources>

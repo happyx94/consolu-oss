@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane home10. Prefix p10h_. Same keys as values/p10h_strings.xml. Terms per DESIGN §8 (separator 「・」). -->
+<resources>
+    <string name="p10h_ws_reconnected_shell">已重新連線・新的 shell</string>
+    <string name="p10h_ws_reconnected_tmux">已重新連線・已接回 tmux</string>
+    <string name="p10h_ws_reconnected_path_shell">到 Cloudflare 的網路路徑變了，已在新的 shell 重新連線</string>
+    <string name="p10h_err_channel_refused_connect_b">伺服器已接受登入，但拒絕為這次連線開啟終端機。請再試一次。如果一直發生，可能是伺服器限制了每條連線的工作階段數（sshd_config 的 MaxSessions）。</string>
+    <string name="p10h_glance_cpu_measuring">測量中…</string>
+</resources>

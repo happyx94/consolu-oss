@@ -1,0 +1,1 @@
+sh -c 'command -v docker >/dev/null 2>&1 || { printf '\''@@ws nodocker'\\'n'\''; exit 3; }; exec docker logs --tail 100 -f --timestamps -- '\''no-such-container'\'' 2>&1'

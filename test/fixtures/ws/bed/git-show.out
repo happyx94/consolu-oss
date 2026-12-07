@@ -1,0 +1,32 @@
+bc6153d53efc79c624e668d6272a386c57b2f588bc6153dLu Labs Fixture13 days agomain: line 3, add both-added.txt, edit deleted-by-them.txt
+---
+ both-added.txt      | 1 +
+ conflict.txt        | 2 +-
+ deleted-by-them.txt | 1 +
+ 3 files changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/both-added.txt b/both-added.txt
+new file mode 100644
+index 0000000..27f5997
+--- /dev/null
++++ b/both-added.txt
+@@ -0,0 +1 @@
++both added: main version
+diff --git a/conflict.txt b/conflict.txt
+index ad82483..e86f786 100644
+--- a/conflict.txt
++++ b/conflict.txt
+@@ -1,5 +1,5 @@
+ line 1
+ line 2
+-line 3 base
++line 3 main side
+ line 4
+ line 5
+diff --git a/deleted-by-them.txt b/deleted-by-them.txt
+index 741a989..a514b6d 100644
+--- a/deleted-by-them.txt
++++ b/deleted-by-them.txt
+@@ -1 +1,2 @@
+ will be edited on main and deleted on feature
++edited on main

@@ -1,0 +1,32 @@
+#!/bin/bash
+# docker — Consolu 1.0 test bed, user glance2 only (lane testbed10, Nov 15, 2026). Installed at
+# /usr/local/lib/consolu-tb10/g2bin/docker (g2bin is first in glance2's PATH). Four synthetic containers (3 running, 1 exited 0) for
+# the 2nd Glance card set; `logs` prints synthetic lines (with -f: one line every 2 s, at most 300). Runs nothing, touches no Docker.
+names=(media-sync home-dns photo-index cron-mailer)
+imgs=(syncthing/syncthing:2.1 pihole/pihole:2026.11 ghcr.io/immich-app/immich-server:v2.3 alpine:3.24)
+states=(running running running exited)
+stats=('Up 3 days (healthy)' 'Up 6 days' 'Up 41 hours' 'Exited (0) 7 hours ago')
+sub=${1:-}; [ $# -gt 0 ] && shift
+case $sub in
+  ps)
+    all=0; fmt=""
+    while [ $# -gt 0 ]; do case $1 in -a|--all) all=1 ;; --format) shift; fmt=${1:-} ;; --format=*) fmt=${1#--format=} ;; esac; shift; done
+    for i in 0 1 2 3; do
+      [ $all = 0 ] && [ "${states[$i]}" != running ] && continue
+      if [ -n "$fmt" ]; then printf '%s\t%s\t%s\t%s\n' "${names[$i]}" "${imgs[$i]}" "${states[$i]}" "${stats[$i]}"
+      else printf '%s  %s  %s  %s\n' "${names[$i]}" "${imgs[$i]}" "${states[$i]}" "${stats[$i]}"; fi
+    done
+    exit 0 ;;
+  logs)
+    follow=0; name=""
+    while [ $# -gt 0 ]; do case $1 in -f|--follow|-ft|-tf) follow=1 ;; -n|--tail|--since|--until) shift ;; -*) ;; *) name=$1 ;; esac; shift; done
+    ok=0; for n in "${names[@]}"; do [ "$n" = "$name" ] && ok=1; done
+    if [ $ok = 0 ]; then echo "Error response from daemon: No such container: $name" >&2; exit 1; fi
+    for i in 1 2 3 4 5; do printf '%(%Y-%m-%dT%H:%M:%S)TZ %s: synthetic line %d (Consolu test bed)\n' -1 "$name" "$i"; done
+    if [ $follow = 1 ]; then
+      for i in $(seq 6 305); do sleep 2; printf '%(%Y-%m-%dT%H:%M:%S)TZ %s: synthetic line %d\n' -1 "$name" "$i" || exit 0; done
+    fi
+    exit 0 ;;
+esac
+echo "docker (Consolu test bed, glance2): only 'ps' and 'logs' are modelled" >&2
+exit 1

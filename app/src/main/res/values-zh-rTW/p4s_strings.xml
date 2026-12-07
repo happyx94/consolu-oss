@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4「Power」ui04-sec 的 zh-TW 字串：與 values/p4s_strings.xml 同名、同格式參數。用語依 POWER_CONTRACT §5
+     （應用程式鎖定・自動鎖定・立即・在「最近使用」中隱藏內容・加密備份・匯出・匯入・備份密碼・跳板主機）。 -->
+<resources>
+    <!-- 路線標籤（Fmt.routeLabel） -->
+    <string name="p4s_route_jump">跳板主機</string>
+    <string name="p4s_route_jump_short">跳板</string>
+
+    <!-- 設定 → 安全性 -->
+    <string name="p4s_set_security">安全性</string>
+    <string name="p4s_lock_title">應用程式鎖定</string>
+    <string name="p4s_lock_desc">開啟 Consolu 時要求指紋或螢幕鎖定驗證。鎖定時工作階段、通訊埠轉送和傳輸仍會繼續執行。</string>
+    <string name="p4s_lock_unavailable">請先為這支手機設定螢幕鎖定，才能使用應用程式鎖定。</string>
+    <string name="p4s_lock_unavailable_hw">這支手機目前無法使用應用程式鎖定。</string>
+    <string name="p4s_lock_open_security">開啟安全性設定</string>
+    <string name="p4s_lock_after_title">自動鎖定</string>
+    <string name="p4s_lock_after_desc">Consolu 在背景多久後鎖定</string>
+    <string name="p4s_lock_after_off">請先開啟應用程式鎖定。</string>
+    <string name="p4s_lock_after_sheet_body">Consolu 每次重新啟動時也會鎖定。</string>
+    <string name="p4s_lock_after_0">立即</string>
+    <string name="p4s_lock_after_60">1 分鐘後</string>
+    <string name="p4s_lock_after_300">5 分鐘後</string>
+    <string name="p4s_lock_after_900">15 分鐘後</string>
+    <string name="p4s_lock_after_short_0">立即</string>
+    <string name="p4s_lock_after_short_60">1 分鐘</string>
+    <string name="p4s_lock_after_short_300">5 分鐘</string>
+    <string name="p4s_lock_after_short_900">15 分鐘</string>
+    <string name="p4s_recents_title">在「最近使用」中隱藏內容</string>
+    <string name="p4s_recents_desc">「最近使用」只會顯示空白卡片，也會阻擋對 Consolu 的螢幕截圖和螢幕錄影。</string>
+    <string name="p4s_lock_turned_on">已開啟應用程式鎖定</string>
+    <string name="p4s_lock_turned_off">已關閉應用程式鎖定</string>
+    <string name="p4s_lock_failed">應用程式鎖定未變更：%1$s</string>
+    <string name="p4s_lock_failed_plain">應用程式鎖定未變更，請再試一次。</string>
+
+    <!-- 驗證提示（系統 BiometricPrompt 標題／副標題） -->
+    <string name="p4s_prompt_unlock_title">解鎖 Consolu</string>
+    <string name="p4s_prompt_on_title">開啟應用程式鎖定</string>
+    <string name="p4s_prompt_off_title">關閉應用程式鎖定</string>
+    <string name="p4s_prompt_sub">使用指紋或螢幕鎖定</string>
+
+    <!-- 鎖定畫面 -->
+    <string name="p4s_locked_title">Consolu 已鎖定</string>
+    <string name="p4s_locked_sub">工作階段和轉送仍在繼續執行，解鎖後即可查看。</string>
+    <string name="p4s_unlock">解鎖</string>
+    <string name="p4s_locked_error">無法解鎖：%1$s</string>
+    <string name="p4s_locked_unavailable">Consolu 目前無法要求指紋或螢幕鎖定驗證，請稍後再試。</string>
+    <string name="p4s_locked_no_screen_lock">這支手機已沒有螢幕鎖定，Consolu 無法確認是你本人。任何拿到這支手機的人都能開啟。</string>
+    <string name="p4s_locked_turn_off_open">關閉應用程式鎖定並開啟</string>
+
+    <!-- 設定 → 備份 -->
+    <string name="p4s_set_backup">備份</string>
+    <string name="p4s_export_row">匯出加密備份…</string>
+    <string name="p4s_export_row_desc">主機、金鑰、密碼、指令片段和設定存成一個檔案，以備份密碼加密</string>
+    <string name="p4s_import_row">匯入備份…</string>
+    <string name="p4s_import_row_desc">從 .consolu 備份檔還原</string>
+
+    <!-- 匯出面板 -->
+    <string name="p4s_exp_title">匯出加密備份</string>
+    <string name="p4s_exp_sub">所有內容在離開 Consolu 前都會先用你的備份密碼加密。</string>
+    <string name="p4s_exp_include_title">包含金鑰和已儲存的密碼</string>
+    <string name="p4s_exp_include_on">私密金鑰、已儲存的密碼和 Cloudflare 服務權杖都會放進檔案。</string>
+    <string name="p4s_exp_include_off">只有主機、已知主機、指令片段和設定。還原後需要重新加入金鑰和密碼。</string>
+    <string name="p4s_exp_signins">瀏覽器登入一律不會匯出：還原後請重新登入。</string>
+    <string name="p4s_exp_contents">備份內容：%1$s</string>
+    <string name="p4s_pass_field">備份密碼</string>
+    <string name="p4s_pass_confirm">再輸入一次</string>
+    <string name="p4s_pass_helper">至少 12 個字元。用幾個隨機的詞組合起來就很好。</string>
+    <string name="p4s_pass_short">至少需要 12 個字元（目前 %1$d 個）</string>
+    <string name="p4s_pass_mismatch">兩次輸入的備份密碼不一致</string>
+    <string name="p4s_pass_empty">請輸入備份密碼</string>
+    <string name="p4s_strength_weak">強度：弱</string>
+    <string name="p4s_strength_fair">強度：普通</string>
+    <string name="p4s_strength_good">強度：佳</string>
+    <string name="p4s_strength_strong">強度：強</string>
+    <string name="p4s_pass_warning">Consolu 無法找回這組備份密碼。沒有它，任何人都無法開啟這份備份，包括你自己。</string>
+    <string name="p4s_exp_go">選擇儲存位置</string>
+    <string name="p4s_exp_encrypting">加密中…</string>
+    <string name="p4s_exp_saving">儲存中…</string>
+    <string name="p4s_exp_saved">已儲存：%1$s</string>
+    <string name="p4s_exp_failed">無法儲存備份，請換個位置再試。</string>
+    <string name="p4s_no_picker">這支手機沒有可用來儲存或開啟檔案的檔案選擇器。</string>
+
+    <!-- 匯入面板 -->
+    <string name="p4s_imp_title">匯入備份</string>
+    <string name="p4s_imp_sub">選擇 .consolu 檔案，再輸入匯出時設定的備份密碼。</string>
+    <string name="p4s_imp_file">備份檔案</string>
+    <string name="p4s_imp_file_none">選擇檔案</string>
+    <string name="p4s_imp_reading">讀取中…</string>
+    <string name="p4s_imp_file_info">建立於 %1$s・Consolu %2$s</string>
+    <string name="p4s_imp_not_backup">這不是 Consolu 的備份檔。</string>
+    <string name="p4s_imp_too_big">這個檔案太大，不可能是 Consolu 備份（超過 16 MB）。</string>
+    <string name="p4s_imp_unreadable">無法讀取這個檔案。</string>
+    <string name="p4s_imp_newer">這份備份是由較新版的 Consolu 建立的。請先更新 Consolu 再匯入。</string>
+    <string name="p4s_imp_wrong">備份密碼錯誤，或檔案已損壞。</string>
+    <string name="p4s_imp_damaged">這個備份檔已損壞，無法開啟。</string>
+    <string name="p4s_imp_params">這個檔案需要的記憶體或時間超過 Consolu 的上限，因此不會開啟。</string>
+    <string name="p4s_imp_memory">記憶體不足，無法開啟備份。請關閉其他 App 後再試一次。</string>
+    <string name="p4s_exp_memory">記憶體不足，無法加密備份。請關閉其他 App 後再試一次。</string>
+    <string name="p4s_exp_too_big">這份備份會超過 16 MB，太大而無法儲存。</string>
+    <string name="p4s_exp_make_failed">無法建立備份，沒有儲存任何檔案。</string>
+    <string name="p4s_pass_min">請至少使用 12 個字元。</string>
+    <string name="p4s_imp_decrypt">解密</string>
+    <string name="p4s_imp_decrypting">解密中…</string>
+    <string name="p4s_imp_contents">備份內容</string>
+    <string name="p4s_imp_hosts">主機</string>
+    <string name="p4s_imp_keys">金鑰</string>
+    <string name="p4s_imp_passwords">已儲存的密碼</string>
+    <string name="p4s_imp_tokens">服務權杖</string>
+    <string name="p4s_imp_known">已知主機</string>
+    <string name="p4s_imp_snippets">指令片段</string>
+    <string name="p4s_imp_settings">設定</string>
+    <string name="p4s_imp_included">已包含</string>
+    <string name="p4s_imp_not_included">未包含</string>
+    <string name="p4s_imp_no_secrets_none">這份備份不含金鑰或密碼。</string>
+    <plurals name="p4s_imp_no_secrets">
+        <item quantity="other">這份備份不含金鑰或密碼：連線時會有 %d 台主機要求重新提供。</item>
+    </plurals>
+    <string name="p4s_imp_conflicts_title">Consolu 中已有</string>
+    <string name="p4s_imp_conflict_more">另外還有 %1$d 項</string>
+    <string name="p4s_imp_conflict_fp">相同金鑰</string>
+    <string name="p4s_imp_conflict_hostkey">主機金鑰不同（保留這支手機上的）</string>
+    <string name="p4s_imp_replace_title">取代現有項目</string>
+    <string name="p4s_imp_replace_off">Consolu 中已有的項目維持不變，只加入新的項目。</string>
+    <string name="p4s_imp_replace_on">Consolu 中已有的項目會被備份裡的版本覆寫。這支手機已信任的主機金鑰一律保留。</string>
+    <string name="p4s_imp_go">匯入</string>
+    <string name="p4s_imp_applying">匯入中…</string>
+    <string name="p4s_imp_done">已匯入：%1$s</string>
+    <string name="p4s_res_title">備份已還原</string>
+    <string name="p4s_res_needs_title">需要重新設定金鑰、密碼或權杖</string>
+    <string name="p4s_res_fix_key">請重新選擇它的金鑰</string>
+    <string name="p4s_res_fix_password">連線時會詢問密碼</string>
+    <string name="p4s_res_fix_token">目前改用瀏覽器登入。重新加入它的服務權杖即可改回。</string>
+    <string name="p4s_imp_nothing_new">沒有新的項目可匯入：所有內容都已在 Consolu 中。</string>
+    <string name="p4s_imp_failed">無法匯入備份。</string>
+    <plurals name="p4s_imp_fallbacks">
+        <item quantity="other">%d 台主機需要重新提供金鑰或密碼</item>
+    </plurals>
+
+    <!-- 結果中的數量（「已儲存：4 台主機、3 把金鑰、2 組密碼、5 個指令片段」） -->
+    <string name="p4s_list_sep">、</string>
+    <string name="p4s_n_nothing">目前沒有內容</string>
+    <plurals name="p4s_n_hosts">
+        <item quantity="other">%d 台主機</item>
+    </plurals>
+    <plurals name="p4s_n_keys">
+        <item quantity="other">%d 把金鑰</item>
+    </plurals>
+    <plurals name="p4s_n_passwords">
+        <item quantity="other">%d 組密碼</item>
+    </plurals>
+    <plurals name="p4s_n_tokens">
+        <item quantity="other">%d 組服務權杖</item>
+    </plurals>
+    <plurals name="p4s_n_snippets">
+        <item quantity="other">%d 個指令片段</item>
+    </plurals>
+    <plurals name="p4s_n_known">
+        <item quantity="other">%d 台已知主機</item>
+    </plurals>
+
+    <!-- 0.4 ui04-sec: jump-host card fallbacks (Fmt.jumpError). The card itself is net04's cn_err_jump_* / HopText;
+         these cover a hop-naming code that arrives without its hop, and JUMP_INVALID with no / an unknown code. -->
+    <string name="p4s_err_jump_nested_any_b">它的一台跳板主機本身也經由跳板主機連線。跳板主機必須直接連線，或經由 Cloudflare 連線。</string>
+    <string name="p4s_err_jump_prohibited_any_b">一台跳板主機不允許轉送（該伺服器的 AllowTcpForwarding 已關閉）。</string>
+    <string name="p4s_err_jump_unreach_any_b">一台跳板主機無法連到下一台伺服器。請檢查那台伺服器的名稱和通訊埠。</string>
+    <string name="p4s_err_jump_generic_b">Consolu 無法為 %1$s 設定跳板主機。請編輯主機並檢查它的跳板主機。</string>
+    <!-- secfix04 (review-sec-0.4 B-1 / B-2 / B-5 / L-3) -->
+    <plurals name="p4s_exp_unreadable">
+        <item quantity="other">有 %d 項機密資料無法讀取，未放進備份</item>
+    </plurals>
+    <plurals name="p4s_imp_keys_kept">
+        <item quantity="other">%d 個主機金鑰與備份不同，已保留這支手機上的版本</item>
+    </plurals>
+    <plurals name="p4s_imp_invalid">
+        <item quantity="other">已略過 %d 個無效項目</item>
+    </plurals>
+    <string name="p4s_lock_grace_caption">離開去選擇檔案或登入頁面時，3 分鐘內回來不需要解鎖。</string>
+</resources>

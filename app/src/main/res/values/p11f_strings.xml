@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lu Labs — Consolu 1.1, lane fwd11 (UX10-12 remainder): Settings › Port forwards, every host's forwards in one list.
+     Reuses p4p_fwd_title / p4p_fwd_state_* / p4p_fwd_err_* / p4p_fwd_local_line / p4p_fwd_stats; new keys only here. -->
+<resources>
+    <string name="p11f_set_sub_none">Every host’s forwards in one place</string>
+    <string name="p11f_set_sub_count">%1$d saved · %2$d on</string>
+    <string name="p11f_set_a11y">Port forwards, %s</string>
+    <string name="p11f_intro">Every saved forward on every host. Turn one on while its host is connected, or tap it to edit.</string>
+    <string name="p11f_kind_local">Local</string>
+    <string name="p11f_kind_socks">SOCKS</string>
+    <string name="p11f_link_live">Connected</string>
+    <string name="p11f_link_live_on">Connected · %d on</string>
+    <string name="p11f_link_connecting">Connecting…</string>
+    <string name="p11f_link_reconnecting">Reconnecting…</string>
+    <string name="p11f_link_none">Not connected</string>
+    <string name="p11f_link_held">Deleted. Its forwards stop unless you undo.</string>
+    <string name="p11f_link_unsaved">Not a saved host</string>
+    <string name="p11f_connect">Connect</string>
+    <string name="p11f_connect_a11y">Connect to %s so you can turn its forwards on</string>
+    <string name="p11f_row_connect">Connect to start</string>
+    <string name="p11f_row_wait">Waiting for the connection</string>
+    <string name="p11f_row_not_saved">No longer saved on this host</string>
+    <string name="p11f_row_stop_only">You can turn it off here</string>
+    <string name="p11f_row_edit_a11y">Edit %s</string>
+    <string name="p11f_held_snack">This host was deleted. Undo on Hosts to use its forwards.</string>
+    <string name="p11f_gone_snack">This forward isn’t saved on the host anymore.</string>
+    <string name="p11f_empty_hosts_title">No hosts yet</string>
+    <string name="p11f_empty_hosts_body">Port forwards belong to a host. Add a host first, then add forwards in its editor.</string>
+    <string name="p11f_empty_body">A forward opens a port on this phone that reaches a port on or through a server, such as a web admin page on the server’s localhost:8080. Add one in a host’s editor, under Port forwards.</string>
+    <string name="p11f_go_hosts">Go to Hosts</string>
+    <string name="p11f_sheet_all">All port forwards</string>
+    <string name="p11f_fwd_edit">Edit port forwards</string>
+</resources>

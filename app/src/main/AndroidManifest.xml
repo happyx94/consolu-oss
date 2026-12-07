@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu (Lu Labs). CONTRACT FILE owned by lane app-core: other lanes request entries in their lane file
+     ; tools/build_apk.sh gates the permission list, the flags
+     below and every component class. versionCode/versionName come from tools/build_apk.sh (aapt2 link). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.lulabs.consolu">
+
+    <!-- SSH / SFTP / Cloudflare Access WebSocket connections to the user's own servers. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- ConnectivityManager.registerDefaultNetworkCallback: reconnect live sessions when the network changes
+         (Wi-Fi <-> mobile) and pause backoff while offline. Normal (install-time) permission. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Android 13+: the ongoing "N sessions open" notification of SessionService (asked at first connect). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- SessionService keeps user-started SSH sessions alive while the user switches apps. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- specialUse: an interactive remote-terminal session fits no other type. dataSync is capped at 6 h per 24 h
+         for apps targeting Android 15+ (developer.android.com/develop/background-work/services/fgs/timeout), and
+         connectedDevice / remoteMessaging describe peripherals and message hand-off, not shells. Full reasoning +
+         citations: the design notes. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <!-- 0.2 gap 9 (lane conn-fix, M1): a timed PARTIAL wake lock while a session is live and the app is in the background
+         (BackgroundHold: 60 min cap, Settings switch "Stay connected in the background", default on). Evidence: on HyperOS
+         the app process is frozen/stopped in the background and Android then destroys its sockets (the design notes
+         "Gap-9 evidence"); a partial wake lock keeps the CPU awake so the connection can answer. Normal permission (no
+         prompt). No REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, no Wi-Fi lock. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- 0.4 P-2 / P-9 (lane ui04-sec, C08 decision 20:50 UTC Nov 13): the optional App lock (Settings → Security) raises the
+         framework BiometricPrompt (strong biometric or the phone's screen lock). Normal (install-time) permission; no
+         prompt; never used unless the user turns App lock on. Permission #7. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <!-- Android 11+ package visibility (lane ui): Cloudflare Access sign-in opens a Custom Tabs browser, else any
+         https browser, else the in-app WebView. Visibility of those apps only; no permission. -->
+    <queries>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.Consolu"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/core_data_extraction_rules"
+        android:hasFragileUserData="false"
+        android:networkSecurityConfig="@xml/core_network_security_config"
+        android:usesCleartextTraffic="false"
+        android:localeConfig="@xml/core_locales_config"
+        android:enableOnBackInvokedCallback="true"
+        android:appCategory="productivity"
+        android:supportsRtl="true">
+
+        <!-- Launcher. PLACEHOLDER class from lane app-core until lane ui replaces ui/MainActivity.kt (same name).
+             fix6 / RC4-04: singleTop, not singleTask. singleTask cleared everything above Hosts on a launcher relaunch (the
+             open workspace vanished); now the launcher brings the task back exactly as it was. Callers that want Hosts
+             itself say so with CLEAR_TOP | SINGLE_TOP (the sessions notification, ConnectFlow's return from a sign-in). -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Lane ui. Not exported: reached only by our own
+             explicit intents. -->
+        <activity
+            android:name=".ui.hosts.HostEditActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode" />
+
+        <!-- Terminal workspace (ui + term): adjustResize so the key bar rides above the IME; no recreate on rotate,
+             hardware keyboard or theme flip, the terminal keeps its state (term lane, 07:47 UTC Nov 11). -->
+        <activity
+            android:name=".ui.workspace.WorkspaceActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Consolu.Workspace"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode" />
+
+        <!-- 0.4 App lock screen (lane ui04-sec, POWER_CONTRACT P-9). Not exported: started only by AppLock.showLockScreen
+             (an explicit intent with REORDER_TO_FRONT) from a gated screen's onResume. FLAG_SECURE is set in code; Back sends
+             the task to the background. No recreate on rotate / resize / keyboard (the prompt stays up). -->
+        <activity
+            android:name=".ui.lock.LockActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode" />
+
+        <!-- Renders whatever tools/build_apk.sh bundles into assets/licenses/ (term + net licence files). -->
+        <activity
+            android:name=".ui.settings.LicensesActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode" />
+
+        <!-- 1.1 Settings › Port forwards (lane fwd11, UX10-12 remainder): every host's saved forwards in one list. Not exported;
+             opened only by our explicit intents (Settings row, the workspace Port forwards sheet's link). -->
+        <activity
+            android:name=".ui.forwards.ForwardListActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode" />
+
+        <!-- Files (lane files-ui, Consolu 0.2; added by C02 from the design notes).
+             Not exported: opened only by FilesEntry.open (workspace Files button / "Show in Files"). Same no-recreate set
+             as WorkspaceActivity: rotate / IME / fold reflow through BaseActivity.onLayoutConfigChanged; a theme flip is
+             handed to BaseActivity.onConfigurationChanged, which recreates and restores path, nav stack, root mode and
+             filter from onSaveInstanceState. -->
+        <activity
+            android:name=".ui.files.FilesActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+
+        <!-- 0.3 editor (lane editor-host, EDITOR_CONTRACT D-2/D-3): a sealed WebView page (no network, no JS interface) over
+             the live session's SFTP channel. Never exported; reached only by EditorLauncher's explicit intent. Rotation,
+             size and keyboard changes keep the page in place; a theme / font-scale / language change recreates the screen
+             but hands the same WebView and session state to the new instance (EditorActivity.Retained), so no text is lost. -->
+        <activity
+            android:name=".ui.edit.EditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+
+        <!-- 0.5 "Workspace" (C10 seam, WORKSPACE_CONTRACT W-12 / §8): Glance tab + the Find / Git / Logs sub-screens. Never
+             exported; reached only by their launchers' explicit intents (GlanceLauncher, FindLauncher, GitLauncher, LogLauncher).
+             Same no-recreate set as Files. -->
+        <activity
+            android:name=".ui.glance.GlanceActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+        <activity
+            android:name=".ui.find.FindActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+        <activity
+            android:name=".ui.git.GitActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+        <activity
+            android:name=".ui.logs.LogActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode" />
+
+        <!-- Share-sheet bridge for Files → Share (lane files-ui). Serves only files Consolu itself downloaded into
+             cacheDir/fl_share/<token>/<name> (ShareCache.DIR), read-only, via per-URI grants on the ACTION_SEND intent; never exported. -->
+        <provider
+            android:name=".ui.files.FilesShareProvider"
+            android:authorities="com.lulabs.consolu.files.share"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <!-- Live SSH sessions (lane app-core). Started only from a visible activity (user taps Connect), never from
+             the background; stops itself when the last session ends. Not exported: only our own explicit intents
+             (notification actions use PendingIntent.getService with FLAG_IMMUTABLE). -->
+        <service
+            android:name=".service.SessionService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Interactive SSH terminal sessions the user opened to their own servers stay connected while the user switches apps; the ongoing notification lists them with Disconnect all, and the service stops when the last session closes." />
+        </service>
+    </application>
+</manifest>

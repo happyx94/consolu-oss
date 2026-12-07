@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane bidi03 (sec-0.3 SHOULD-3 "Trojan Source"): the Review note above the diff when lines hold
+     invisible / bidi / zero-width characters (shown as ⟨U+202B⟩ tokens by DiffView + InvisibleChars). EN and zh-TW keep
+     the same keys. -->
+<resources>
+    <string name="ed_bidi_title_added">這次變更含有看不見的字元</string>
+    <string name="ed_bidi_title_context">下方內容含有看不見的字元</string>
+    <plurals name="ed_bidi_body_added">
+        <item quantity="other">下方有 %1$d 行含有平常看不見的字元，已用 %2$s 這類標記標出。這類字元會讓畫面上看到的內容和伺服器實際讀到的不一樣，請確認這是你要的。</item>
+    </plurals>
+    <plurals name="ed_bidi_body_context">
+        <item quantity="other">下方有 %1$d 行含有平常看不見的字元，已用 %2$s 這類標記標出。這次變更沒有新增這類字元。</item>
+    </plurals>
+    <!-- TalkBack text for one ⟨U+202B⟩ token in a diff row or the note; %1$s = "U+202B" -->
+    <string name="ed_bidi_char_a11y">看不見的字元 %1$s</string>
+</resources>

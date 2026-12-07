@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owned by lane ui-helper (Vault tab, Settings, About/licenses). Names prefixed vs_; keep EN and zh-TW in step. -->
+<resources>
+    <string name="vs_cap_esc">esc</string>
+    <string name="vs_cap_tab">tab</string>
+    <string name="vs_cap_ctrl">ctrl</string>
+    <string name="vs_cap_alt">alt</string>
+    <string name="vs_cap_home">home</string>
+    <string name="vs_cap_end">end</string>
+    <string name="vs_cap_pgup">pgup</string>
+    <string name="vs_cap_pgdn">pgdn</string>
+    <string name="vs_cap_del">del</string>
+    <string name="vs_cap_ins">ins</string>
+    <string name="vs_cf_secret_masked">••••</string>
+    <string name="vs_cf_secret_line">用戶端密碼 %s</string>
+    <string name="vs_cf_signout_title">要登出 %s 嗎？</string>
+    <string name="vs_cf_signout_body">Consolu 會清除這個 Cloudflare Access 登入。下次連線時，需要在瀏覽器中重新登入。</string>
+    <string name="vs_collapsed">已收合</string>
+    <string name="vs_expanded">已展開</string>
+    <string name="vs_colon">：</string>
+    <string name="vs_list_sep">、</string>
+    <string name="vs_dot_pair">%1$s・%2$s</string>
+    <string name="vs_fp_short">%1$s…%2$s</string>
+    <string name="vs_confirm_exit_desc">按「返回」或在工作階段中滑動、要關閉連線中的工作階段前，先詢問你</string>
+    <string name="vs_copy_fp">複製指紋</string>
+    <string name="vs_font_preview_a11y">終端機文字大小預覽</string>
+    <string name="vs_font_preview_out">drwxr-xr-x 3 ubuntu 4.0K .config</string>
+    <string name="vs_install_open">開啟終端機</string>
+    <string name="vs_install_paste_title">在終端機貼上</string>
+    <string name="vs_install_paste_body">安裝指令已複製。在 %s 的終端機中長按、選擇「貼上」，再按 Enter。</string>
+    <string name="vs_install_paste_note">這只會把你的公開金鑰加進 ~/.ssh/authorized_keys，重複執行也不會有任何變化。</string>
+    <string name="vs_keepalive_desc">閒置連線多久回報一次，避免被網路中斷</string>
+    <string name="vs_keepalive_off_desc">閒置的連線過一陣子可能會中斷</string>
+    <string name="vs_keepalive_recommended">建議</string>
+    <string name="vs_keepalive_sheet_body">用於新主機。每台主機都可以在自己的設定中修改。</string>
+    <string name="vs_key_delete_hosts_note">這些主機之後會改為詢問密碼。</string>
+    <string name="vs_key_details">顯示詳細資料</string>
+    <string name="vs_key_had_pp">從受保護的檔案匯入</string>
+    <string name="vs_key_origin_generated">在這支手機上產生</string>
+    <string name="vs_key_origin_imported">已匯入</string>
+    <string name="vs_key_type_bits">%1$s %2$d</string>
+    <string name="vs_key_unused">尚未用於任何主機</string>
+    <string name="vs_key_unused_long">目前沒有主機使用這把金鑰登入</string>
+    <string name="vs_keybar_all_on">所有按鍵都已在按鍵列上。</string>
+    <string name="vs_keybar_arrows">方向鍵</string>
+    <string name="vs_keybar_auto">自動</string>
+    <string name="vs_keybar_auto_note">自動：手機上顯示這些按鍵，寬螢幕上會顯示更多。任何變更都會成為你的自訂排列。</string>
+    <string name="vs_keybar_custom_note">你的自訂排列，所有螢幕尺寸都會使用。</string>
+    <string name="vs_keybar_more">更多按鍵</string>
+    <string name="vs_keybar_moved">%1$s 已移到第 %2$d 個（共 %3$d 個）</string>
+    <string name="vs_keybar_need_one">按鍵列上至少要保留一個按鍵</string>
+    <string name="vs_keybar_on">按鍵列上</string>
+    <string name="vs_keybar_preview_a11y">按鍵列預覽：%s</string>
+    <string name="vs_keybar_reset_done">按鍵列已重設為自動</string>
+    <string name="vs_license_title">%1$s・%2$s</string>
+    <string name="vs_license_editor">編輯器（CodeMirror 與解析器）</string>
+    <string name="vs_license_editor_kinds">MIT、BSD 3-Clause</string>
+    <string name="vs_licenses_intro">Consolu 使用了以下開放原始碼專案，感謝這些專案的作者。</string>
+    <string name="vs_name_empty">請輸入名稱</string>
+    <string name="vs_password_unnamed">已儲存的密碼</string>
+    <string name="vs_row_actions">顯示動作</string>
+    <string name="vs_screen_on_desc">工作階段連線時</string>
+    <string name="vs_share_none">沒有可分享文字的應用程式</string>
+    <string name="vs_theme_system_note">「跟隨系統」會依手機的深色主題設定切換。</string>
+    <string name="vs_tmux_desc">斷線後重新接回同一個 tmux 工作階段</string>
+    <string name="vs_unused">沒有主機使用</string>
+    <string name="vs_used_by_names">用於 %s</string>
+    <string name="vs_version_unknown">未知</string>
+    <plurals name="vs_cf_token_used_by">
+        <item quantity="other">有 %d 台主機使用</item>
+    </plurals>
+    <plurals name="vs_key_used_by_short">
+        <item quantity="other">%d 台主機使用</item>
+    </plurals>
+    <plurals name="vs_keybar_count">
+        <item quantity="other">%d 個按鍵</item>
+    </plurals>
+    <plurals name="vs_licenses_count">
+        <item quantity="other">%d 份授權</item>
+    </plurals>
+</resources>

@@ -1,0 +1,1 @@
+sh -c 'command -v journalctl >/dev/null 2>&1 || { printf '\''@@ws nojournal'\\'n'\''; exit 3; }; exec journalctl --no-pager -o short-iso -n 100 -f 2>&1'

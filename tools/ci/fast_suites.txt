@@ -1,0 +1,21 @@
+# Consolu CI fast subset: run on every push / pull request by .github/workflows/ci.yml.
+# One suite per line (a tools/<name>_test.sh, or net_unit, or js = every tools/*_js_test.mjs).
+# Picked to cover each layer in a few minutes; the release workflow (and CI's manual "full" run)
+# runs all suites with tools/run_all_tests.sh.
+core        # core/model, core/keys, pure-JVM data/ (vault, stores)
+power       # jump routes, forwards, snippets, ssh_config import, encrypted backup
+net_unit    # core/net, core/cf, core/ssh: SSH over WebSocket + Cloudflare Access (loopback only)
+term        # vendored Termux emulator + Consolu terminal code
+sftp        # core/sftp client, paths, transfers
+ws          # workspace tools: Glance / Find / Git / Logs builders + parsers
+fwd11       # Settings > Port forwards
+keys04      # hardware-keyboard shortcuts
+ui04sec     # app lock + passphrase strength
+settings10  # settings text
+ed10        # editor tab set
+tabs05      # editor tab rules
+bidi03      # invisible / bidi characters on save
+nav03       # recent files
+ime05       # sealed editor WebView input guard
+fix54       # find-bar type-ahead
+js          # editor bundle JS suites

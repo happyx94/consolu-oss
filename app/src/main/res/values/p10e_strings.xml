@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ed10 (Consolu 1.0 Polish): editor, tabs, Review & save. Same keys in values-zh-rTW/p10e_strings.xml. -->
+<resources>
+    <!-- Editor page a11y name tail (the page fills %1$d with the document's line count; see editor-src main.js attrsExt). -->
+    <string name="p10e_lines_one">%1$d line</string>
+    <string name="p10e_lines_other">%1$d lines</string>
+    <!-- Recent files sheet opened from inside the editor: a pick opens in a new tab (dev-emu-vc34 8-tab discoverability). -->
+    <string name="p10e_rc_sub_tab">Opens in a new tab. The file you\'re in stays open.</string>
+    <string name="p10e_rc_open_tab">Open in a new tab</string>
+    <!-- Open tabs sheet (review-ux-0.5 N12): the strip's count button and the ⋮ menu open it. -->
+    <string name="p10e_tabs_title">Open tabs (%1$d)</string>
+    <string name="p10e_tabs_sub">Tap a file to show it.</string>
+    <string name="p10e_tabs_menu">Open tabs (%1$d)…</string>
+    <string name="p10e_tabs_btn_cd">All tabs, %1$d open</string>
+    <string name="p10e_tabs_show_all">Show all tabs</string>
+    <string name="p10e_tab_shown">Shown</string>
+    <string name="p10e_tab_n_of_m">Tab %1$d of %2$d</string>
+    <!-- P-1: the editor's own size sheet (⋮), named apart from Settings › Appearance › Text size -->
+    <string name="p10e_code_textsize">Code text size</string>
+    <string name="p10e_code_textsize_sub">Sizes the code only. Menus and buttons follow Settings › Appearance › Text size.</string>
+</resources>

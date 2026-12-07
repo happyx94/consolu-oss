@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui04-hosts (0.4): tag (label pointing left, with a hole), 24 dp, 1.8 stroke like the ic_cl_* set. Drawn for
+     Consolu (Lu Labs). Tint at runtime. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M8.6,5.5H19A2,2 0 0,1 21,7.5V16.5A2,2 0 0,1 19,18.5H8.6L3,12Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path android:pathData="M8.2,12a1.3,1.3 0 1,0 2.6,0a1.3,1.3 0 1,0 -2.6,0z"
+        android:fillColor="#FFFFFFFF"/>
+</vector>

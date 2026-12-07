@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.0「打磨」，lane fix41（1.0.0 vc40 第三輪修正）。與 values/p10x_strings.xml 同一組 key。
+     SHOULD-12：字型大小 ≥ 1.5× 時 Git 狀態標頭的精簡唯讀說明（TalkBack 仍讀完整的 p5t_git_readonly）。 -->
+<resources>
+    <string name="p10x_git_readonly_short">唯讀</string>
+    <!-- A1-18（MUST）：失敗的工作階段卡片上可見的 ✕（TalkBack 標籤 / 提示；%s = 主機名稱），以及點按主機已刪除的卡片時的提示
+         （卡片會被移除，絕不重新連線）。 -->
+    <string name="p10x_session_remove_a11y">從工作階段清單移除 %s</string>
+    <string name="p10x_session_host_gone">%s 已刪除，工作階段已關閉</string>
+    <!-- fix42（UX40-1）：主機仍有開啟中的工作階段時的刪除提示（復原時間結束未復原就會關閉）；%1$s = 主機名稱，%2$d = 開啟中的數量。 -->
+    <plurals name="p10x_host_deleted_live">
+        <item quantity="other">已刪除 %1$s；若不復原，開啟中的 %2$d 個工作階段會關閉。</item>
+    </plurals>
+    <!-- fix43（UX41-3）：連線到已刪除（且已過復原時間）的主機時（點按主機、編輯器「重新連線」）；不會撥出連線。%s = 主機名稱。 -->
+    <string name="p10x_host_gone_connect">%s 已刪除，無法連線</string>
+    <!-- fix44（UX42-1）：主機已有開啟中的工作階段，變更連線欄位（位址、連接埠、使用者、路由、登入方式、跳板主機）後按「儲存並連線」：
+         開啟中的工作階段仍沿用原本的連線；動作為 cl_ws_reconnect。 -->
+    <string name="p10x_ws_old_settings">已儲存。這個工作階段仍使用舊設定。</string>
+    <!-- fix44（UX42-3）：工作區不在前景時，有 2 個以上已刪除主機的工作階段被移除；只顯示一則提示。%1$s = 第一台主機名稱，%2$d = 另外幾台。 -->
+    <plurals name="p10x_sessions_host_gone_more">
+        <item quantity="other">%1$s 和另外 %2$d 台主機已刪除，工作階段已關閉</item>
+    </plurals>
+    <!-- fix44（UX42-2 / R4）：shell 結束後連線仍保留（檔案、通訊埠轉送）時的通知。_ended：所有開啟中的 shell 都已結束（%d = 連線數）；
+         _some_ended：以 cl_sep 接在 core_notif_title_* 後（%d = 已結束的 shell 數）；row_shell_ended：展開清單中該工作階段的狀態。「shell」保留英文小寫。 -->
+    <plurals name="p10x_notif_title_ended">
+        <item quantity="other">%d 個連線開啟中・shell 已結束</item>
+    </plurals>
+    <plurals name="p10x_notif_title_some_ended">
+        <item quantity="other">%d 個 shell 已結束</item>
+    </plurals>
+    <string name="p10x_notif_row_shell_ended">shell 已結束</string>
+</resources>

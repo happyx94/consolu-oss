@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane files-ui (Consolu 0.2 「檔案」, Nov 11 2026): zh-TW twin of values/files_strings.xml (same names, same args).
+     Terms: 檔案、資料夾、上傳、下載、分享、重新命名、複製路徑、內容、權限、擁有者; 主機、工作階段; separator 「・」 (kit cl_sep). -->
+<resources>
+    <!-- screen + top bar -->
+    <string name="fl_title">檔案</string>
+    <string name="fl_back">返回</string>
+    <string name="fl_host_chip_a11y">%1$s。切換伺服器</string>
+    <string name="fl_filter">篩選此資料夾</string>
+    <string name="fl_filter_hint">依名稱篩選，或輸入 *.conf</string>
+    <string name="fl_view_grid">格狀檢視</string>
+    <string name="fl_view_list">清單檢視</string>
+    <string name="fl_more">更多</string>
+    <string name="fl_transfers">傳輸</string>
+    <plurals name="fl_transfers_badge_a11y">
+        <item quantity="other">傳輸，%1$d 個進行中</item>
+    </plurals>
+    <string name="fl_switch_host_title">切換伺服器</string>
+    <string name="fl_switch_host_sub">已連線的伺服器</string>
+    <string name="fl_switch_host_none">目前沒有其他已連線的伺服器，請先從「主機」連線。</string>
+    <string name="fl_current">目前</string>
+
+    <!-- path bar + quick chips -->
+    <string name="fl_path_a11y">路徑 %1$s</string>
+    <string name="fl_crumb_a11y">前往 %1$s</string>
+    <string name="fl_crumb_more_a11y">路徑中的其他資料夾</string>
+    <string name="fl_crumb_more_title">前往</string>
+    <string name="fl_crumb_copy_action">複製路徑</string>
+    <string name="fl_chip_home">家目錄</string>
+    <string name="fl_chip_docker">Docker</string>
+    <string name="fl_pin">釘選這個資料夾</string>
+    <string name="fl_unpin">取消釘選這個資料夾</string>
+    <string name="fl_pinned">已釘選，會出現在清單上方的捷徑列。</string>
+    <string name="fl_unpinned">已取消釘選 %1$s</string>
+    <string name="fl_unpin_long_press">取消釘選</string>
+
+    <!-- meta row + sort -->
+    <plurals name="fl_items">
+        <item quantity="other">%1$d 個項目</item>
+    </plurals>
+    <plurals name="fl_hidden_count">
+        <item quantity="other">%1$d 個隱藏</item>
+    </plurals>
+    <string name="fl_loading_more">載入中…</string>
+    <string name="fl_sort_title">排序方式</string>
+    <string name="fl_sort_name">名稱</string>
+    <string name="fl_sort_size">大小</string>
+    <string name="fl_sort_modified">修改時間</string>
+    <string name="fl_sort_type">類型</string>
+    <string name="fl_sort_asc">A 到 Z，由小到大、由舊到新</string>
+    <string name="fl_sort_desc">Z 到 A，由大到小、由新到舊</string>
+    <string name="fl_sort_asc_short">遞增</string>
+    <string name="fl_sort_desc_short">遞減</string>
+    <string name="fl_sort_a11y">排序：%1$s，%2$s</string>
+    <string name="fl_sort_flip_hint">再點一次即可反向排序</string>
+    <string name="fl_folders_first">資料夾優先</string>
+    <string name="fl_show_hidden">顯示隱藏檔案</string>
+    <string name="fl_show_hidden_desc">名稱以點開頭的檔案，例如 .env</string>
+    <!-- fix10b RC9-E13b -->
+    <string name="fl_state_on">已開啟</string>
+    <string name="fl_state_off">未開啟</string>
+
+    <!-- rows -->
+    <string name="fl_kind_folder">資料夾</string>
+    <string name="fl_kind_folder_link">資料夾的符號連結</string>
+    <string name="fl_kind_file">檔案</string>
+    <string name="fl_kind_link">檔案的符號連結</string>
+    <string name="fl_kind_link_broken">失效的符號連結</string>
+    <string name="fl_kind_special">特殊檔案</string>
+    <string name="fl_link_arrow">→ %1$s</string>
+    <string name="fl_row_selected">已選取</string>
+    <string name="fl_row_select_action">選取</string>
+    <string name="fl_row_details_action">詳細資料</string>
+
+    <!-- states -->
+    <string name="fl_empty_title">這個資料夾是空的</string>
+    <string name="fl_empty_body">點 + 新增檔案或資料夾，或從手機上傳。</string>
+    <string name="fl_nomatch_title">沒有符合「%1$s」的項目</string>
+    <string name="fl_nomatch_body">只會搜尋這個資料夾中的名稱。</string>
+    <plurals name="fl_nomatch_hidden">
+        <item quantity="other">有 %1$d 個隱藏項目沒有顯示，名稱以點開頭的項目會被隱藏。</item>
+    </plurals>
+    <string name="fl_clear_filter">清除篩選</string>
+    <string name="fl_denied_title">你沒有權限開啟這個資料夾</string>
+    <string name="fl_denied_body">伺服器表示你沒有讀取 %1$s 的權限。</string>
+    <string name="fl_missing_title">這個資料夾已不存在</string>
+    <string name="fl_missing_body">%1$s 已被移動或刪除。</string>
+    <string name="fl_error_title">無法開啟這個資料夾</string>
+    <string name="fl_go_up">回到上一層</string>
+    <string name="fl_go_home">回到家目錄</string>
+    <string name="fl_lost_title">正在重新連線到 %1$s…</string>
+    <string name="fl_lost_body">你會停留在這個資料夾，清單位置也不會變。</string>
+    <string name="fl_ended_title">與 %1$s 的工作階段已結束</string>
+    <string name="fl_ended_body">從「主機」重新連線即可繼續瀏覽。</string>
+    <string name="fl_back_to_hosts">回到主機</string>
+    <string name="fl_opening">正在啟動檔案存取…</string>
+    <string name="fl_nosftp_title">這台伺服器沒有提供檔案存取</string>
+    <string name="fl_nosftp_body">它的 SSH 伺服器關閉了 SFTP。在 sshd_config 啟用「Subsystem sftp」即可解決。</string>
+    <string name="fl_open_failed_title">無法啟動檔案存取</string>
+    <string name="fl_refresh">重新整理</string>
+
+    <!-- root -->
+    <string name="fl_root_browse">以 root 身分瀏覽</string>
+    <string name="fl_root_browse_desc">在伺服器上使用 sudo，不會傳送任何密碼。</string>
+    <string name="fl_root_banner">正以 root 身分瀏覽，伺服器不會阻擋任何變更。</string>
+    <string name="fl_root_leave">離開 root</string>
+    <string name="fl_root_checking">正在檢查 sudo…</string>
+    <string name="fl_root_unavailable">要以 root 身分瀏覽，這個使用者在伺服器上需要免密碼的 sudo（sudo -n）。</string>
+    <string name="fl_root_failed">無法以 root 身分瀏覽：%1$s</string>
+    <string name="fl_root_on">已切換為 root 身分瀏覽</string>
+
+    <!-- file sheet (mock 05) -->
+    <string name="fl_act_view">檢視</string>
+    <string name="fl_act_edit">編輯</string>
+    <string name="fl_soon">即將推出</string>
+    <string name="fl_edit_soon">編輯功能將在下次更新推出，目前可先用「檢視」唯讀開啟。</string>
+    <string name="fl_act_open">開啟</string>
+    <string name="fl_act_terminal">在此開終端機</string>
+    <string name="fl_act_download">下載</string>
+    <string name="fl_act_rename">重新命名</string>
+    <string name="fl_act_copy_path">複製路徑</string>
+    <string name="fl_act_share">分享到…</string>
+    <string name="fl_act_props">權限與擁有者</string>
+    <string name="fl_act_delete">刪除</string>
+    <string name="fl_act_copy">複製</string>
+    <string name="fl_act_move">移動</string>
+    <string name="fl_act_copy_to">複製到…</string>
+    <string name="fl_act_move_to">移動到…</string>
+    <string name="fl_act_link_target">前往連結目標</string>
+    <string name="fl_path_copied">已複製路徑</string>
+    <string name="fl_view_too_big">「檢視」可開啟 1 MB 以內的文字檔，這個檔案請下載到手機查看。</string>
+    <string name="fl_view_not_text">這不是文字檔，無法用「檢視」顯示，請改為下載。</string>
+    <string name="fl_view_binary">這看起來是二進位檔案，無法以文字顯示。</string>
+    <string name="fl_download_folder">目前還不能下載資料夾，請改為選取其中的檔案。</string>
+    <string name="fl_share_folder">只能分享一般檔案，無法分享資料夾、指向資料夾的連結或特殊檔案。</string>
+    <string name="fl_link_broken_note">這個連結指向 %1$s，但它不存在。</string>
+
+    <!-- viewer -->
+    <plurals name="fl_viewer_lines">
+        <item quantity="other">%1$d 行</item>
+    </plurals>
+    <string name="fl_viewer_readonly">唯讀</string>
+    <string name="fl_viewer_wrap">自動換行</string>
+    <string name="fl_viewer_opening">正在開啟 %1$s…</string>
+    <string name="fl_viewer_failed">無法讀取 %1$s：%2$s</string>
+    <string name="fl_viewer_close">關閉檢視器</string>
+
+    <!-- new / rename -->
+    <string name="fl_fab">新增</string>
+    <string name="fl_fab_a11y">新增檔案、新增資料夾或上傳</string>
+    <string name="fl_new_file">新增檔案</string>
+    <string name="fl_new_folder">新增資料夾</string>
+    <string name="fl_upload">從手機上傳</string>
+    <string name="fl_upload_desc">可選擇一或多個檔案</string>
+    <string name="fl_new_in">位於：%1$s</string>
+    <string name="fl_name">名稱</string>
+    <string name="fl_create">建立</string>
+    <string name="fl_rename_title">重新命名</string>
+    <string name="fl_name_empty">請輸入名稱</string>
+    <string name="fl_name_slash">名稱不能包含「/」</string>
+    <string name="fl_name_dot">「.」和「..」是保留名稱</string>
+    <string name="fl_name_long">名稱太長（最多 255 位元組）</string>
+    <string name="fl_name_exists">這裡已有相同名稱的項目</string>
+    <string name="fl_name_nul">名稱含有伺服器無法儲存的字元</string>
+    <string name="fl_name_space">提醒：名稱開頭或結尾有空格</string>
+    <string name="fl_created">已建立 %1$s</string>
+    <string name="fl_renamed">已重新命名為 %1$s</string>
+    <string name="fl_create_failed">無法建立 %1$s：%2$s</string>
+    <string name="fl_rename_failed">無法重新命名 %1$s：%2$s</string>
+
+    <!-- errors (FsError) -->
+    <string name="fl_err_no_such_file">已不存在</string>
+    <string name="fl_err_permission">權限不足</string>
+    <string name="fl_err_exists">已有相同名稱的項目</string>
+    <string name="fl_err_not_empty">資料夾不是空的</string>
+    <string name="fl_err_not_dir">不是資料夾</string>
+    <string name="fl_err_is_dir">這是資料夾</string>
+    <string name="fl_err_unsupported">伺服器不支援這項操作</string>
+    <string name="fl_err_connection">連線中斷了</string>
+    <string name="fl_err_cancelled">已取消</string>
+    <string name="fl_err_no_space">伺服器磁碟空間不足</string>
+    <string name="fl_err_root">無法取得 root 權限</string>
+    <string name="fl_err_protocol">伺服器回應異常</string>
+    <string name="fl_err_failure">伺服器拒絕了這項操作</string>
+    <string name="fl_err_not_connected">工作階段尚未連線</string>
+
+    <!-- delete -->
+    <string name="fl_delete_title_one">要刪除 %1$s 嗎？</string>
+    <plurals name="fl_delete_title_many">
+        <item quantity="other">要刪除 %1$d 個項目嗎？</item>
+    </plurals>
+    <string name="fl_delete_body_file">會立即從伺服器刪除，沒有垃圾桶，也無法復原。</string>
+    <string name="fl_delete_body_folder">這個資料夾及其中所有內容都會從伺服器刪除，無法復原。</string>
+    <string name="fl_delete_body_many">會立即從伺服器刪除，資料夾會連同其中所有內容一起刪除，無法復原。</string>
+    <string name="fl_delete_etc">這位於 /etc 底下，伺服器的系統設定都存放在這裡。</string>
+    <string name="fl_delete_root">你是 root：伺服器不會阻擋這項操作。</string>
+    <string name="fl_delete_type_name">輸入 %1$s 以確認</string>
+    <string name="fl_delete_type_count">輸入項目數量 %1$s 以確認</string>
+    <string name="fl_delete_do">刪除</string>
+    <string name="fl_delete_do_root">以 root 身分刪除</string>
+    <string name="fl_deleted">已刪除 %1$s</string>
+    <plurals name="fl_deleted_many">
+        <item quantity="other">正在刪除 %1$d 個項目</item>
+    </plurals>
+    <string name="fl_delete_failed">無法刪除 %1$s：%2$s</string>
+    <string name="fl_delete_blocked">無法刪除「/」。</string>
+
+    <!-- properties -->
+    <string name="fl_props_title">內容</string>
+    <string name="fl_props_path">路徑</string>
+    <string name="fl_props_type">類型</string>
+    <string name="fl_props_size">大小</string>
+    <string name="fl_props_size_value">%1$s（%2$s 位元組）</string>
+    <string name="fl_props_modified">修改時間</string>
+    <string name="fl_props_link">指向</string>
+    <string name="fl_props_owner">擁有者</string>
+    <string name="fl_props_group">群組</string>
+    <string name="fl_props_perms">權限</string>
+    <string name="fl_props_octal">八進位</string>
+    <string name="fl_perm_read">讀取</string>
+    <string name="fl_perm_write">寫入</string>
+    <string name="fl_perm_exec">執行</string>
+    <string name="fl_perm_exec_dir">進入</string>
+    <string name="fl_perm_user">擁有者</string>
+    <string name="fl_perm_group">群組</string>
+    <string name="fl_perm_other">其他人</string>
+    <string name="fl_perm_cell_a11y">%1$s可%2$s</string>
+    <string name="fl_perm_special">特殊權限</string>
+    <string name="fl_perm_setuid">setuid</string>
+    <string name="fl_perm_setgid">setgid</string>
+    <string name="fl_perm_sticky">sticky</string>
+    <string name="fl_octal_invalid">請輸入 3 或 4 位 0 到 7 的數字</string>
+    <string name="fl_owner_hint">名稱或數字 ID</string>
+    <string name="fl_props_apply">套用</string>
+    <string name="fl_props_apply_root">以 root 身分套用</string>
+    <string name="fl_props_nothing">沒有任何變更</string>
+    <string name="fl_props_applied">權限已設為 %1$s</string>
+    <string name="fl_owner_applied">擁有者已設為 %1$s</string>
+    <string name="fl_chmod_failed">無法變更權限：%1$s</string>
+    <string name="fl_chown_failed">無法變更擁有者：%1$s</string>
+    <string name="fl_no_user">伺服器上沒有名為 %1$s 的使用者</string>
+    <string name="fl_no_group">伺服器上沒有名為 %1$s 的群組</string>
+    <string name="fl_warn_world">伺服器上任何有帳號的人都能修改它。</string>
+    <string name="fl_warn_owner_read">它的擁有者將無法再讀取它。</string>
+    <string name="fl_warn_special">setuid／setgid 會讓它以擁有者或群組的權限執行。</string>
+    <plurals name="fl_props_many">
+        <item quantity="other">已選取 %1$d 個項目</item>
+    </plurals>
+    <string name="fl_props_many_note">設定的權限會套用到每個已選取的項目。</string>
+
+    <!-- selection + picker -->
+    <plurals name="fl_selected">
+        <item quantity="other">已選取 %1$d 個</item>
+    </plurals>
+    <string name="fl_select_all">全選</string>
+    <string name="fl_select_none">取消全選</string>
+    <string name="fl_end_selection">結束選取</string>
+    <plurals name="fl_pick_copy">
+        <item quantity="other">將 %1$d 個項目複製到這裡</item>
+    </plurals>
+    <plurals name="fl_pick_move">
+        <item quantity="other">將 %1$d 個項目移動到這裡</item>
+    </plurals>
+    <string name="fl_pick_hint">開啟要放入的資料夾</string>
+    <string name="fl_pick_into_itself">資料夾不能放進自己裡面</string>
+    <string name="fl_pick_same">它們已經在這個資料夾中</string>
+    <string name="fl_conflict_title_one">這裡已有 %1$s</string>
+    <plurals name="fl_conflict_title_many">
+        <item quantity="other">這裡已有其中 %1$d 個項目</item>
+    </plurals>
+    <string name="fl_conflict_body">這個資料夾中原有的項目要怎麼處理？</string>
+    <string name="fl_conflict_replace">取代</string>
+    <string name="fl_conflict_keep">兩者都保留</string>
+    <string name="fl_conflict_skip">略過</string>
+    <!-- fix10b RC9-E09 -->
+    <string name="fl_conflict_body_one">這個資料夾中原有的同名項目要怎麼處理？</string>
+    <string name="fl_conflict_folder_body_one">這裡已有這個名稱的資料夾。移到它上面可能會刪除裡面的內容，所以不提供『取代』：請選擇兩者都保留或略過。</string>
+
+    <!-- transfers -->
+    <string name="fl_tr_title">傳輸</string>
+    <string name="fl_tr_empty">目前沒有任何傳輸。下載、上傳、複製、移動與刪除都會顯示在這裡。</string>
+    <string name="fl_tr_clear">清除已完成</string>
+    <string name="fl_tr_cancel">取消 %1$s</string>
+    <string name="fl_tr_retry">重試 %1$s</string>
+    <string name="fl_tr_queued">等待中</string>
+    <string name="fl_tr_waiting">等待連線</string>
+    <string name="fl_tr_done">完成</string>
+    <!-- fix12-ui RC10-E02: a finished Move (server-side rename: no size, no speed) -->
+    <string name="fl_tr_moved">已移動</string>
+    <string name="fl_tr_failed">失敗：%1$s</string>
+    <string name="fl_tr_cancelled">已取消</string>
+    <string name="fl_tr_skipped">已略過：目標已存在</string>
+    <!-- fix10b RC9-E24 -->
+    <string name="fl_tr_took_s">%1$d 秒</string>
+    <string name="fl_tr_took_ms">%1$d 分 %2$d 秒</string>
+    <string name="fl_tr_took_hm">%1$d 小時 %2$d 分鐘</string>
+    <string name="fl_tr_avg">平均 %1$s/s</string>
+    <string name="fl_tr_progress">%1$s / %2$s</string>
+    <string name="fl_tr_speed">%1$s/s</string>
+    <string name="fl_tr_eta_s">剩 %1$d 秒</string>
+    <string name="fl_tr_eta_m">剩 %1$d 分鐘</string>
+    <string name="fl_tr_eta_hm">剩 %1$d 小時 %2$d 分鐘</string>
+    <plurals name="fl_tr_removed">
+        <item quantity="other">已移除 %1$d 個項目</item>
+    </plurals>
+    <string name="fl_tr_download">下載</string>
+    <string name="fl_tr_upload">上傳</string>
+    <string name="fl_tr_copy">複製</string>
+    <string name="fl_tr_move">移動</string>
+    <string name="fl_tr_delete">刪除</string>
+    <string name="fl_tr_to_phone">到手機</string>
+    <string name="fl_tr_to">到 %1$s</string>
+    <string name="fl_tr_show">查看</string>
+    <plurals name="fl_tr_started_download">
+        <item quantity="other">正在下載 %1$d 個檔案</item>
+    </plurals>
+    <plurals name="fl_tr_started_upload">
+        <item quantity="other">正在上傳 %1$d 個檔案</item>
+    </plurals>
+    <plurals name="fl_tr_started_copy">
+        <item quantity="other">正在複製 %1$d 個項目</item>
+    </plurals>
+    <plurals name="fl_tr_started_move">
+        <item quantity="other">正在移動 %1$d 個項目</item>
+    </plurals>
+    <string name="fl_tr_saved">已將 %1$s 存到手機</string>
+    <string name="fl_tr_finished_failed">%1$s 失敗：%2$s</string>
+
+    <!-- SAF + share -->
+    <string name="fl_saf_missing">這支手機上沒有可以選擇檔案的應用程式。</string>
+    <string name="fl_share_preparing">正在準備分享 %1$s…</string>
+    <string name="fl_share_too_big">分享功能支援 50 MB 以內的檔案，這個檔案請改為下載。</string>
+    <string name="fl_share_failed">無法分享 %1$s：%2$s</string>
+    <string name="fl_share_chooser">分享 %1$s</string>
+    <string name="fl_read_failed">無法從手機讀取 %1$s</string>
+
+    <!-- docker chip -->
+    <string name="fl_docker_searching">正在尋找 Docker 資料夾…</string>
+    <string name="fl_docker_pick_title">Compose 專案</string>
+    <string name="fl_docker_pick_sub">家目錄下三層內含有 compose 檔的資料夾</string>
+    <string name="fl_docker_none_title">找不到 Docker 資料夾</string>
+    <string name="fl_docker_none_body">/var/lib/docker/volumes 需要 root 權限，而家目錄下三層內也找不到 compose 檔。</string>
+
+    <!-- workspace teaser -->
+    <string name="fl_folder_menu_title">這個資料夾</string>
+
+    <!-- fix10 (RC10) -->
+    <string name="fl_deleting_one">正在刪除 %1$s…</string>
+    <string name="fl_row_not_selected">未選取</string>
+    <string name="fl_unavailable">無法使用</string>
+    <string name="fl_conflict_folder_body">這裡已有同名的資料夾。移到它上面可能會刪除裡面的內容，所以不提供『取代』：請選擇兩者都保留或略過。</string>
+    <plurals name="fl_conflict_more">
+        <item quantity="other">還有 %1$d 個</item>
+    </plurals>
+    <string name="fl_only_hidden_title">這裡只有隱藏項目</string>
+    <string name="fl_props_links_note">連結會保持原樣：權限和擁有者只會變更實際的檔案和資料夾，不會變更連結指向的目標。</string>
+    <string name="fl_props_links_only">連結會保持原樣。若要變更，請開啟它指向的檔案或資料夾。</string>
+    <plurals name="fl_links_skipped">
+        <item quantity="other">已略過 %1$d 個連結</item>
+    </plurals>
+
+    <!-- fix11 N11 -->
+    <string name="fl_tr_open_a11y">開啟 %1$s</string>
+    <string name="fl_open_no_app">這支手機上沒有能開啟 %1$s 的 App。</string>
+    <string name="fl_open_lost">Consolu 已無法開啟 %1$s，請改從手機的檔案 App 開啟。</string>
+
+    <!-- fix11 N8 -->
+    <plurals name="fl_props_mixed">
+        <item quantity="other">共有 %1$d 種不同的權限。套用後全部會設為 %2$s。</item>
+    </plurals>
+</resources>

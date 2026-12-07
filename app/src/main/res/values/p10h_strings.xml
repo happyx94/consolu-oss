@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane home10 (Hosts, connect, Sessions, Glance, workspace chrome). Prefix p10h_. Same keys in values-zh-rTW/p10h_strings.xml. -->
+<resources>
+    <!-- M12: the workspace's short note after the service reconnected a session on its own (never after a user-started connect) -->
+    <string name="p10h_ws_reconnected_shell">Reconnected · new shell</string>
+    <string name="p10h_ws_reconnected_tmux">Reconnected · back in tmux</string>
+    <string name="p10h_ws_reconnected_path_shell">The network path to Cloudflare changed — reconnected in a new shell</string>
+    <!-- 3f: the connect card for CHANNEL_REFUSED (Fmt.cardText; REQUEST home10-R1 to its owner): on a connect the user has no
+         "more channels" yet — say what failed and what usually causes it repeating. Files keeps cn_err_channel_refused. -->
+    <string name="p10h_err_channel_refused_connect_b">The server accepted the sign-in but refused to open a terminal for it. Try again. If it keeps happening, the server may limit sessions per connection (MaxSessions in its sshd_config).</string>
+    <!-- UX10-14: Glance's CPU tile caption on the first reading (CPU % is a delta of two readings) -->
+    <string name="p10h_glance_cpu_measuring">Measuring…</string>
+</resources>

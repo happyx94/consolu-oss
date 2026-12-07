@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui. Consolu themes (light here; values-night/themes.xml = dark, the default look). Screens are built in code
+     from the cl_* tokens; the theme only sets window + framework-widget colours (EditText cursor/handles, edge glow).
+     Edge-to-edge: transparent system bars, content draws behind them and pads by insets (ui/kit/Ui.padForInsets). -->
+<resources>
+    <style name="Theme.Consolu.Base" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cl_bg</item>
+        <item name="android:colorBackground">@color/cl_bg</item>
+        <item name="android:colorAccent">@color/cl_accent_text</item>
+        <item name="android:colorPrimary">@color/cl_accent</item>
+        <item name="android:colorControlActivated">@color/cl_accent_text</item>
+        <item name="android:colorControlHighlight">@color/cl_ripple</item>
+        <item name="android:colorEdgeEffect">@color/cl_accent</item>
+        <item name="android:textColorPrimary">@color/cl_text</item>
+        <item name="android:textColorSecondary">@color/cl_muted</item>
+        <item name="android:textColorHint">@color/cl_muted</item>
+        <item name="android:textColorHighlight">@color/cl_accent_soft</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowSplashScreenBackground">@color/cl_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/cl_launcher_ink</item>
+    </style>
+    <style name="Theme.Consolu" parent="Theme.Consolu.Base" />
+
+    <!-- Host workspace: the terminal chrome is dark in both themes. -->
+    <style name="Theme.Consolu.Workspace" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/cl_ws_bg</item>
+        <item name="android:colorBackground">@color/cl_ws_bg</item>
+        <item name="android:colorAccent">@color/cl_ws_accent</item>
+        <item name="android:colorControlActivated">@color/cl_ws_accent</item>
+        <item name="android:colorEdgeEffect">@color/cl_ws_accent</item>
+        <item name="android:textColorPrimary">@color/cl_ws_text</item>
+        <item name="android:textColorSecondary">@color/cl_ws_muted</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowSplashScreenBackground">@color/cl_ws_bg</item>
+    </style>
+</resources>

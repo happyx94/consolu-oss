@@ -1,0 +1,6 @@
+fx=/home/consolu/ws-fixtures
+bed_uname=Linux 7.0.0-1009-oracle
+bed_git=git version 2.54.1
+bed_rg=ripgrep 15.1.0
+bed_busybox=BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.
+bed_shell=/bin/bash

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5「Workspace」，C10 介面：WorkspaceEntry.typeInTerminal（WORKSPACE_CONTRACT W-5）。 -->
+<resources>
+    <string name="p5w_type_typed">已輸入到終端機，確認後再按 Enter。</string>
+    <string name="p5w_type_typed_a11y">已輸入 %1$s，尚未執行。</string>
+    <string name="p5w_type_not_ready">終端機目前不在提示字元，未輸入任何內容。</string>
+    <string name="p5w_type_unsafe">這個指令無法安全輸入，未輸入任何內容。</string>
+    <string name="p5w_reopen_failed">無法開啟新的 shell。請再按一次「重新連線」，或關閉工作階段。</string>
+</resources>

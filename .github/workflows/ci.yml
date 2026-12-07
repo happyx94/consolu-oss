@@ -1,0 +1,88 @@
+# Consolu CI: build the APK with the repo's own (non-Gradle) toolchain and run the offline test suites.
+# Push / pull request: the fast subset in tools/ci/fast_suites.txt (a few minutes).
+# Manual run (Actions > CI > Run workflow, suites = full): every suite + a compile-only pass over the live ITs, as releases do.
+# Live test-bed integration tests never run here (CONSOLU_IT is not set).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      suites:
+        description: "fast (tools/ci/fast_suites.txt) or full (all suites)"
+        required: true
+        default: fast
+        type: choice
+        options: [fast, full]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      CONSOLU_TOOLCHAIN: ${{ github.workspace }}/../consolu-toolchain
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17.0.21+9"
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.22.1"
+
+      - name: Toolchain (kotlinc 1.9.22, Android platform 36 + build-tools 36.1.0)
+        run: bash tools/ci/setup_toolchain.sh
+
+      - name: Third-party jars (SHA-256 checked)
+        run: bash tools/fetch_libs.sh
+
+      - name: Build APK (debug-signed with a throwaway key)
+        run: |
+          bash tools/build_apk.sh "${{ github.run_number }}" "0.0.0-ci.${{ github.run_number }}" 2>&1 | tail -30
+          ls -l dist/
+
+      - name: Tests
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] && [ "${{ inputs.suites }}" = full ]; then
+            bash tools/run_all_tests.sh
+            bash tools/ci/compile_its.sh
+          else
+            mapfile -t S < <(sed 's/#.*//' tools/ci/fast_suites.txt | xargs -n1)
+            bash tools/run_all_tests.sh "${S[@]}"
+          fi
+
+      - name: Failed suite logs
+        if: failure()
+        run: |
+          for f in $(grep '^FAIL' build-all/summary.txt 2>/dev/null | awk '{print $2}'); do
+            echo "::group::$f"; tail -80 "build-all/$f.log"; echo "::endgroup::"
+          done
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: consolu-ci-${{ github.run_number }}
+          path: |
+            dist/*.apk
+            build-all/summary.txt
+          retention-days: 7
+          if-no-files-found: warn

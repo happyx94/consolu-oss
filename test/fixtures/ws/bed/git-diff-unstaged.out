@@ -1,0 +1,7 @@
+diff --git a/-leading-dash.txt b/-leading-dash.txt
+index a2544f7..790d655 100644
+--- a/-leading-dash.txt
++++ b/-leading-dash.txt
+@@ -1 +1 @@
+-dash
++dash edited

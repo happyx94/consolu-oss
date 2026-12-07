@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui04-hosts (0.4): host colour palette (HostColor → token), light theme. Stripe + swatch fills; every value is
+     >= 4.5:1 on cl_surface #FFFFFF and >= 4.3:1 on cl_surface2. p4h_on_host = the
+     check mark drawn on a selected swatch. -->
+<resources>
+    <color name="p4h_host_amber">#FF966000</color>
+    <color name="p4h_host_orange">#FFC2410C</color>
+    <color name="p4h_host_red">#FFC62828</color>
+    <color name="p4h_host_pink">#FFC2185B</color>
+    <color name="p4h_host_purple">#FF7B4FCB</color>
+    <color name="p4h_host_blue">#FF1F63D1</color>
+    <color name="p4h_host_teal">#FF0B7A80</color>
+    <color name="p4h_host_green">#FF2E7D32</color>
+    <color name="p4h_host_gray">#FF636B78</color>
+    <color name="p4h_on_host">#FFFFFFFF</color>
+</resources>

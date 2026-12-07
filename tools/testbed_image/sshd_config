@@ -1,0 +1,41 @@
+# Consolu test bed sshd_config (throwaway container; reached only via 127.0.0.1:2222 on the bed host
+# and the ssh-test.example.com Cloudflare Access app).
+Port 22
+ListenAddress 0.0.0.0
+HostKey /etc/ssh/keys/ssh_host_ed25519_key
+HostKey /etc/ssh/keys/ssh_host_ecdsa_key
+HostKey /etc/ssh/keys/ssh_host_rsa_key
+PidFile /run/sshd.pid
+LogLevel VERBOSE
+PermitRootLogin no
+AllowUsers consolu consolupw
+UsePAM yes
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+AuthenticationMethods any
+MaxAuthTries 6
+# Every client reaches the container from the Docker gateway (bed host, cloudflared), so
+# OpenSSH 10's per-source penalties would throttle integration tests; turn them off.
+PerSourcePenalties no
+MaxStartups 30:50:100
+LoginGraceTime 60
+AllowTcpForwarding yes
+AllowAgentForwarding no
+X11Forwarding no
+PrintMotd yes
+# 0.4 (testbed04, drops04 REQUEST F4 approved by C08 Nov 13): probe idle clients every 30 s; a half-open session (phone gone,
+# no FIN) is dropped on the 4th unanswered probe, ~120 s = 30 x (3+1) (measured 120.4 s), instead of lingering until TCP gives up.
+ClientAliveInterval 30
+ClientAliveCountMax 3
+Subsystem sftp internal-sftp
+
+Match User consolu
+    PubkeyAuthentication yes
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+
+Match User consolupw
+    PubkeyAuthentication no
+    PasswordAuthentication yes
+    KbdInteractiveAuthentication yes

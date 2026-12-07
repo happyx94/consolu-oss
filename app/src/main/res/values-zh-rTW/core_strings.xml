@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 繁體中文（台灣）。lane app-core：App 名稱維持品牌拉丁字 Consolu（同 Termius、JuiceSSH 在台灣的做法，桌面圖示下不會被截斷）。 -->
+<resources>
+    <string name="app_name">Consolu</string>
+    <string name="core_channel_sessions">連線中的工作階段</string>
+    <string name="core_channel_sessions_desc">SSH 連線期間顯示，切換到其他 App 時連線也會持續。</string>
+    <string name="core_notif_title_one">1 個工作階段連線中</string>
+    <string name="core_notif_title_many">%1$d 個工作階段連線中</string>
+    <string name="core_notif_reconnecting">正在重新連線 %1$s…</string>
+    <string name="core_notif_action_open">開啟</string>
+    <string name="core_notif_action_disconnect_all">全部中斷連線</string>
+</resources>

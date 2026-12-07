@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane fix17r: the Recent sheet's inline Undo row (RC16-P02). Same keys in values. -->
+<resources>
+    <string name="fx17_rc_removed">已移除 %1$s</string>
+</resources>

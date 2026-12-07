@@ -1,0 +1,49 @@
+@@dir 0
+@@top
+/work/consolu/build/ws-fixtures/0.5/ws-core05/fx/repo-dirty
+@@head
+main
+@@oid
+d6e2933
+@@track
+feature	[ahead 1, behind 1]
+@@last
+main change9 hours ago
+@@done
+@@dir 1
+@@top
+/work/consolu/build/ws-fixtures/0.5/ws-core05/fx/repo-detached
+@@head
+@@oid
+79f55d5
+@@track
+@@last
+one9 hours ago
+@@done
+@@dir 2
+@@err
+fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+@@done
+@@dir 3
+@@top
+/work/consolu/build/ws-fixtures/0.5/ws-core05/fx/repo-unborn
+@@head
+main
+@@oid
+@@track
+@@last
+@@done
+@@dir 4
+@@top
+/work/consolu/build/ws-fixtures/0.5/ws-core05/fx/repo-conflict
+@@head
+main
+@@oid
+08a3a7f
+@@track
+	
+@@last
+mine9 hours ago
+@@done
+@@end

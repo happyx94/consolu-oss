@@ -1,0 +1,41 @@
+FP busybox                    rc=0 out=/bin/busybox|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.|
+FP grep_version               rc=0 out=grep: unrecognized option: version|
+FP tail_version               rc=0 out=tail: unrecognized option: version|
+FP timeout_path               rc=0 out=/usr/bin/timeout|lrwxrwxrwx    1 root     root            12 Nov  5 09:19 /usr/bin/timeout -> /bin/busybox|
+FP grep_qZ                    rc=2 out=grep: unrecognized option: Z|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdin)||	-H	Add 
+FP grep_rnIZ_m_dot            rc=2 out=grep: unrecognized option: Z|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdin)||	-H	Add 
+FP grep_rnI_dot               rc=0 out=./.git/g.txt:1:needle git|./b.log:1:needle log|./a.txt:1:needle a|./a.txt:2:needle b|./a.txt:3:needle c|./bin.dat:1:needle|./.hid/h.txt:1:needle hidden|./.hid/deep/d.txt:1:needle deep|./sub/w.txt:1:needles needle_x xneedle|
+FP grep_noop_stdin            rc=0 out=1:needle from stdin|
+FP grep_m2                    rc=0 out=1:needle a|2:needle b|
+FP grep_include               rc=2 out=grep: unrecognized option: include=*.txt|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdi
+FP grep_excl_dotq             rc=2 out=grep: unrecognized option: exclude=.?*|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdin)
+FP grep_excl_dotstar          rc=2 out=grep: unrecognized option: exclude=.*|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdin)|
+FP grep_exdir_git             rc=2 out=grep: unrecognized option: exclude-dir=.git|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or s
+FP grep_w                     rc=1 out=
+FP grep_i                     rc=0 out=sub/c.txt:1:Needle UP|sub/w.txt:1:needles needle_x xneedle|
+FP grep_E                     rc=0 out=sub/w.txt:1:needles needle_x xneedle|
+FP grep_hidroot_cd            rc=2 out=grep: unrecognized option: exclude=.?*|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdin)
+FP grep_hidroot_opnd          rc=2 out=grep: unrecognized option: exclude=.*|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: grep [-HhnlLoqvsrRiwFE] [-m N] [-A|B|C N] { PATTERN | -e PATTERN... | -f FILE... } [FILE]...||Search for PATTERN in FILEs (or stdin)|
+FP tail_F_wait                rc=0 out=Terminated|rc=143|
+FP tail_f_wait                rc=0 out=Terminated|rc=143|
+FP tail_badopt                rc=0 out=tail: unrecognized option: Z|BusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.||Usage: tail [OPTIONS] [FILE]...||Print last 10 lines of FILEs (or stdin) to.|With more than one FILE, precede each with a filename header.||	-c [+]N[
+FP tail_n2                    rc=0 out=needle b|needle c|
+FP tail_n0                    rc=0 out=
+FP timeout_frac               rc=0 out=Terminated|rc=143|
+FP timeout_int                rc=0 out=Terminated|rc=143|
+FP head_c                     rc=0 out=needl
+FP df_Pk                      rc=0 out=Filesystem           1024-blocks    Used Available Capacity Mounted on|overlay               46212176  39764676   6431116  86% /|
+FP nproc                      rc=0 out=1|
+FP getconf                    rc=0 out=1|
+FP uname_sr                   rc=0 out=Linux 7.0.0-1009-oracle|
+FP rg_version                 rc=0 out=sh: rg: not found|
+FP rg_flags                   rc=127 out=sh: rg: not found|
+FP git_version                rc=0 out=git version 2.54.1|
+FP git_setup                  rc=0
+FP git_fsm_empty              rc=0 out=# branch.oid c5d5cdccb6c379509c47fd94cfe5997d7a40aa5d|# branch.head master|
+FP git_fsm_false              rc=0 out=# branch.oid c5d5cdccb6c379509c47fd94cfe5997d7a40aa5d|# branch.head master|
+FP git_diff_noref             rc=0 out=
+FP git_diff_plain             rc=0 out=
+FP git_index_rewritten        noref=no plain=YES
+FP git_quotepath              rc=0 out=init|
+FP done

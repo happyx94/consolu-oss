@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lu Labs · Consolu 1.0 "Polish", lane settings10: Settings (Text size row, terminal text size label, Backup counts),
+     a11y labels for Settings / Vault / Snippets / importer. zh-TW twin: values-zh-rTW/p10s_strings.xml (same keys). -->
+<resources>
+    <!-- P-1: Settings › Appearance › Text size (kit10's TextSizePrefs) -->
+    <string name="p10s_textsize_title">Text size</string>
+    <string name="p10s_textsize_follow">Follow system</string>
+    <string name="p10s_textsize_large">Large</string>
+    <string name="p10s_textsize_largest">Largest</string>
+    <string name="p10s_textsize_follow_desc">Same as your phone’s font size</string>
+    <string name="p10s_textsize_large_desc">About 1.3× the standard size</string>
+    <string name="p10s_textsize_largest_desc">About 2× the standard size</string>
+    <string name="p10s_textsize_sheet_body">Sizes the text on every Consolu screen. Never smaller than your phone’s own font size.</string>
+    <string name="p10s_textsize_note">The terminal keeps its own text size, under Terminal.</string>
+    <!-- The terminal's own size (Settings › Terminal), so the two "Text size" controls never share one name -->
+    <string name="p10s_term_font_title">Terminal text size</string>
+
+    <!-- Backup: counts on this phone (shown in Settings › Backup, refreshed after an import) -->
+    <string name="p10s_backup_on_phone">On this phone: %1$s</string>
+    <plurals name="p10s_n_projects">
+        <item quantity="one">%d project folder</item>
+        <item quantity="other">%d project folders</item>
+    </plurals>
+    <string name="p10s_imp_projects">Project folders</string>
+
+    <!-- 1.0 settings10r2 (review ux-1.0a UX10-12, Termius parity): the per-session Port forwards sheet's empty state links to
+         the host's own rules ("Local or SOCKS · up to 16" live in the host editor). %1$s = the host's display name.
+         Used by home10's ui/workspace/ForwardsSheet.kt. -->
+    <string name="p10s_fwd_edit_host">Edit port forwards for %1$s</string>
+</resources>

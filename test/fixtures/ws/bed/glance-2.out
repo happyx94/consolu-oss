@@ -1,0 +1,51 @@
+@@uptime
+4149920.23 3404863.98
+@@load
+2.32 2.24 2.04 1/439 73041
+@@stat
+cpu  14645101 51532416 4873449 340486398 393818 0 522180 2400231 0 0
+@@nproc
+1
+@@mem
+MemTotal:        6042328 kB
+MemFree:         2006404 kB
+MemAvailable:    4954000 kB
+Buffers:          261312 kB
+Cached:          1459060 kB
+SwapTotal:       4194300 kB
+SwapFree:        3879688 kB
+@@disk
+Filesystem           1024-blocks    Used Available Capacity Mounted on
+overlay               46212176  39764632   6431160  86% /
+tmpfs                    65536         0     65536   0% /dev
+shm                      65536         0     65536   0% /dev/shm
+/dev/sda1             46212176  39764632   6431160  86% /etc/hostname
+/dev/sda1             46212176  39764632   6431160  86% /etc/hosts
+/dev/sda1             46212176  39764632   6431160  86% /etc/resolv.conf
+/dev/sda1             46212176  39764632   6431160  86% /etc/ssh/keys
+/dev/sda1             46212176  39764632   6431160  86% /run/secrets/consolupw.pass
+tmpfs                        4         0         4   0% /proc/acpi
+tmpfs                    65536         0     65536   0% /proc/interrupts
+tmpfs                    65536         0     65536   0% /proc/kcore
+tmpfs                    65536         0     65536   0% /proc/keys
+tmpfs                    65536         0     65536   0% /proc/latency_stats
+tmpfs                        4         0         4   0% /proc/scsi
+tmpfs                    65536         0     65536   0% /proc/timer_list
+tmpfs                        4         0         4   0% /sys/firmware
+@@rc 0
+@@os
+NAME="Alpine Linux"
+VERSION_ID=3.24.4
+PRETTY_NAME="Alpine Linux v3.24"
+@@kernel
+Linux 7.0.0-1009-oracle
+@@failed
+backup@nas\x2d01.service loaded failed failed Nightly backup to nas-01
+demo-api.service         loaded failed failed Demo API (Consolu sample)
+@@rc 0
+@@docker
+web	nginx:1.30-alpine	running	Up 4 days
+worker_queue.1	ghcr.io/lulabs/worker:0.5.0	running	Up 4 days (healthy)
+backup-nightly	restic/restic:0.18.1	exited	Exited (1) 12 hours ago
+@@rc 0
+@@end

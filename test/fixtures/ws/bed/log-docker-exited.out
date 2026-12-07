@@ -1,0 +1,4 @@
+2026-11-14T02:00:04.000000000Z starting backup of /data
+2026-11-14T02:00:12.000000000Z scanned 1042 files
+2026-11-14T02:00:20.000000000Z Fatal: unable to save snapshot: repository is already locked by PID 77 on nas-01
+2026-11-14T02:00:28.000000000Z exit status 1

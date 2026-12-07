@@ -1,0 +1,82 @@
+#!/bin/bash
+# /usr/local/bin/journalctl — Consolu 0.5 test-bed SHIM (lane testbed05, Nov 14, 2026). Lives only inside the throwaway
+# container consolu-testbed-sshd (no systemd, no journal). Models the WORKSPACE_CONTRACT W-8 form:
+#   journalctl --no-pager -o short-iso -n N -f [-u UNIT]     (also --output=short-iso, -oshort-iso, --lines=N, -nN, --follow,
+#                                                             --unit=UNIT, -uUNIT, -q/--quiet; a UNIT without a suffix gets
+#                                                             ".service" like real journalctl)
+# Data: ~consolu/ws-fixtures/shim-data/journal.tsv (static) + shim-data/live/journal.tsv(.1) (appended by the bed's ticker
+# every ~2 s: ticker.service every tick, one of the 5 other units every tick in turn, so each known unit gets a line every
+# ~10 s). Lines are printed in short-iso ("2026-11-14T08:00:01+00:00 consolu-testbed sshd[312]: ...", like systemd 259).
+#   -n N   last N matching lines (default: all without -f, 10 with -f); no match and no -f -> "-- No entries --" (unless -q)
+#   -f     after the backlog, follow live lines (dies by SIGPIPE on the next matching line after the reader goes away; a unit
+#          that never gets live lines is capped at 600 s, everything else at 6 h, so a lost channel can't pile up processes)
+#   users other than consolu/root: the real unprivileged answer (Hint on stderr + "No journal files were opened due to
+#          insufficient permissions." on stderr, rc 1).
+# Write-ish options (--vacuum-*, --rotate, --flush, --sync, --relinquish-var, --setup-keys, --update-catalog, ...) exit 1 and
+# are logged REFUSED in ws-fixtures/shim-calls.log; any other option / match argument exits 1, logged UNMODELLED.
+. /usr/local/lib/consolu-ws05/shimlib.sh
+tool=journalctl
+orig=("$@")
+lines=""; follow=0; unit=""; out=short-iso; quiet=0; refused=""; unmod=""
+while [ $# -gt 0 ]; do
+  case $1 in
+    --no-pager) ;;
+    -o|--output) out=${2:-}; shift ;;
+    -o?*) out=${1#-o} ;;
+    --output=*) out=${1#--output=} ;;
+    -n|--lines) if [[ ${2:-} =~ ^[0-9]+$ ]]; then lines=$2; shift; else lines=10; fi ;;
+    -n[0-9]*) lines=${1#-n} ;;
+    --lines=*) lines=${1#--lines=} ;;
+    -f|--follow) follow=1 ;;
+    -u|--unit) if [ -n "$unit" ]; then unmod=${unmod:-$1}; fi; unit=${2:-}; shift ;;
+    -u?*) [ -n "$unit" ] && unmod=${unmod:-$1}; unit=${1#-u} ;;
+    --unit=*) [ -n "$unit" ] && unmod=${unmod:-$1}; unit=${1#--unit=} ;;
+    -q|--quiet) quiet=1 ;;
+    --vacuum-*|--rotate|--flush|--sync|--relinquish-var|--smart-relinquish-var|--setup-keys|--update-catalog|--cursor-file*|--verify|--new-id128)
+      refused=${refused:-$1} ;;
+    *) unmod=${unmod:-$1} ;;
+  esac
+  shift
+done
+if [ -n "$refused" ]; then
+  shim_log REFUSED $tool "${orig[@]}"
+  printf 'journalctl (Consolu test bed shim): "%s" is not allowed here (read-only fixture); the attempt was recorded in %s\n' "$refused" "$F/shim-calls.log" >&2
+  exit 1
+fi
+if [ -n "$unmod" ] || [ "$out" != short-iso ] || ! [[ ${lines:-0} =~ ^[0-9]+$ ]]; then
+  shim_log UNMODELLED $tool "${orig[@]}"
+  printf 'journalctl (Consolu test bed shim): only "--no-pager -o short-iso -n N [-f] [-u UNIT]" is modelled (got "%s"); recorded in %s\n' "${unmod:-$out}" "$F/shim-calls.log" >&2
+  exit 1
+fi
+shim_log OK $tool "${orig[@]}"
+if ! shim_privileged; then
+  if [ $quiet = 0 ]; then
+    printf '%s\n' 'Hint: You are currently not seeing messages from other users and the system.' \
+      "      Users in groups 'adm', 'systemd-journal' can see all messages." \
+      '      Pass -q to turn off this notice.' >&2
+  fi
+  echo 'No journal files were opened due to insufficient permissions.' >&2
+  exit 1
+fi
+if [ -n "$unit" ] && [[ $unit != *.* ]]; then unit=$unit.service; fi
+if [ -z "$lines" ]; then if [ $follow = 1 ]; then lines=10; else lines=all; fi; fi
+LV=$SD/live/journal.tsv
+filter() { U=$unit awk -F'\t' '(ENVIRON["U"] == "" || $1 == ENVIRON["U"]) { sub(/^[^\t]*\t/, ""); print; fflush() }'; }  # ENVIRON, not -v: -v would turn \x2d into "-"
+if [ "$lines" = all ]; then
+  backlog=$(cat "$SD/journal.tsv" "$LV.1" "$LV" 2>/dev/null | filter; echo x)
+elif [ "$lines" = 0 ]; then
+  backlog=x
+else
+  backlog=$(cat "$SD/journal.tsv" "$LV.1" "$LV" 2>/dev/null | filter | tail -n "$lines"; echo x)
+fi
+backlog=${backlog%x}
+if [ -n "$backlog" ]; then
+  printf '%s' "$backlog"
+elif [ $follow = 0 ] && [ $quiet = 0 ] && [ "$lines" != 0 ]; then
+  echo '-- No entries --'
+fi
+[ $follow = 1 ] || exit 0
+cap=21600
+case $unit in ""|ticker.service|demo-api.service|'backup@nas\x2d01.service'|sshd.service|cron.service|nginx.service) ;; *) cap=600 ;; esac
+shim_follow "$cap" "$LV" filter
+exit 0

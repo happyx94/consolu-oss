@@ -1,0 +1,109 @@
+#!/bin/bash
+# git — Consolu 1.0 test-bed wrapper (lane testbed10, Sun Nov 15, 2026). Installed at /usr/local/lib/consolu-tb10/git and linked
+# from /usr/local/bin/git INSIDE the throwaway container consolu-testbed-sshd only (by tools/testbed_fixtures10.sh, over the bed's
+# own sshd). The real git stays at /usr/bin/git.
+#
+# Fast path: when none of the three toggle files exists it execs /usr/bin/git with the same argv (nothing logged, nothing read).
+# Toggles (files in /home/consolu/ws-fixtures/shim-state/; create/remove them over SSH, SFTP or the Consolu terminal):
+#   git-delay  sleep N s (secs=, default 20 > Consolu's 15 s git timeout; 1..120), then run the real git
+#   git-fail   print a fatal error to stderr and exit 128 (kind=generic | lock)
+#   git-drop   end the caller's own SSH connection (TERM its sshd-session process, same uid only), then exit 255
+# Optional words in a toggle file (one line, space separated, all optional):
+#   secs=N          (git-delay only)
+#   sub=LIST        which calls it acts on: history (log -n …, the History list), show, status, diff, log (any log), all;
+#                   default history,show
+#   scope=ws10|any|/abs/prefix  default ws10: only when the repo dir (-C, else the cwd) resolves under /home/consolu/ws10/ — so
+#                   the 0.5 fixtures, the ITs and every other repo are never touched; /abs/prefix narrows it to one tree (the
+#                   verify script uses its own scratch repo this way, so device lanes are never hit by its test toggles)
+#   once=1          remove the toggle file after it fires once
+#   kind=lock       (git-fail only) an index.lock "File exists" message instead of the generic one
+# Every firing appends one line to /home/consolu/.tb10/events.log (bounded, 256 KiB -> .1). It never writes shim-calls.log.
+ST=/home/consolu/ws-fixtures/shim-state
+REAL=/usr/bin/git
+if [ ! -e "$ST/git-delay" ] && [ ! -e "$ST/git-fail" ] && [ ! -e "$ST/git-drop" ]; then exec "$REAL" "$@"; fi
+
+# --- find the repo dir and the subcommand without changing argv
+dir=$PWD; sub=""; has_n=0; i=1; argv=("$@")
+while [ $i -le $# ]; do
+  a=${!i}
+  case $a in
+    -C) i=$((i + 1)); d=${!i}; case $d in /*) dir=$d ;; *) dir=$dir/$d ;; esac ;;
+    -c|--git-dir|--work-tree|--namespace|--super-prefix|--config-env) i=$((i + 1)) ;;
+    -*) ;;
+    *) sub=$a; break ;;
+  esac
+  i=$((i + 1))
+done
+if [ "$sub" = log ]; then
+  j=$((i + 1))
+  while [ $j -le $# ]; do case ${!j} in -n|-n[0-9]*|--max-count*) has_n=1 ;; esac; j=$((j + 1)); done
+fi
+real_dir=$(cd -P -- "$dir" 2>/dev/null && pwd -P) || real_dir=$dir
+
+opt() { # opt FILE KEY DEFAULT -> value of KEY=... in the toggle file
+  local w v=$3
+  for w in $(head -c 512 "$1" 2>/dev/null); do case $w in "$2="*) v=${w#*=} ;; esac; done
+  printf '%s' "$v"
+}
+matches() { # matches FILE -> 0 when this call is in the toggle's scope and sub list
+  local f=$1 scope subs s
+  scope=$(opt "$f" scope ws10)
+  case $scope in
+    any) ;;
+    /*) case $real_dir/ in "${scope%/}"/*) ;; *) return 1 ;; esac ;;
+    *) case $real_dir/ in /home/consolu/ws10/*) ;; *) return 1 ;; esac ;;
+  esac
+  subs=$(opt "$f" sub history,show)
+  for s in ${subs//,/ }; do
+    case $s in
+      all) return 0 ;;
+      history) [ "$sub" = log ] && [ $has_n = 1 ] && return 0 ;;
+      *) [ "$sub" = "$s" ] && return 0 ;;
+    esac
+  done
+  return 1
+}
+event() {
+  local L=/home/consolu/.tb10/events.log sz
+  [ -w /home/consolu/.tb10 ] || return 0
+  sz=$(stat -c %s "$L" 2>/dev/null || echo 0); [ "$sz" -ge 262144 ] && mv -f "$L" "$L.1" 2>/dev/null
+  printf '%(%Y-%m-%dT%H:%M:%SZ)T user=%s tool=git toggle=%s sub=%s dir=%s action=%s\n' -1 "$(id -un 2>/dev/null)" "$1" "$sub" \
+    "$real_dir" "$2" >> "$L" 2>/dev/null
+}
+consume() { [ "$(opt "$1" once 0)" = 1 ] && rm -f "$1"; }
+
+if [ -e "$ST/git-drop" ] && matches "$ST/git-drop"; then
+  me=$(id -u); p=$$; target=""
+  while [ -n "$p" ] && [ "$p" -gt 1 ]; do
+    p=$(awk '/^PPid:/ {print $2}' /proc/$p/status 2>/dev/null)
+    [ -n "$p" ] && [ "$p" -gt 1 ] || break
+    u=$(awk '/^Uid:/ {print $2}' /proc/$p/status 2>/dev/null)
+    if [ "$u" = "$me" ] && tr '\0' ' ' < /proc/$p/cmdline 2>/dev/null | grep -q '^sshd-session'; then target=$p; break; fi
+  done
+  if [ -n "$target" ]; then act="kill-TERM-sshd-session-$target"; else act="no-session-found"; fi
+  event git-drop "$act"
+  consume "$ST/git-drop"
+  [ -n "$target" ] && kill -TERM "$target" 2>/dev/null
+  echo "fatal: Consolu test bed: connection dropped on purpose (shim-state/git-drop)" >&2
+  exit 255
+fi
+if [ -e "$ST/git-fail" ] && matches "$ST/git-fail"; then
+  kind=$(opt "$ST/git-fail" kind generic)
+  event git-fail "exit-128-$kind"
+  consume "$ST/git-fail"
+  if [ "$kind" = lock ]; then
+    printf "fatal: Unable to create '%s/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository.\n" "$real_dir" >&2
+  else
+    echo "fatal: Consolu test bed: forced git failure (shim-state/git-fail)" >&2
+  fi
+  exit 128
+fi
+if [ -e "$ST/git-delay" ] && matches "$ST/git-delay"; then
+  secs=$(opt "$ST/git-delay" secs 20)
+  [[ $secs =~ ^[0-9]+$ ]] || secs=20
+  [ "$secs" -lt 1 ] && secs=1; [ "$secs" -gt 120 ] && secs=120
+  event git-delay "sleep-$secs"
+  consume "$ST/git-delay"
+  sleep "$secs"
+fi
+exec "$REAL" "${argv[@]}"

@@ -1,0 +1,83 @@
+#!/bin/bash
+# /usr/local/bin/systemctl — Consolu 0.5 test-bed SHIM (lane testbed05, Nov 14, 2026). Lives only inside the throwaway
+# container consolu-testbed-sshd, which has no systemd. Models exactly the read-only forms WORKSPACE_CONTRACT §3.0 allows:
+#   systemctl --failed | list-units --failed  (+ --no-legend --plain --no-pager; --state=failed, --full, --all, --type=service,
+#             --quiet, --no-ask-password, --system accepted)  -> 2 synthetic failed units (none with shim-state/no-failed)
+#   systemctl is-system-running                               -> "degraded", rc 1 (like real systemd; "running" rc 0 with no-failed)
+#   systemctl --version                                       -> a systemd 255 version line
+# ANY other verb (start/stop/restart/enable/status/show/cat/daemon-reload/...) exits 1 and is appended to
+# ~consolu/ws-fixtures/shim-calls.log (REFUSED); an unknown option exits 1 like real systemctl and is logged (UNMODELLED).
+# It never runs anything it is given.
+. /usr/local/lib/consolu-ws05/shimlib.sh
+tool=systemctl
+orig=("$@")
+verb=""; failed=0; legend=1; plain=0; bad=""; extra=0
+while [ $# -gt 0 ]; do
+  case $1 in
+    --failed|--state=failed) failed=1 ;;
+    --state) if [ "${2:-}" = failed ]; then failed=1; shift; else bad=$1; fi ;;
+    --no-legend|--legend=no|--legend=false|--legend=0) legend=0 ;;
+    --plain) plain=1 ;;
+    --no-pager|--full|-l|--all|-a|-q|--quiet|--no-ask-password|--system|--type=service|-tservice) ;;
+    -t|--type) if [ "${2:-}" = service ]; then shift; else bad=$1; fi ;;
+    --version) [ -z "$verb" ] && verb=--version ;;
+    --) shift; while [ $# -gt 0 ]; do if [ -z "$verb" ]; then verb=$1; else extra=1; fi; shift; done; break ;;
+    -*) [ -z "$bad" ] && bad=$1 ;;
+    *) if [ -z "$verb" ]; then verb=$1; else extra=1; fi ;;
+  esac
+  shift
+done
+
+if [ -n "$bad" ]; then
+  shim_log UNMODELLED $tool "${orig[@]}"
+  printf "systemctl: unrecognized option '%s'\n" "$bad" >&2
+  exit 1
+fi
+
+render_failed() {
+  local -a U=(
+    'backup@nas\x2d01.service|loaded|failed|failed|Nightly backup to nas-01'
+    'demo-api.service|loaded|failed|failed|Demo API (Consolu sample)'
+  )
+  [ -e "$ST/no-failed" ] && U=()
+  local w=4 u
+  for u in "${U[@]}"; do local n=${u%%|*}; [ ${#n} -gt $w ] && w=${#n}; done
+  local bullet='● ' pad='  '
+  [ $plain = 1 ] && { bullet=''; pad=''; }
+  if [ $legend = 1 ]; then
+    printf '%s%-*s %-6s %-6s %-6s %s\n' "$pad" "$w" UNIT LOAD ACTIVE SUB DESCRIPTION
+  fi
+  for u in "${U[@]}"; do
+    IFS='|' read -r n l a s d <<< "$u"
+    printf '%s%-*s %-6s %-6s %-6s %s\n' "$bullet" "$w" "$n" "$l" "$a" "$s" "$d"
+  done
+  if [ $legend = 1 ]; then
+    printf '\nLegend: LOAD   → Reflects whether the unit definition was properly loaded.\n'
+    printf '        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.\n'
+    printf '        SUB    → The low-level unit activation state, values depend on unit type.\n'
+    printf '\n%d loaded units listed.\n' "${#U[@]}"
+  fi
+}
+
+case $verb in
+  ""|list-units)
+    if [ $failed = 1 ] && [ $extra = 0 ]; then shim_log OK $tool "${orig[@]}"; render_failed; exit 0; fi
+    ;;
+  is-system-running)
+    if [ $extra = 0 ]; then
+      shim_log OK $tool "${orig[@]}"
+      if [ -e "$ST/no-failed" ]; then echo running; exit 0; fi
+      echo degraded; exit 1
+    fi
+    ;;
+  --version)
+    shim_log OK $tool "${orig[@]}"
+    echo 'systemd 255 (255.4-1ubuntu8)'
+    echo '+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified'
+    exit 0
+    ;;
+esac
+shim_log REFUSED $tool "${orig[@]}"
+printf 'systemctl (Consolu test bed shim): "%s" is not allowed here (read-only fixture); the attempt was recorded in %s\n' \
+  "${verb:-${orig[*]}}" "$F/shim-calls.log" >&2
+exit 1

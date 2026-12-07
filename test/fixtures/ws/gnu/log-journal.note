@@ -1,0 +1,1 @@
+log-journal.out holds only the first 4 lines of the capture (the capture VM's own journal is not kept; the full capture was 13,221 B, rc=killed after 1.56 s). Trimmed 21:23 UTC Nov 14 with the write tool (shell writes were faulting).

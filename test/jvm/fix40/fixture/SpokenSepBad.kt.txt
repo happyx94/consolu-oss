@@ -1,0 +1,40 @@
+// fix40 fixture (NOT compiled; .kt.txt): each "// BAD n" line STARTS one spoken cl_sep join the scanner must report — 7.
+package fixture
+
+object Fx {
+    fun sep(ctx: Context): String = ctx.getString(R.string.cl_sep)
+}
+
+class Bad(private val ctx: Context) {
+    fun a(v: View, a: String, b: String) {
+        v.contentDescription = a + ctx.getString(R.string.cl_sep) + b                 // BAD 1: direct
+    }
+
+    fun b(v: View, user: String?, spoken: List<String>) {
+        val sep = ctx.getString(R.string.cl_sep)
+        v.text = TextUtils.join(sep, spoken)                                           // visible: fine
+        v.contentDescription = if (user == null) null else TextUtils.join(sep, spoken) // BAD 2: local alias (UX39-1's :1415)
+    }
+
+    fun c(v: View, a: String, b: String) {
+        v.contentDescription = listOfNotNull(a, b)                                     // BAD 3: chained on the next line
+            .joinToString(ctx.getString(R.string.cl_sep))
+    }
+
+    fun d(v: View, a: String, b: String) {
+        v.stateDescription = a + ctx.getString(R.string.cl_sep) + b                   // BAD 4: stateDescription
+    }
+
+    fun e(v: View, a: String, b: String) {
+        v.announceForAccessibility(a +                                                 // BAD 5: announce, 2 lines
+            ctx.getString(R.string.cl_sep) + b)
+    }
+
+    fun f(v: View, a: String) {
+        v.contentDescription = Fx.sep(ctx) + a                                         // BAD 6: a cl_sep function
+    }
+
+    fun g(v: View, a: String, b: String) {
+        v.setContentDescription(a + ctx.getString(R.string.cl_sep) + b);              // BAD 7: Java-style setter
+    }
+}

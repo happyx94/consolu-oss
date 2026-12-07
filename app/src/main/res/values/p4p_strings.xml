@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.4 "Power", lane ui04-power: Snippets tab + editor, workspace snippet picker / variables sheet, one-off
+     exec output, workspace Port forwards sheet. zh-TW twin: values-zh-rTW/p4p_strings.xml (same keys, POWER_CONTRACT §5). -->
+<resources>
+    <!-- Snippets tab -->
+    <string name="p4p_snip_search_hint">Search snippets</string>
+    <string name="p4p_snip_scope_all">All</string>
+    <string name="p4p_snip_scope_global">Global</string>
+    <string name="p4p_snip_scope_host_a11y">Snippets for %s</string>
+    <string name="p4p_snip_badge_global">All hosts</string>
+    <plurals name="p4p_snip_badge_hosts">
+        <item quantity="one">%d host</item>
+        <item quantity="other">%d hosts</item>
+    </plurals>
+    <string name="p4p_snip_badge_run">Runs on tap</string>
+    <string name="p4p_snip_new">New snippet</string>
+    <string name="p4p_snip_empty_title">Save the commands you run often</string>
+    <string name="p4p_snip_empty_body">Send a saved command to any session with one tap. Put {{variables}} where the parts change: Consolu asks for them before it types anything.</string>
+    <string name="p4p_snip_empty_example_label">Example</string>
+    <string name="p4p_snip_empty_example">docker logs -f --tail {{lines:100}} {{container}}</string>
+    <string name="p4p_snip_empty_example_note">Asks for container, and for lines (100 if you leave it).</string>
+    <string name="p4p_snip_none_match">No snippets match “%s”</string>
+    <string name="p4p_snip_none_match_body">Search looks at names and commands.</string>
+    <string name="p4p_snip_none_scope">No snippets here yet</string>
+    <string name="p4p_snip_run_on">Run separately on…</string>
+    <string name="p4p_snip_deleted">Snippet deleted</string>
+    <string name="p4p_snip_duplicated">Copy made</string>
+    <string name="p4p_snip_copy_suffix">" (copy)"</string>
+    <string name="p4p_snip_saved">Snippet saved</string>
+    <string name="p4p_snip_save_failed">Couldn’t save the snippet. Try again.</string>
+    <plurals name="p4p_snip_lines">
+        <item quantity="one">%d line</item>
+        <item quantity="other">%d lines</item>
+    </plurals>
+    <plurals name="p4p_snip_count">
+        <item quantity="one">%d snippet</item>
+        <item quantity="other">%d snippets</item>
+    </plurals>
+    <string name="p4p_list_join">", "</string>
+
+    <!-- Snippet editor -->
+    <string name="p4p_edit_title_new">New snippet</string>
+    <string name="p4p_edit_title">Edit snippet</string>
+    <string name="p4p_edit_name">Name</string>
+    <string name="p4p_edit_name_hint">e.g. Restart nginx</string>
+    <string name="p4p_edit_body">Command</string>
+    <string name="p4p_edit_body_hint">sudo systemctl restart {{service:nginx}}</string>
+    <string name="p4p_edit_body_help">Several lines run one after another. {{name}} or {{name:default}} asks for a value; \\{{ types {{ as it is. Filled in for you: {{host.name}}, {{host.address}} (the host name or IP only), {{host.user}}, {{host.port}}.</string>
+    <string name="p4p_edit_vars_none">No variables</string>
+    <string name="p4p_edit_vars">Asks for: %s</string>
+    <string name="p4p_edit_vars_builtin">Filled in for you: %s</string>
+    <string name="p4p_edit_hosts">Show on</string>
+    <string name="p4p_edit_hosts_all">Every host</string>
+    <string name="p4p_edit_hosts_sub">Pick none to show it on every host.</string>
+    <string name="p4p_edit_hosts_none_saved">No saved hosts yet: it shows on every host.</string>
+    <string name="p4p_edit_run_on_tap">Run on tap</string>
+    <string name="p4p_edit_run_on_tap_desc">A tap in the terminal’s picker types it and presses Enter. Off: a tap only types it.</string>
+    <string name="p4p_edit_discard_body">Your edits to this snippet won’t be saved.</string>
+    <string name="p4p_edit_delete">Delete snippet</string>
+    <string name="p4p_edit_size">%1$s of 16 KB</string>
+
+    <!-- Run on… (one-off exec) -->
+    <string name="p4p_run_title">Run “%s” on…</string>
+    <string name="p4p_run_sub">Runs once on its own, outside the terminal, and shows the output here.</string>
+    <string name="p4p_run_connect_first">Connect first</string>
+    <string name="p4p_run_connect_snack">Connect to %s first, then run it again.</string>
+    <string name="p4p_run_none_title">No host is connected</string>
+    <string name="p4p_run_none_body">Connect to a host from Hosts, then run the snippet on it.</string>
+    <string name="p4p_run_running">Running on %s…</string>
+    <string name="p4p_run_vars_sub">Fill in the variables, then run it on %s.</string>
+
+    <!-- Exec output sheet -->
+    <string name="p4p_out_on">on %s</string>
+    <string name="p4p_out_exit">Exit %d</string>
+    <string name="p4p_out_signal">Ended by %s</string>
+    <string name="p4p_out_timeout">Stopped after %d s (time limit)</string>
+    <string name="p4p_out_truncated">Output cut at 256 KB</string>
+    <string name="p4p_out_stdout">Output</string>
+    <string name="p4p_out_stderr">Errors (stderr)</string>
+    <string name="p4p_out_empty">No output</string>
+    <string name="p4p_out_copy">Copy output</string>
+    <string name="p4p_out_run_again">Run again</string>
+    <string name="p4p_out_failed_title">Couldn’t run it</string>
+    <string name="p4p_out_failed_dropped">The session isn’t connected any more.</string>
+    <string name="p4p_out_failed_other">Something went wrong: %s</string>
+
+    <!-- Workspace snippet picker + variables sheet -->
+    <string name="p4p_pick_sub">For %s</string>
+    <string name="p4p_pick_host">This host</string>
+    <string name="p4p_pick_global">All hosts</string>
+    <string name="p4p_pick_empty_title">No snippets yet</string>
+    <string name="p4p_pick_empty_body">Save a command here or in the Snippets tab; it shows up in every session it’s for.</string>
+    <string name="p4p_pick_not_connected">Connect first: this session isn’t connected.</string>
+    <string name="p4p_pick_secret">The terminal is asking for a password, so nothing is typed there.</string>
+    <string name="p4p_pick_more">More options for %s</string>
+    <string name="p4p_var_sub">Fill in the variables</string>
+    <string name="p4p_var_preview">Will type</string>
+    <string name="p4p_var_preview_run">Will run</string>
+    <string name="p4p_var_needed">Fill this in</string>
+    <string name="p4p_var_default">Default: %s</string>
+    <string name="p4p_var_builtins">Filled in: %s</string>
+    <string name="p4p_var_runs_n">Runs %d lines</string>
+    <string name="p4p_var_runs_n_body">This prompt doesn’t take a multi-line paste, so each line runs as it’s typed, with Insert too.</string>
+    <string name="p4p_var_paste_ok">Pasted as one block: nothing runs until Enter.</string>
+    <!-- sec-0.4 SN-3: the shell turned bracketed paste off after the sheet said "one block" (%s = host name). -->
+    <string name="p4p_snip_reask_body">This prompt no longer takes a multi-line paste, so each line will run on %s as it’s typed.</string>
+    <string name="p4p_insert">Insert</string>
+    <string name="p4p_run">Run</string>
+    <string name="p4p_inserted">Typed “%s”</string>
+    <string name="p4p_ran">Ran “%s”</string>
+
+    <!-- Workspace port forwards -->
+    <string name="p4p_fwd_title">Port forwards</string>
+    <string name="p4p_fwd_menu">Port forwards</string>
+    <string name="p4p_fwd_menu_on">%d on</string>
+    <string name="p4p_fwd_local_line">127.0.0.1:%1$d → %2$s</string>
+    <string name="p4p_fwd_socks_line">SOCKS 127.0.0.1:%d</string>
+    <string name="p4p_fwd_state_off">Off</string>
+    <string name="p4p_fwd_state_starting">Starting…</string>
+    <string name="p4p_fwd_state_on">On</string>
+    <string name="p4p_fwd_state_failed">Didn’t start</string>
+    <string name="p4p_fwd_stats">%1$d open · ↑ %2$s · ↓ %3$s</string>
+    <string name="p4p_fwd_err_in_use">Port %d is busy on this phone</string>
+    <string name="p4p_fwd_err_denied">Android didn’t allow port %d</string>
+    <string name="p4p_fwd_err_ended">The session ended, so the forward stopped</string>
+    <string name="p4p_fwd_err_open">The server couldn’t open %s</string>
+    <string name="p4p_fwd_err_other">Couldn’t start: %s</string>
+    <string name="p4p_fwd_err_stopped">This forward stopped unexpectedly. Turn it on again.</string>
+    <string name="p4p_fwd_err_unknown">Couldn’t start this forward</string>
+    <string name="p4p_fwd_err_bad_spec">This forward’s settings aren’t valid</string>
+    <string name="p4p_fwd_edit_port">Edit port</string>
+    <string name="p4p_fwd_edit_dest">Edit destination</string>
+    <string name="p4p_fwd_edit">Edit forward</string>
+    <string name="p4p_fwd_copy">Copy address</string>
+    <string name="p4p_fwd_copied">Copied 127.0.0.1:%d</string>
+    <string name="p4p_fwd_test">Test</string>
+    <string name="p4p_fwd_test_a11y">Test %s</string>
+    <string name="p4p_fwd_testing">Testing…</string>
+    <string name="p4p_fwd_test_ok_local">Reached %1$s through the server in %2$s</string>
+    <string name="p4p_fwd_test_ok_socks">Reached %1$s in %2$s</string>
+    <string name="p4p_fwd_test_fail">Test failed: %s</string>
+    <string name="p4p_fwd_test_off">Turn it on first, then test it.</string>
+    <string name="p4p_fwd_test_refused">nothing is listening on 127.0.0.1:%d</string>
+    <string name="p4p_fwd_test_timeout">no answer in %d s</string>
+    <string name="p4p_fwd_test_closed">the forward closed the connection</string>
+    <string name="p4p_fwd_test_closed_local">The server couldn’t open %s. Check that something is listening there.</string>
+    <string name="p4p_fwd_test_socks_bad">the forward didn’t answer as a SOCKS5 proxy</string>
+    <string name="p4p_fwd_test_socks_code">the server couldn’t reach it (SOCKS reply %d)</string>
+    <string name="p4p_fwd_test_io">%s</string>
+    <string name="p4p_fwd_test_dest_title">Test through SOCKS</string>
+    <string name="p4p_fwd_test_dest_sub">Consolu connects to 127.0.0.1:%d itself and asks the server to reach this address.</string>
+    <string name="p4p_fwd_test_dest">Destination (host:port)</string>
+    <string name="p4p_fwd_test_dest_hint">example.com:443</string>
+    <string name="p4p_fwd_test_dest_bad">Type host:port, e.g. example.com:443</string>
+    <string name="p4p_fwd_add">Add forward</string>
+    <string name="p4p_fwd_empty_title">No port forwards yet</string>
+    <string name="p4p_fwd_empty_body">Reach a port on the server, or through it, from apps on this phone. For example a web admin page on the server’s localhost:8080.</string>
+    <string name="p4p_fwd_note">While a forward is on, any app on this phone can use it. Forwards listen on 127.0.0.1 only and stop when the session ends.</string>
+    <string name="p4p_fwd_auto">Starts on connect</string>
+    <string name="p4p_fwd_not_connected">Connect to turn forwards on.</string>
+    <string name="p4p_fwd_unsaved">Forwards are saved with the host. Save this host first to add one.</string>
+    <plurals name="p4p_fwd_on_a11y">
+        <item quantity="one">%d port forward on</item>
+        <item quantity="other">%d port forwards on</item>
+    </plurals>
+    <plurals name="p4p_fwd_on_badge">
+        <item quantity="one">%d forward on</item>
+        <item quantity="other">%d forwards on</item>
+    </plurals>
+    <string name="p4p_fwd_switch_a11y">%s, port forward</string>
+    <!-- The add / edit form itself is ui04-hosts' HostForwards.editSheet (p4h_* strings). -->
+    <string name="p4p_fwd_too_many">16 forwards per host at most</string>
+    <string name="p4p_fwd_saved">Forward saved</string>
+    <string name="p4p_fwd_restart_note">Saved. Turn it off and on to use the change.</string>
+
+    <!-- Workspace / Sessions -->
+    <string name="p4p_ws_snippets">Snippets</string>
+    <string name="p4p_err_edit_hop">Edit jump host</string>
+    <string name="p4p_err_edit_hop_a11y">Edit jump host %s</string>
+    <!-- polish04: the add / edit port-forward form asks before Back / close drops what was typed (title cl_discard_title). -->
+    <string name="p4p_fwd_discard_new">This port forward won’t be added.</string>
+    <string name="p4p_fwd_discard_edit">Your edits to this port forward won’t be saved.</string>
+</resources>

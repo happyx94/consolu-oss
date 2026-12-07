@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.20 C54-B (fix83)：檔案連線的重試上限（rev-vc66b NIT-2）、檢閱頁被擋下的儲存（rev-vc66 NIT-5）、複製這幾行（scope i）。 -->
+<resources>
+    <string name="fl_sftp_keeps_closing">伺服器的檔案服務（sftp-server）每次啟動後馬上就關閉。</string>
+    <string name="ed_sv_save_blocked">儲存…（檢查未通過）</string>
+    <string name="ed_sv_save_blocked_a11y">無法儲存：語法檢查沒通過。點一下會開啟說明原因與「前往該行」的面板。</string>
+    <string name="ed_dup_lines">複製這幾行到下方</string>
+</resources>

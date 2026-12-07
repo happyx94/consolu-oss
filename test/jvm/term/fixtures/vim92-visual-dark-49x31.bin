@@ -1,0 +1,21 @@
+[?1006;1000h[?1002h[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H</nginx/nginx.conf"<readonly] 27L, 673B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[14t[16t[1;1H[1m[96muser[m nginx;
+[1m[96mworker_processes[m auto;[2;23H[K[3;1H[1m[96merror_log[m /var/log/nginx/error.log warn;[3;41H[K[4;1H[1m[96mpid[m /run/nginx.[1m[96mpid[m;
+
+[93mevents[m {
+    [1m[96mworker_connections[m [95m1024[m;
+}
+
+[93mhttp[m {
+    [38;5;121minclude[m[7C/etc/nginx/mime.types;
+    [1m[96mdefault_type[m  [1m[96mapplication[m/octet-stream;[14;5H[1m[96mlog_format[m main [95m'[m[38;5;81m$remote_addr[m[95m - [m[38;5;81m$remote_user[m[95m  [15;1H[[m[38;5;81m$time_local[m[95m] "[m[38;5;81m$request[m[95m" '[16;21H'[m[38;5;81m$status[m[95m [m[38;5;81m$body_bytes_sent[m[95m "[m[38;5;81m$hh[17;1Http_referer[m[95m" "[m[38;5;81m$http_user_agent[m[95m"'[m;
+    [1m[96maccess_log[m /var/log/nginx/access.log main;[20;5H[1m[96msendfile[m[8C[95mon[m;
+    [1m[96mtcp_nopush[m      [95mon[m;
+    [1m[96mkeepalive_timeout[m [95m65[m;
+    [1m[96mgzip[m [97m[101mon[m;
+    [1m[96mgzip_types[m text/plain text/css [1m[96mapplication[m/jss[25;1Hon [1m[96mapplication[m/javascript;[27;5H[1m[96mclient_max_body_size[m [95m25m[m;[29;5H[38;5;121minclude[m /etc/nginx/conf.d/*.conf;
+}[31;32H15,82[9CAll[?25h[17;33H[?4m[?25l[31;22Hgg[17;33H[31;22H  [1;1H[31;33H,1  [1;1H[?25h[?25l[31;32H2[2;1H[?25h[?25l[31;32H3[3;1H[?25h[?25l[1m[30m[48;5;248me[m[1m[96mrror_log[m [31;1H[1m-- VISUAL --[m[31;13H[K[31;32H3,1[11CAll[?25h[3;1H[?25l[1C[1m[30m[48;5;248mrror_log[m[30m[48;5;248m /var/log/nginx/error.log warn; [m
+[1m[30m[48;5;248mpid[m[30m[48;5;248m /run/nginx.[m[1m[30m[48;5;248mpid[m[30m[48;5;248m; 
+ 
+events { 
+    [m[1m[30m[48;5;248mworker_connections[m[30m[48;5;248m 1024; 
+}[?25h[?25l[m[31;32H8[8;1H[?25h[?25l[31;22H$[8;1H[31;22H6[8;2H[30m[48;5;248m [?25h[?25l[m[31;34H2[8;2H[?25h[?25l[31;22H [8;1H[3;1H[1m[96merror_log[m /var/log/nginx/error.log warn;[3;41H[K[4;1H[1m[96mpid[m /run/nginx.[1m[96mpid[m;[4;20H[K[5;1H[K[6;1H[93mevents[m [46m{[m[6;9H[K[7;1H    [1m[96mworker_connections[m [95m1024[m;[7;29H[K[8;1H[46m}[m[8;2H[K[31;1H[K[31;32H8,1[11CAll[?25h[8;1H[?25l[31;32H[K[31;1H:q![?1006;1000l[?1002l[?2004l[>4;m[23;2t[23;1t[31;1H[K[31;1H[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m

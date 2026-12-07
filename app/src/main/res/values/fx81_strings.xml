@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.19 C53-B (fix81): Reconnect feedback (scope e) and Comment / uncomment lines (scope h). -->
+<resources>
+    <string name="ed_reconnect_failed">Couldn\'t reconnect to %1$s: %2$s. Your changes are still here.</string>
+    <string name="ed_reconnect_failed_plain">Couldn\'t reconnect to %1$s. Your changes are still here.</string>
+    <string name="ed_comment_toggle">Comment / uncomment lines</string>
+</resources>

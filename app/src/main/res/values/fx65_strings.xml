@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.9 fix65 (C42-C, rev-vc56 NIT-4): the host editor's line for a user name with a hidden text-direction mark; it names the one-tap fix (fx64_user_marks_remove). Same keys as values-zh-rTW/fx65_strings.xml. -->
+<resources>
+    <string name="fx65_user_marks_error">This user name has a hidden mark that changes text direction. Tap Remove hidden marks, or delete the name and type it again.</string>
+</resources>

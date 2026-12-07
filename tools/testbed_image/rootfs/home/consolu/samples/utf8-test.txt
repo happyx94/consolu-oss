@@ -1,0 +1,6 @@
+UTF-8 rendering sample for terminal tests
+繁體中文：你好，世界！伺服器設定檔已更新。
+日本語：こんにちは  한국어: 안녕하세요
+Box drawing: ┌─┬─┐ │ │ │ ├─┼─┤ └─┴─┘   Blocks: ░▒▓█
+Emoji: 🐶 🚀 ✅ ⚠️   Combining: é (e + U+0301)
+Wide/narrow mix: [中]x[文]y

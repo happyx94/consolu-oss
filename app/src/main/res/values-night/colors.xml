@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui. Consolu design tokens, DARK (the default look). Source: the design mocks :root.
+     Soft fills keep the mock's alpha (0x24 = .14, 0x26 = .15). Every rendered text/background pair is measured by
+     tools/ui_contrast.py. Term lane aliases these (cl_term_*). -->
+<resources>
+    <color name="cl_bg">#FF0D1015</color>
+    <color name="cl_surface">#FF151A21</color>
+    <color name="cl_surface2">#FF1C222B</color>
+    <color name="cl_surface3">#FF232A35</color>
+    <color name="cl_line">#FF262D38</color>
+    <color name="cl_text">#FFE9EDF2</color>
+    <color name="cl_muted">#FFA3ACB9</color>
+    <color name="cl_faint">#FF7F8A99</color>
+
+    <color name="cl_accent">#FFF4B544</color>
+    <color name="cl_accent_strong">#FFFFC75E</color>
+    <color name="cl_on_accent">#FF1B1305</color>
+    <color name="cl_accent_soft">#24F4B544</color>
+    <color name="cl_accent_text">#FFF6C15F</color>
+
+    <color name="cl_access">#FFFF9A45</color>
+    <color name="cl_access_soft">#26FF8A33</color>
+    <color name="cl_ok">#FF3FD49A</color>
+    <color name="cl_ok_soft">#243FD49A</color>
+    <color name="cl_err">#FFFF7070</color>
+    <color name="cl_err_soft">#24FF7070</color>
+    <color name="cl_info">#FF7CB3FF</color>
+    <color name="cl_info_soft">#247CB3FF</color>
+
+    <!-- open-session tile (terminal glyph tile on cards) -->
+    <color name="cl_tile_term">#FF0A0D11</color>
+    <color name="cl_tile_ok">#FF3FD49A</color>
+    <color name="cl_tile_accent">#FFF4B544</color>
+    <color name="cl_scrim">#8C05070A</color>
+    <color name="cl_shadow">#73000000</color>
+    <!-- pressed overlay: accent at 13% -->
+    <color name="cl_ripple">#21F4B544</color>
+    <color name="cl_ripple_neutral">#1FFFFFFF</color>
+    <!-- switch -->
+    <color name="cl_switch_track_off">#FF2B333F</color>
+    <color name="cl_switch_ring_off">#FF8A95A5</color>
+    <color name="cl_switch_thumb_on">#FF1B1305</color>
+    <color name="cl_switch_thumb_off">#FFE9EDF2</color>
+    <!-- snackbar (inverse surface) -->
+    <color name="cl_snack_bg">#FFE9EDF2</color>
+    <color name="cl_snack_text">#FF14171C</color>
+    <color name="cl_snack_action">#FF8F5600</color>
+    <color name="cl_seg_on_shadow">#40000000</color>
+</resources>

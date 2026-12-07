@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.26 C61-B (fix89) -->
+<resources>
+    <string name="fx89_ws_disconnect_cd">中斷連線</string>
+    <plurals name="fx89_ws_disconnect_unsaved">
+        <item quantity="other">%1$d 個檔案有尚未儲存的變更：%2$s。</item>
+    </plurals>
+    <string name="fx89_host_fallback">伺服器</string>
+    <string name="fx89_draft_undo_edited">未復原：還原後內容已變更。請改用編輯器的復原。</string>
+</resources>

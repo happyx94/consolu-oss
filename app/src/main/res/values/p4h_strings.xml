@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui04-hosts (Consolu 0.4 "Power"): Hosts tab (colour stripe, tags, Jump badge, tag filters, groups), host edit
+     (Jump hops, tags, colour, port forwards), Import SSH config (paste / from a server) + Import preview.
+     British spelling like strings.xml. Same keys in values-zh-rTW/p4h_strings.xml. -->
+<resources>
+    <!-- ================================================================ shared -->
+    <string name="p4h_list_sep">", "</string>
+
+    <!-- ================================================================ FAB "+" menu -->
+    <string name="p4h_add_title">Add to Hosts</string>
+    <string name="p4h_add_new">New host</string>
+    <string name="p4h_add_new_note">Fill in one server by hand</string>
+    <string name="p4h_add_import">Import SSH config…</string>
+    <string name="p4h_add_import_note">Paste an ~/.ssh/config file and pick hosts</string>
+
+    <!-- ================================================================ colour -->
+    <string name="p4h_section_color">Color</string>
+    <string name="p4h_color_none">None</string>
+    <string name="p4h_color_amber">Amber</string>
+    <string name="p4h_color_orange">Orange</string>
+    <string name="p4h_color_red">Red</string>
+    <string name="p4h_color_pink">Pink</string>
+    <string name="p4h_color_purple">Purple</string>
+    <string name="p4h_color_blue">Blue</string>
+    <string name="p4h_color_teal">Teal</string>
+    <string name="p4h_color_green">Green</string>
+    <string name="p4h_color_gray">Gray</string>
+    <string name="p4h_color_a11y">Color: %s</string>
+    <string name="p4h_color_a11y_selected">Color: %s, selected</string>
+    <string name="p4h_color_caption">Selected: %s · shown on the host\'s card and wherever its sessions appear</string>
+    <string name="p4h_color_tag_hint">Add a tag like prod too, so it doesn\'t rely on color alone.</string>
+
+    <!-- ================================================================ delete guard / route errors -->
+    <string name="p4h_delete_hop_title">Delete %s?</string>
+    <plurals name="p4h_delete_hop_body">
+        <item quantity="one">%2$s connects through this host. Its route stops working until you pick another hop. You can undo right after.</item>
+        <item quantity="other">%1$d hosts connect through this host: %2$s. Their routes stop working until you pick another hop. You can undo right after.</item>
+    </plurals>
+    <string name="p4h_delete_hop_cta">Delete anyway</string>
+    <string name="p4h_err_hop_in_use">Other hosts jump through this one (%s), so it can\'t use Jump itself.</string>
+
+    <!-- ================================================================ Hosts list -->
+    <plurals name="p4h_filter_tag_a11y">
+        <item quantity="one">Tag %1$s, %2$d host</item>
+        <item quantity="other">Tag %1$s, %2$d hosts</item>
+    </plurals>
+    <string name="p4h_tags_more">+%d</string>
+    <string name="p4h_tags_a11y">Tags: %s</string>
+    <plurals name="p4h_fwd_count_a11y">
+        <item quantity="one">%d port forward</item>
+        <item quantity="other">%d port forwards</item>
+    </plurals>
+    <string name="p4h_route_jump_via_a11y">Jump via %s</string>
+
+    <!-- ================================================================ groups -->
+    <string name="p4h_group_manage">Manage groups</string>
+    <string name="p4h_group_manage_a11y">Rename or remove group</string>
+    <string name="p4h_group_manage_title">Groups</string>
+    <string name="p4h_group_manage_sub">Rename or remove a group for all its hosts</string>
+    <string name="p4h_group_rename">Rename…</string>
+    <string name="p4h_group_rename_title">Rename group</string>
+    <string name="p4h_group_rename_label">Group name</string>
+    <string name="p4h_group_rename_cta">Rename</string>
+    <string name="p4h_group_remove">Remove group</string>
+    <string name="p4h_group_row_a11y">%1$s group, %2$s</string>
+    <plurals name="p4h_group_hosts">
+        <item quantity="one">%d host</item>
+        <item quantity="other">%d hosts</item>
+    </plurals>
+    <plurals name="p4h_group_renamed">
+        <item quantity="one">Renamed %1$s to %2$s on %3$d host</item>
+        <item quantity="other">Renamed %1$s to %2$s on %3$d hosts</item>
+    </plurals>
+    <plurals name="p4h_group_removed">
+        <item quantity="one">Removed group %1$s from %2$d host</item>
+        <item quantity="other">Removed group %1$s from %2$d hosts</item>
+    </plurals>
+
+    <!-- ================================================================ host edit: Jump -->
+    <string name="p4h_route_jump_desc">Through one or more of your saved hosts, like ProxyJump.</string>
+    <string name="p4h_jump_address_helper">Reached from the last jump host, so a name or address only it can see works.</string>
+    <string name="p4h_jump_add">Add hop</string>
+    <string name="p4h_jump_add_sub">Pick a saved host · up to %d</string>
+    <string name="p4h_jump_add_full">Up to %d hops</string>
+    <string name="p4h_jump_pick_title">Pick a hop</string>
+    <string name="p4h_jump_pick_sub">Consolu connects through the hops in order</string>
+    <string name="p4h_jump_pick_empty">No saved host can be a hop yet. A hop is a Direct or Cloudflare Access host you\'ve saved.</string>
+    <string name="p4h_jump_phone">Phone</string>
+    <string name="p4h_jump_this_host">this host</string>
+    <string name="p4h_jump_chain_empty">Add a hop: Phone → hop → this host</string>
+    <string name="p4h_jump_chain_a11y">Route: %s</string>
+    <string name="p4h_jump_chain_a11y_sep">", then "</string>
+    <string name="p4h_jump_up_a11y">Move %s earlier</string>
+    <string name="p4h_jump_down_a11y">Move %s later</string>
+    <string name="p4h_jump_remove_a11y">Remove hop %s</string>
+    <string name="p4h_jump_missing">Deleted host</string>
+    <string name="p4h_jump_missing_short">deleted host</string>
+    <string name="p4h_jump_is_hop_warn">Other hosts jump through this one (%s). A hop can\'t use Jump itself.</string>
+
+    <!-- ================================================================ host edit: test route on a Jump host -->
+    <string name="p4h_test_jump_desc">Checks the way to the first hop. The rest of the route is checked when you connect.</string>
+    <string name="p4h_test_jump_needs">Add a hop first</string>
+    <string name="p4h_test_jump_running">Checking Phone → %s…</string>
+    <string name="p4h_test_jump_note">Checked Phone → %1$s only. The rest (%2$s) is checked when you connect.</string>
+
+    <!-- ================================================================ host edit: tags -->
+    <string name="p4h_section_tags">Tags</string>
+    <string name="p4h_tags_none">No tags yet</string>
+    <string name="p4h_tags_add_label">Add a tag</string>
+    <string name="p4h_tags_add_hint">e.g. prod</string>
+    <string name="p4h_tags_add_a11y">Add tag %s</string>
+    <string name="p4h_tags_remove_a11y">Remove tag %s</string>
+    <string name="p4h_tags_count">%1$d of %2$d</string>
+    <string name="p4h_tags_suggest">Used on other hosts</string>
+    <string name="p4h_tags_suggest_chip">+ %s</string>
+    <string name="p4h_tags_err_empty">Type a tag first</string>
+    <string name="p4h_tags_err_dup">Already added</string>
+    <string name="p4h_tags_err_full">Up to %d tags</string>
+    <string name="p4h_tags_err_long">Up to %d characters</string>
+
+    <!-- ================================================================ host edit: port forwards (+ the reusable sheet) -->
+    <string name="p4h_section_forwards">Port forwards</string>
+    <string name="p4h_fwd_add">Add port forward</string>
+    <string name="p4h_fwd_add_sub">Local or SOCKS · up to %d</string>
+    <string name="p4h_fwd_add_full">Up to %d forwards per host</string>
+    <string name="p4h_fwd_add_title">New port forward</string>
+    <string name="p4h_fwd_edit_title">Edit port forward</string>
+    <string name="p4h_fwd_sheet_sub">Opens on this phone while you\'re connected</string>
+    <string name="p4h_fwd_add_cta">Add forward</string>
+    <string name="p4h_fwd_kind_local">Local</string>
+    <string name="p4h_fwd_kind_local_desc">A port on this phone reaches a port the server can reach.</string>
+    <string name="p4h_fwd_kind_socks">Dynamic (SOCKS)</string>
+    <string name="p4h_fwd_kind_socks_desc">A SOCKS proxy on this phone. Apps set to use it go out through the server.</string>
+    <string name="p4h_fwd_local_port">Local port</string>
+    <string name="p4h_fwd_local_port_helper">A port on this phone, 1024–65535</string>
+    <string name="p4h_fwd_dest_host">Destination host</string>
+    <string name="p4h_fwd_dest_host_hint">localhost</string>
+    <string name="p4h_fwd_dest_host_helper">As the server sees it: localhost is the server itself</string>
+    <string name="p4h_fwd_dest_port">Port</string>
+    <string name="p4h_fwd_label">Label (optional)</string>
+    <string name="p4h_fwd_label_hint">e.g. Grafana</string>
+    <string name="p4h_fwd_autostart">Start when I connect</string>
+    <string name="p4h_fwd_autostart_desc">Otherwise start it from the session\'s Port forwards</string>
+    <string name="p4h_fwd_autostart_short">Auto-start</string>
+    <string name="p4h_fwd_note_apps">While a forward is open, any app on this phone can use it.</string>
+    <string name="p4h_fwd_delete">Delete forward</string>
+    <string name="p4h_fwd_deleted">Deleted %s</string>
+    <string name="p4h_fwd_row_local">Local %1$d → %2$s</string>
+    <string name="p4h_fwd_row_socks">SOCKS %d</string>
+    <string name="p4h_fwd_a11y_local">Local forward, phone port %1$d to %2$s port %3$d</string>
+    <string name="p4h_fwd_a11y_socks">Dynamic SOCKS forward, phone port %d</string>
+
+    <!-- ================================================================ import: entry points -->
+    <string name="p4h_imp_title">Import SSH config</string>
+    <string name="p4h_imp_from_server">Import SSH config from this server</string>
+    <string name="p4h_imp_from_server_note">Reads ~/.ssh/config, never key files</string>
+
+    <!-- ================================================================ import: paste -->
+    <string name="p4h_imp_paste_sub">Paste the text of an ssh_config file</string>
+    <string name="p4h_imp_paste_hint">"Host nas\n    HostName 192.0.2.10\n    User admin"</string>
+    <string name="p4h_imp_paste_a11y">SSH config text</string>
+    <string name="p4h_imp_paste_size">%1$s of %2$s</string>
+    <string name="p4h_imp_paste_tip">Include lines can\'t be followed from a paste. To read them too, use Import SSH config from this server in a host\'s ⋮ menu.</string>
+    <string name="p4h_imp_paste_clip">Paste from clipboard</string>
+    <string name="p4h_imp_clip_empty">The clipboard has no text</string>
+    <string name="p4h_imp_paste_empty">Paste a config first</string>
+    <string name="p4h_imp_too_big">Over the %s limit. Try a smaller file.</string>
+    <string name="p4h_imp_preview_cta">Preview</string>
+    <string name="p4h_imp_source_paste">the pasted text</string>
+
+    <!-- ================================================================ import: from a server -->
+    <string name="p4h_imp_source_server">%s\'s ~/.ssh/config</string>
+    <string name="p4h_imp_srv_title">Reading SSH config</string>
+    <string name="p4h_imp_srv_connecting">Connecting…</string>
+    <string name="p4h_imp_srv_reading">Reading ~/.ssh/config…</string>
+    <string name="p4h_imp_srv_note">Only config files are read, never key files.</string>
+    <string name="p4h_imp_srv_need_user">Add a username to %s first, then import.</string>
+    <string name="p4h_imp_srv_failed_title">Couldn\'t read the config</string>
+    <string name="p4h_imp_srv_failed">Something went wrong while reading the file. Try again.</string>
+    <string name="p4h_imp_srv_no_sftp">This server doesn\'t offer SFTP, so its config can\'t be read here. Copy the file\'s text and use Import SSH config… instead.</string>
+    <string name="p4h_imp_srv_denied">The server didn\'t allow reading ~/.ssh/config.</string>
+    <string name="p4h_imp_srv_lost">The connection dropped while reading. Try again.</string>
+    <string name="p4h_imp_srv_missing">%s has no ~/.ssh/config.</string>
+    <string name="p4h_imp_srv_not_connected">Couldn\'t connect to %s.</string>
+
+    <!-- ================================================================ import preview -->
+    <plurals name="p4h_imp_found">
+        <item quantity="one">Found %1$d host in %2$s</item>
+        <item quantity="other">Found %1$d hosts in %2$s</item>
+    </plurals>
+    <plurals name="p4h_imp_keys_skipped">
+        <item quantity="one">Skipped %d key file. Keys are never imported or shown.</item>
+        <item quantity="other">Skipped %d key files. Keys are never imported or shown.</item>
+    </plurals>
+    <plurals name="p4h_imp_included">
+        <item quantity="one">Also read %d Include file</item>
+        <item quantity="other">Also read %d Include files</item>
+    </plurals>
+    <string name="p4h_imp_ignored">Not imported (Consolu doesn\'t use these): %s</string>
+    <string name="p4h_imp_kw_count">%1$s ×%2$d</string>
+    <string name="p4h_imp_none">No hosts to import. Hosts come from Host lines with a plain name, like Host nas.</string>
+    <string name="p4h_imp_hosts_label">Hosts</string>
+    <string name="p4h_imp_dup">Already in Hosts</string>
+    <string name="p4h_imp_dup_adds">Adds a second copy</string>
+    <string name="p4h_imp_via">via %s</string>
+    <string name="p4h_imp_from_jump">From ProxyJump</string>
+    <plurals name="p4h_imp_forwards">
+        <item quantity="one">%d forward</item>
+        <item quantity="other">%d forwards</item>
+    </plurals>
+    <string name="p4h_imp_cant">Can\'t import</string>
+    <plurals name="p4h_imp_notes">
+        <item quantity="one">%d note</item>
+        <item quantity="other">%d notes</item>
+    </plurals>
+    <string name="p4h_imp_notes_open">Expanded</string>
+    <string name="p4h_imp_notes_closed">Collapsed</string>
+    <string name="p4h_imp_detail">" (%s)"</string>
+    <string name="p4h_imp_user_label">Username</string>
+    <string name="p4h_imp_user_hint">ubuntu</string>
+    <string name="p4h_imp_user_helper">The config doesn\'t name a user for this host</string>
+    <string name="p4h_imp_user_needed">Enter a username to import this host</string>
+    <string name="p4h_imp_hop_needs_user">%s is needed as a hop and has no username. Enter one above.</string>
+    <string name="p4h_imp_deps_off">Also unchecked %1$s (goes through %2$s)</string>
+    <plurals name="p4h_imp_cta">
+        <item quantity="one">Import %d host</item>
+        <item quantity="other">Import %d hosts</item>
+    </plurals>
+    <string name="p4h_imp_cta_none">Select hosts to import</string>
+    <plurals name="p4h_imp_done">
+        <item quantity="one">Imported %d host</item>
+        <item quantity="other">Imported %d hosts</item>
+    </plurals>
+    <!-- secfix04 (review-sec-0.4 I-1 / I-2 / I-3) -->
+    <string name="p4h_imp_planning">Reading…</string>
+    <string name="p4h_imp_plan_failed">Couldn\'t read this config. Check it and try again.</string>
+    <string name="p4h_imp_direct_warn">Connects directly — its proxy isn\'t supported</string>
+    <plurals name="p4h_imp_unreadable">
+        <item quantity="one">Skipped %d line Consolu couldn\'t read</item>
+        <item quantity="other">Skipped %d lines Consolu couldn\'t read</item>
+    </plurals>
+    <plurals name="p4h_imp_kw_more">
+        <item quantity="one">%1$s, and %2$d more</item>
+        <item quantity="other">%1$s, and %2$d more</item>
+    </plurals>
+</resources>

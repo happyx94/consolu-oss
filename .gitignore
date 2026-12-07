@@ -1,0 +1,13 @@
+build-*/
+build/
+dist/
+libs/*.jar
+test/jvm/term/lib/*.jar
+editor-src/node_modules/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.idsig
+.DS_Store
+__pycache__/

@@ -1,0 +1,37 @@
+// fix40 fixture (NOT compiled; .kt.txt): look-alikes the scanner must NOT report — 0 in total.
+package fixture
+
+class Good(private val ctx: Context) {
+    fun a(v: View, a: String, b: String) {
+        v.contentDescription = A11y.join(ctx, a, b)                                    // the P-2 join
+        v.text = a + ctx.getString(R.string.cl_sep) + b                                // visible separator
+        // v.contentDescription = a + ctx.getString(R.string.cl_sep) + b              (a comment)
+        /* v.contentDescription = a + ctx.getString(R.string.cl_sep) + b */
+        val s = "contentDescription = R.string.cl_sep"                                 // a string literal
+        if (v.contentDescription == ctx.getString(R.string.cl_sep)) return             // a comparison, not a label
+    }
+
+    fun b(v: View, parts: List<CharSequence>) {
+        // VaultUi's converting form: a visible cl_sep INSIDE a part is replaced by cl_a11y_join
+        val join = ctx.getString(R.string.cl_a11y_join)
+        val dot = ctx.getString(R.string.cl_sep)
+        v.contentDescription = parts.joinToString(join) { p -> p.toString().replace(dot, join) }
+        v.contentDescription = parts.joinToString(join) { p -> p.toString().replace(ctx.getString(R.string.cl_sep), join) }
+    }
+
+    fun c(v: View, spoken: List<String>) {
+        val sep = ctx.getString(R.string.cl_sep)
+        v.text = TextUtils.join(sep, spoken)
+    }
+
+    fun d(v: View, spoken: List<String>) {
+        val sep = A11y.sep(ctx)                                                        // nearest definition wins
+        v.contentDescription = TextUtils.join(sep, spoken)
+    }
+
+    fun e(v: View, a: String) {
+        v.contentDescription = null; v.text = a + ctx.getString(R.string.cl_sep)      // `;` ends the statement
+        v.contentDescription = a
+        v.text = ctx.getString(R.string.cl_sep)                                        // next statement, not a continuation
+    }
+}

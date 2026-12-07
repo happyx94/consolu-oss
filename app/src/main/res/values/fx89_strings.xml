@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.26 C61-B (fix89): the one-tap Disconnect + phone report 1.2.25 BUG-B / NIT. -->
+<resources>
+    <!-- item 1: the workspace top bar's power button (content description + long-press tooltip) -->
+    <string name="fx89_ws_disconnect_cd">Disconnect session</string>
+    <!-- item 1: under the "Disconnect from %s?" confirm's body when files of that host have unsaved changes in an editor;
+         %1$d = how many files, %2$s = up to 2 file names joined by " · " (then "…") -->
+    <plurals name="fx89_ws_disconnect_unsaved">
+        <item quantity="one">%1$d file has unsaved changes: %2$s.</item>
+        <item quantity="other">%1$d files have unsaved changes: %2$s.</item>
+    </plurals>
+    <!-- BUG-B: the editor's name for a host it can't name (its session and saved host are gone), e.g. "The session to the
+         server ended" — never the host's id -->
+    <string name="fx89_host_fallback">the server</string>
+    <!-- item 5: Undo on "Unsaved changes restored" when the text was edited after the Restore (nothing undone) -->
+    <string name="fx89_draft_undo_edited">Not undone: the text changed after the restore. Use Undo in the editor instead.</string>
+</resources>

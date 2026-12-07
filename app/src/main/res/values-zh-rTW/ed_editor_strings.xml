@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 「編輯」— 編輯器畫面字串（lane editor-host）。用語依 EDITOR_CONTRACT §5 / DESIGN §8。 -->
+<resources>
+    <string name="ed_title">編輯器</string>
+    <string name="ed_readonly">唯讀</string>
+    <string name="ed_editing">正在編輯</string>
+    <string name="ed_sudo_chip">以 sudo 寫入</string>
+    <string name="ed_plain_text">純文字</string>
+    <string name="ed_edit">編輯</string>
+    <string name="ed_review_save">檢視並儲存</string>
+    <string name="ed_no_changes">尚無變更</string>
+    <plurals name="ed_changes">
+        <item quantity="other">%d 處變更</item>
+    </plurals>
+    <string name="ed_line_one">第 %1$d 行</string>
+    <string name="ed_line_range">第 %1$d–%2$d 行</string>
+    <string name="ed_modified">有未儲存的變更</string>
+    <string name="ed_back">返回</string>
+    <string name="ed_undo">復原</string>
+    <string name="ed_redo">重做</string>
+    <string name="ed_search">搜尋</string>
+    <string name="ed_more">更多選項</string>
+
+    <string name="ed_goto">前往行</string>
+    <string name="ed_wrap">自動換行</string>
+    <string name="ed_on">開啟</string>
+    <string name="ed_off">關閉</string>
+    <string name="ed_recent">最近的檔案</string>
+    <string name="ed_backups">備份</string>
+    <string name="ed_show_in_files">在「檔案」中顯示</string>
+    <string name="ed_terminal_here">在此開終端機</string>
+    <string name="ed_copy_path">複製路徑</string>
+    <string name="ed_path_copied">已複製路徑</string>
+    <string name="ed_menu_soon">即將推出</string>
+
+    <string name="ed_goto_range">第 1–%1$d 行</string>
+    <string name="ed_goto_go">前往</string>
+    <string name="ed_goto_bad">請輸入 1 到 %1$d 之間的行號。</string>
+
+    <string name="ed_size_s">小</string>
+    <string name="ed_size_m">預設</string>
+    <string name="ed_size_l">大</string>
+    <string name="ed_size_xl">較大</string>
+    <string name="ed_size_xxl">最大</string>
+    <string name="ed_size_sample">server_name api.home.lan;</string>
+    <string name="ed_done">完成</string>
+
+    <string name="ed_find_hint">尋找</string>
+    <string name="ed_replace_hint">取代為</string>
+    <string name="ed_find_count">%1$d / %2$d</string>
+    <string name="ed_find_none">沒有符合項目</string>
+    <string name="ed_find_prev">上一個符合項目</string>
+    <string name="ed_find_next">下一個符合項目</string>
+    <string name="ed_find_close">關閉搜尋</string>
+    <string name="ed_find_case">大小寫須相符</string>
+    <string name="ed_find_regex">規則運算式</string>
+    <string name="ed_find_word">全字拼寫須相符</string>
+    <string name="ed_find_replace">取代</string>
+    <string name="ed_replace_one">取代</string>
+    <string name="ed_replace_all">全部取代</string>
+    <plurals name="ed_replaced">
+        <item quantity="other">已取代 %d 處</item>
+    </plurals>
+
+    <string name="ed_key_tab">Tab 鍵</string>
+    <string name="ed_key_indent">增加縮排</string>
+    <string name="ed_key_outdent">減少縮排</string>
+    <string name="ed_key_left">向左移動</string>
+    <string name="ed_key_right">向右移動</string>
+    <string name="ed_keys">程式碼按鍵</string>
+
+    <string name="ed_opening">正在開啟 %1$s…</string>
+    <string name="ed_lost">正在重新連線到 %1$s…你的變更會保留在這裡。</string>
+    <string name="ed_ended">與 %1$s 的工作階段已結束。你的變更仍在這裡：重新連線後即可儲存，或先全部複製。</string>
+    <string name="ed_copy_all">全部複製</string>
+    <string name="ed_copied_all">已複製整個檔案</string>
+    <string name="ed_failed_title">無法開啟 %1$s</string>
+    <string name="ed_failed_body">%1$s</string>
+    <string name="ed_ref_title">無法編輯這個檔案</string>
+    <string name="ed_ref_binary">這看起來是二進位檔案，無法以文字編輯。</string>
+    <string name="ed_ref_utf8">這不是有效的 UTF-8 文字，因此以唯讀開啟（編輯可能會損壞它）。</string>
+    <string name="ed_ref_big">檔案大小為 %1$s，編輯器只能開啟 1 MB 以內的檔案，請改從「檔案」下載。</string>
+    <string name="ed_back_to_files">回到「檔案」</string>
+    <string name="ed_no_sudo_root">這個檔案屬於 root，而這個帳號無法免密碼使用 sudo。</string>
+    <string name="ed_no_sudo_other">這個帳號無法寫入這個檔案，也無法免密碼使用 sudo。</string>
+    <string name="ed_checking_access">正在確認寫入權限…</string>
+    <string name="ed_root_failed">無法開啟 root 通道：%1$s</string>
+    <string name="ed_missing_bundle">此版本缺少編輯器元件</string>
+    <string name="ed_missing_bundle_body">請重新安裝 Consolu。</string>
+    <string name="ed_page_restarted">編輯器已重新啟動，已還原稍早的文字。</string>
+    <string name="ed_page_restart_lost">編輯器已重新啟動，但無法還原最後的修改。</string>
+    <string name="ed_page_failed">編輯器頁面沒有載入。請點「再試一次」；如果一直發生，請從應用程式商店更新 Android System WebView。</string>
+    <string name="ed_discard_body">你對 %1$s 的變更尚未儲存。</string>
+    <string name="ed_not_connected">尚未連線，重新連線後再儲存。</string>
+    <string name="ed_save_unavailable">此版本無法儲存。</string>
+    <string name="ed_reloaded">已從伺服器重新載入</string>
+
+    <string name="ed_cant_edit_big">檔案太大，編輯器只能開啟 1 MB 以內的檔案。</string>
+    <string name="ed_cant_edit_kind">這不是文字檔，無法編輯。</string>
+    <string name="ed_cant_edit_link">這個連結沒有指向任何檔案，沒有可編輯的內容。</string>
+    <string name="ed_check_at">第 %1$d 行第 %2$d 欄：%3$s</string>
+    <string name="ed_editor_label">程式碼編輯器，%1$s</string>
+    <!-- 1.2.36 C71-B: <html lang> of the editor page (TalkBack reads its words in this language). Not UI text. -->
+    <string name="ed_page_lang">zh-Hant-TW</string>
+
+    <!-- fix20-host (0.4): Open as root (RC18-E05), native Copy (RC17-E01), ended wording (RC19-E01 / RC19-P05) -->
+    <string name="ed_open_as_root">以 root 身分開啟</string>
+    <string name="ed_copy">複製</string>
+    <plurals name="ed_copied_chars">
+        <item quantity="other">已複製 %d 個字元</item>
+    </plurals>
+    <plurals name="ed_copied_chars_cut">
+        <item quantity="other">已複製前 %d 個字元；選取的內容更長</item>
+    </plurals>
+    <string name="ed_select_first">請先選取文字：長按一個字，再拖曳選取控點。</string>
+    <string name="ed_copy_failed">無法讀取選取的文字，請再試一次。</string>
+    <string name="ed_ended_clean">與 %1$s 的工作階段已結束。這裡沒有未儲存的變更，重新連線即可繼續。</string>
+    <string name="ed_tab_reconnect">請從「主機」重新連線，再開啟編輯器。</string>
+    <string name="ed_goto_bad_nomax">請輸入 1 以上的行號。</string>
+    <!-- fix20-host (bridge rev 3, EDITOR_CONTRACT §8b) -->
+    <string name="ed_find_complex">規則運算式太複雜</string>
+    <string name="ed_find_partial">%1$d+ 個相符</string>
+    <string name="ed_find_slow">搜尋耗時過久</string>
+    <!-- fix20-host (drops04 F1) -->
+    <string name="ed_lost_opening">正在重新連線到 %1$s…連線恢復後就會開啟 %2$s。</string>
+    <!-- 1.2.16 fix75 (C49-B) -->
+    <string name="ed_drift_changed">你開啟後，伺服器上的檔案已變更。</string>
+    <string name="ed_drift_removed">伺服器上已沒有這個檔案。你的文字還在。</string>
+    <string name="ed_drift_notfile">伺服器上的這個路徑已不是一般檔案。你的文字還在。</string>
+    <string name="ed_drift_keep">保留我的</string>
+    <string name="ed_drift_compare">比較</string>
+    <string name="ed_drift_reload">重新載入</string>
+    <string name="ed_drift_same">與伺服器上的內容相同，只是修改時間變了。</string>
+    <!-- 1.2.17 fix79：YAML 檢查在用 Tab 縮排的那一行失敗（YAML 只能用空格縮排） -->
+    <string name="ed_check_yaml_tab">第 %1$d 行用了 Tab 縮排。YAML 這裡只能用空格，請把 Tab 換成空格。</string>
+    <!-- 1.2.18 C52-B: 「檢查語法」（編輯器選單，JSON / YAML / TOML）與檢查失敗時的前往該行 -->
+    <string name="ed_check_syntax">檢查語法</string>
+    <string name="ed_check_ok">沒有發現 %1$s 語法錯誤（未儲存任何內容）。</string>
+    <string name="ed_check_not_run">無法執行 %1$s 檢查，請稍後再試。</string>
+    <string name="ed_check_failed">%1$s 檢查未通過：%2$s</string>
+    <string name="ed_check_goto">前往第 %1$d 行</string>
+</resources>

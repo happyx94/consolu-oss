@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 lane tools05 (dark): same keys as values/p5t_colors.xml. -->
+<resources>
+    <color name="p5t_hl_bg">#FF6B4E00</color>
+    <color name="p5t_hl_fg">#FFFFFFFF</color>
+    <color name="p5t_log_bg">#FF151A21</color>
+    <color name="p5t_lv_err_fg">#FFFF7070</color>
+    <color name="p5t_lv_err_bg">#FF3A2027</color>
+    <color name="p5t_lv_warn_fg">#FFF6C15F</color>
+    <color name="p5t_lv_warn_bg">#FF33291A</color>
+    <color name="p5t_lv_info_fg">#FF7CB3FF</color>
+    <color name="p5t_lv_info_bg">#FF1D2A3D</color>
+    <color name="p5t_lv_debug_fg">#FFA3ACB9</color>
+    <color name="p5t_lv_debug_bg">#FF232A35</color>
+    <color name="p5t_sep_fg">#FFF6C15F</color>
+    <color name="p5t_sep_bg">#FF2E2716</color>
+</resources>

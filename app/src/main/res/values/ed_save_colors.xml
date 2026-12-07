@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane editor-save: Review diff colours, light theme (dark in values-night).
+     Rows: *_bg (translucent) over cl_surface with *_fg text; intraline marks: *_mark over the row with *_mark_fg text.
+     Measured with build-manual/editor-save-check/ui_contrast_save.py. -->
+<resources>
+    <color name="ed_sv_del_bg">#1AC93030</color>
+    <color name="ed_sv_add_bg">#1A08744C</color>
+    <color name="ed_sv_del_fg">#FFB42A2A</color>
+    <color name="ed_sv_add_fg">#FF07704A</color>
+    <color name="ed_sv_del_mark">#40C93030</color>
+    <color name="ed_sv_add_mark">#400F8A5C</color>
+    <color name="ed_sv_del_mark_fg">#FF7D1515</color>
+    <color name="ed_sv_add_mark_fg">#FF034A30</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.21 C55-B (fix84)：開啟失敗時的未連線說明（NIT-A）、被擋下的儲存在 TalkBack 的點按說明（rev-vc67 NIT-3）。 -->
+<resources>
+    <string name="ed_open_not_connected">目前沒有連線。連線恢復後，請點「再試一次」。</string>
+    <string name="ed_sv_save_blocked_click">查看原因</string>
+</resources>

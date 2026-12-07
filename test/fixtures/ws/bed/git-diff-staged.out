@@ -1,0 +1,7 @@
+diff --git a/$HOME and $(cmd).txt b/$HOME and $(cmd).txt
+index 734a0c7..03be909 100644
+--- a/$HOME and $(cmd).txt	
++++ b/$HOME and $(cmd).txt	
+@@ -1 +1 @@
+-dollar
++dollar (staged edit)

@@ -1,0 +1,37 @@
+# consolu-testbed-hop sshd_config (lane testbed04, Nov 13, 2026). Throwaway jump-host target, reachable ONLY from the
+# containers on the internal Docker network consolu-testbed-net (no a build host host port). Own host keys (volume).
+Port 22
+ListenAddress 0.0.0.0
+HostKey /etc/ssh/keys/ssh_host_ed25519_key
+HostKey /etc/ssh/keys/ssh_host_ecdsa_key
+PidFile /run/sshd.pid
+LogLevel VERBOSE
+PermitRootLogin no
+AllowUsers hopper hoppw hopfish hopzsh
+UsePAM yes
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+AuthenticationMethods any
+MaxAuthTries 6
+# Every client reaches the hop from the bed container's address, so per-source penalties would throttle tests.
+PerSourcePenalties no
+MaxStartups 30:50:100
+LoginGraceTime 60
+# direct-tcpip from the hop is allowed, so a 2-hop chain (bed -> hop -> target) can be tested.
+AllowTcpForwarding yes
+AllowAgentForwarding no
+X11Forwarding no
+PrintMotd yes
+ClientAliveInterval 0
+Subsystem sftp internal-sftp
+
+Match User hopper,hopfish,hopzsh
+    PubkeyAuthentication yes
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+
+Match User hoppw
+    PubkeyAuthentication no
+    PasswordAuthentication yes
+    KbdInteractiveAuthentication yes

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.21 C55-B (fix84): a failed open's not-connected text (NIT-A), the blocked Save's TalkBack click label (rev-vc67 NIT-3). -->
+<resources>
+    <string name="ed_open_not_connected">Not connected right now. Tap Try again once it reconnects.</string>
+    <string name="ed_sv_save_blocked_click">show why</string>
+</resources>

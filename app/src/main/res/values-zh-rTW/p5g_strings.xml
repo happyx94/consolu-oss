@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 lane glance05 (zh-TW). Same keys as values/p5g_strings.xml. Terms: WORKSPACE_CONTRACT §6. -->
+<resources>
+    <!-- Glance screen chrome -->
+    <string name="p5g_title">概覽</string>
+    <string name="p5g_refresh">重新整理</string>
+    <string name="p5g_interval_title">重新整理間隔</string>
+    <string name="p5g_interval_sub">只在這個畫面顯示時讀取，不會在背景讀取。</string>
+    <string name="p5g_interval_10">每 10 秒</string>
+    <string name="p5g_interval_30">每 30 秒</string>
+    <string name="p5g_interval_off">關閉</string>
+    <string name="p5g_interval_off_desc">只在下拉或點「重新整理」時更新</string>
+    <string name="p5g_interval_menu">重新整理間隔：%1$s</string>
+    <string name="p5g_about">關於這些數字</string>
+    <string name="p5g_about_sub">唯讀，透過這個連線取得</string>
+    <string name="p5g_about_what">Consolu 會在伺服器上執行一個唯讀指令：讀取 /proc（運作時間、負載、處理器、記憶體）、df（磁碟）、systemctl list-units --failed（服務）和 docker ps（容器）。它不會變更任何東西，也不會使用 sudo。</string>
+    <string name="p5g_about_when">開啟「概覽」時會讀取一次，之後依你選的間隔讀取；只在畫面顯示時進行，一次最多一個，8 秒後停止。「主機」頁上已連線的主機卡片，在「主機」顯示時每分鐘取得同樣的讀數。</string>
+    <string name="p5g_about_cpu">處理器使用率是兩次讀數之間的忙碌時間比例，所以第一次讀取會顯示 —。</string>
+    <string name="p5g_about_dash">— 表示伺服器沒有提供這個數值，TalkBack 會讀出原因。數值只保留在記憶體中，不會儲存。</string>
+    <string name="p5g_about_now">目前狀況</string>
+
+    <!-- freshness + states -->
+    <string name="p5g_updated">%1$s前更新</string>
+    <string name="p5g_updating">正在更新…</string>
+    <string name="p5g_loading">正在讀取伺服器…</string>
+    <string name="p5g_err_timeout">伺服器 8 秒內沒有回應</string>
+    <string name="p5g_err_not_connected">目前未連線</string>
+    <string name="p5g_err_failed">讀取失敗</string>
+    <string name="p5g_err_stale">%1$s。這些是 %2$s前的數值。</string>
+    <string name="p5g_err_first">%1$s。下拉即可重試。</string>
+    <string name="p5g_reconnecting">正在重新連線到 %1$s…</string>
+    <string name="p5g_ended_title">與 %1$s 的工作階段已結束</string>
+    <string name="p5g_ended_body">請從「主機」重新連線，再查看這台伺服器。</string>
+    <string name="p5g_cut">回應超過 256 KiB，所以缺少部分數值。</string>
+
+    <!-- "—" reasons (W-13) -->
+    <string name="p5g_dash">—</string>
+    <string name="p5g_why_first">處理器使用率需要兩次讀數，下次更新時就會顯示。</string>
+    <string name="p5g_why_not_reported">伺服器沒有回報這個數值。</string>
+    <string name="p5g_why_cut">回應在 256 KiB 處被截斷，沒有這部分。</string>
+    <string name="p5g_why_loading">仍在讀取。</string>
+    <string name="p5g_missing_a11y">%1$s：無法取得。%2$s</string>
+
+    <!-- Health strip -->
+    <string name="p5g_health">健康狀態</string>
+    <string name="p5g_uptime">運作時間</string>
+    <string name="p5g_load">負載</string>
+    <string name="p5g_load_sub">1・5・15 分鐘</string>
+    <string name="p5g_load_value">%1$s・%2$s・%3$s</string>
+    <string name="p5g_cpu">處理器</string>
+    <string name="p5g_load_a11y">1、5、15 分鐘的負載分別是 %1$s、%2$s、%3$s</string>
+    <plurals name="p5g_cores">
+        <item quantity="other">%d 核心</item>
+    </plurals>
+
+    <!-- Memory -->
+    <string name="p5g_memory">記憶體</string>
+    <string name="p5g_mem_used">已用 %1$s，共 %2$s</string>
+    <string name="p5g_swap_used">交換空間：已用 %1$s，共 %2$s</string>
+    <string name="p5g_swap_none">交換空間：未設定</string>
+    <string name="p5g_mem_a11y">記憶體已用 %1$s，%2$s，共 %3$s</string>
+
+    <!-- Disks -->
+    <string name="p5g_disks">磁碟</string>
+    <string name="p5g_disk_used">已用 %1$s，共 %2$s</string>
+    <string name="p5g_disk_warn">快滿了</string>
+    <string name="p5g_disk_a11y">%1$s，已用 %2$s，%3$s，共 %4$s</string>
+    <string name="p5g_disks_none">伺服器沒有列出任何磁碟。</string>
+
+    <!-- Services -->
+    <string name="p5g_services">服務</string>
+    <string name="p5g_all_running">所有服務正常運作</string>
+    <string name="p5g_no_systemd">這台伺服器沒有 systemd</string>
+    <string name="p5g_units_error">無法讀取服務：%1$s</string>
+    <string name="p5g_unit_failed">失敗</string>
+    <string name="p5g_more_items">還有 %1$d 個</string>
+    <plurals name="p5g_failed_title">
+        <item quantity="other">%d 個失敗的服務</item>
+    </plurals>
+    <string name="p5g_unit_sheet_sub">失敗的服務</string>
+    <string name="p5g_view_log">檢視日誌</string>
+    <string name="p5g_type_restart">在終端機中輸入重新啟動指令</string>
+    <string name="p5g_type_restart_note">會輸入 %1$s，按下 Enter 前不\u2060會\u2060執\u2060行。</string>
+    <string name="p5g_unit_a11y">%1$s，失敗。開啟動作</string>
+
+    <!-- Containers -->
+    <string name="p5g_containers">容器</string>
+    <string name="p5g_containers_count">%1$d 個執行中・共 %2$d 個</string>
+    <string name="p5g_containers_none">沒有容器</string>
+    <string name="p5g_docker_none">這台伺服器沒有安裝 Docker</string>
+    <string name="p5g_docker_no_permission">這個帳號無法讀取 Docker。請把它加入 docker 群組，或改用終端機。</string>
+    <string name="p5g_docker_down">Docker 沒有在執行</string>
+    <string name="p5g_docker_error">無法讀取容器：%1$s</string>
+    <string name="p5g_view_logs">檢視日誌</string>
+    <string name="p5g_container_a11y">%1$s，%2$s，映像檔 %3$s。開啟動作</string>
+    <string name="p5g_state_running">執行中</string>
+    <string name="p5g_state_exited">已停止</string>
+    <string name="p5g_state_created">已建立</string>
+    <string name="p5g_state_paused">已暫停</string>
+    <string name="p5g_state_restarting">重新啟動中</string>
+    <string name="p5g_state_removing">移除中</string>
+    <string name="p5g_state_dead">已失效</string>
+    <string name="p5g_state_unknown">不明</string>
+
+    <!-- Projects (W-11) -->
+    <string name="p5g_projects">專案</string>
+    <string name="p5g_projects_empty">在「檔案」中釘選資料夾，它就會以專案顯示在這裡。</string>
+    <string name="p5g_act_files">檔案</string>
+    <string name="p5g_act_terminal">在這裡開終端機</string>
+    <string name="p5g_act_find">在資料夾中尋找</string>
+    <string name="p5g_act_git">Git 狀態</string>
+    <string name="p5g_git_checking">正在檢查 Git…</string>
+    <string name="p5g_git_branch">%1$s</string>
+    <string name="p5g_git_detached">分離於 %1$s</string>
+    <string name="p5g_git_ahead_behind">↑%1$d ↓%2$d</string>
+    <string name="p5g_git_none">這台伺服器沒有 Git</string>
+    <string name="p5g_git_dubious">Git 不讀取這個資料夾（擁有者是其他使用者）</string>
+    <string name="p5g_project_actions_a11y">%2$s：%1$s</string>
+
+    <!-- Logs -->
+    <string name="p5g_logs">日誌</string>
+    <string name="p5g_logs_empty">從這裡開啟的日誌，會在這個工作階段列在這裡。</string>
+    <string name="p5g_open_log_file">開啟日誌檔案…</string>
+    <string name="p5g_log_journal">系統日誌：%1$s</string>
+    <string name="p5g_log_journal_all">系統日誌</string>
+    <string name="p5g_log_docker">容器：%1$s</string>
+    <string name="p5g_log_sudo">%1$s（sudo）</string>
+
+    <!-- Host-card line (§5). Raw templates: the app formats them with Locale.ROOT (GlanceFmt). -->
+    <string name="p5g_line_load">負載 %s</string>
+    <string name="p5g_line_mem">記憶體 %s</string>
+    <string name="p5g_line_disk">磁碟 %s</string>
+    <string name="p5g_line_up">運作 %s</string>
+    <string name="p5g_line_sep">・</string>
+    <string name="p5g_line_failed">%d 個失敗</string>
+    <string name="p5g_line_disk_full">磁碟 %d%% 滿</string>
+    <string name="p5g_line_pct">%d%%</string>
+    <string name="p5g_line_days">%d 天</string>
+    <string name="p5g_line_hours">%d 小時</string>
+    <string name="p5g_line_mins">%d 分鐘</string>
+    <string name="p5g_line_secs">%d 秒</string>
+    <string name="p5g_line_a11y">伺服器：負載 %1$s，記憶體 %2$s，磁碟 %3$s，已運作 %4$s</string>
+    <plurals name="p5g_line_failed_a11y">
+        <item quantity="other">警告：%d 個失敗的服務</item>
+    </plurals>
+    <string name="p5g_line_disk_a11y">警告：有磁碟已用 %1$s</string>
+    <string name="p5g_line_na">無資料</string>
+
+    <!-- Hosts tab carried items -->
+    <string name="p5g_qc_error_a11y">快速連線：%1$s</string>
+</resources>

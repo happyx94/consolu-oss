@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.23 C57-B (fix86): Browse as root (queued line, no-answer row), Review's change count, Delete lines (scope i). -->
+<resources>
+    <string name="fl_lost_title_root">Reconnecting to %1$s… Opens as root when it\'s back.</string>
+    <string name="fl_root_no_answer">The server didn\'t answer the sudo check. Tap to try again.</string>
+    <string name="ed_changes_lines">%1$s (%2$s)</string>
+    <plurals name="ed_changed_lines">
+        <item quantity="one">%d line</item>
+        <item quantity="other">%d lines</item>
+    </plurals>
+    <string name="ed_del_lines">Delete lines</string>
+    <plurals name="ed_deleted_lines">
+        <item quantity="one">Deleted %d line</item>
+        <item quantity="other">Deleted %d lines</item>
+    </plurals>
+</resources>

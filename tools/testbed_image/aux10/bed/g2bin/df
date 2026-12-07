@@ -1,0 +1,8 @@
+#!/bin/bash
+# df — Consolu 1.0 test bed, user glance2 only (lane testbed10, Nov 15, 2026). Installed at /usr/local/lib/consolu-tb10/g2bin/df
+# (g2bin is first in glance2's PATH). Prints a fixed synthetic `df -P -k` table (root 42 %, /srv/media 63 %) whatever the arguments,
+# so glance2's host line stays muted (consolu's real overlay is ~90 % → red). Reads nothing.
+printf 'Filesystem     1024-blocks      Used Available Capacity Mounted on\n'
+printf '/dev/vda1         41943040  17196646  24746394      42%% /\n'
+printf 'tmpfs              2009132         0   2009132       0%% /dev/shm\n'
+printf '/dev/vdb1        976762584 615360428 361402156      63%% /srv/media\n'

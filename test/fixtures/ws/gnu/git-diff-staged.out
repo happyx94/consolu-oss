@@ -1,0 +1,7 @@
+diff --git a/keep.txt b/keep.txt
+index 2fa992c..435699e 100644
+--- a/keep.txt
++++ b/keep.txt
+@@ -1 +1,2 @@
+ keep
++staged

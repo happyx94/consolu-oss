@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane term10 (Consolu 1.0 "Polish", Nov 15 2026; added by term10b): new strings of term/** and third_party/termux.
+     zh-TW twin: values-zh-rTW/p10m_strings.xml (same keys). Terms per DESIGN §8; a11y joins use cl_a11y_join. -->
+<resources>
+    <!-- ux-1.0a UX10-2: spoken before the terminal rows while the view is scrolled back into the scrollback
+         (TerminalView a11y text = the rows on screen); exactly one row back -->
+    <string name="p10m_term_a11y_scrolled_one">Scrolled back 1 line</string>
+    <!-- ux-1.0a UX10-2: as above, %1$d rows back (2 or more) -->
+    <string name="p10m_term_a11y_scrolled">Scrolled back %1$d lines</string>
+</resources>

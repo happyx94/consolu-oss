@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.23 C57-B2 (fix86, rev-vc70 SHOULD-1): 編輯器的寫入檢查在 sudo 檢查沒有回應時（卡住、逾時、被中斷）的說明。 -->
+<resources>
+    <string name="ed_sudo_no_answer">伺服器沒有回應 sudo 檢查，暫時無法編輯。</string>
+</resources>

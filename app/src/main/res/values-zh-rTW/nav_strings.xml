@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.3 "Edit", lane nav03: 工作區底部列（終端機・檔案・編輯器）與「最近的檔案」修正。 -->
+<resources>
+    <string name="nav_tab_terminal">終端機</string>
+    <string name="nav_tab_files">檔案</string>
+    <string name="nav_tab_editor">編輯器</string>
+    <string name="nav_tab_glance">概覽</string>
+    <!-- 0.5 seam (C10): placeholder body of the skeleton Glance / Find / Git / Logs screens; removed when unused. -->
+    <string name="nav_seam_placeholder">載入中…</string>
+    <string name="nav_just_now">剛剛</string>
+    <string name="nav_rc_browse">瀏覽檔案</string>
+    <string name="nav_leave_body">你對 %1$s 的變更尚未儲存。回到「主機」會關閉編輯器。</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.0 "Polish", lane kit10 (shared kit). EN; zh-TW has the same keys (values-zh-rTW/p10k_strings.xml).
+     review-ux-0.5 N3: full-word relative times for TalkBack (Fmt.unitWords / relWords / agoWords / spanWords); the visible
+     compact text ("13 d ago", cl_ago_*, p5t_rel_*) is unchanged. -->
+<resources>
+    <plurals name="p10k_unit_s">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="p10k_unit_min">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="p10k_unit_h">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="p10k_unit_d">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="p10k_unit_wk">
+        <item quantity="one">%d week</item>
+        <item quantity="other">%d weeks</item>
+    </plurals>
+    <plurals name="p10k_unit_mo">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <plurals name="p10k_unit_y">
+        <item quantity="one">%d year</item>
+        <item quantity="other">%d years</item>
+    </plurals>
+    <!-- %1$s = one or two unit phrases ("13 days", "1 year, 2 months") -->
+    <string name="p10k_rel_ago">%1$s ago</string>
+    <!-- git's own "1 year, 2 months ago" -->
+    <string name="p10k_rel_two">%1$s, %2$s</string>
+    <string name="p10k_rel_now">just now</string>
+    <string name="p10k_rel_future">in the future</string>
+</resources>

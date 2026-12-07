@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lu Labs — Consolu 1.1, lane fwd11 (UX10-12 remainder): 設定 › 通訊埠轉送（臺灣用語；分隔號「・」，無障礙串接「，」）。 -->
+<resources>
+    <string name="p11f_set_sub_none">所有主機的通訊埠轉送都在這裡</string>
+    <string name="p11f_set_sub_count">已儲存 %1$d 個・已開啟 %2$d 個</string>
+    <string name="p11f_set_a11y">通訊埠轉送，%s</string>
+    <string name="p11f_intro">這裡列出每台主機儲存的轉送。主機連線時可直接開啟，點一下即可編輯。</string>
+    <string name="p11f_kind_local">本機</string>
+    <string name="p11f_kind_socks">SOCKS</string>
+    <string name="p11f_link_live">已連線</string>
+    <string name="p11f_link_live_on">已連線・已開啟 %d 個</string>
+    <string name="p11f_link_connecting">正在連線…</string>
+    <string name="p11f_link_reconnecting">正在重新連線…</string>
+    <string name="p11f_link_none">未連線</string>
+    <string name="p11f_link_held">已刪除。若不復原，轉送將會停止。</string>
+    <string name="p11f_link_unsaved">不是已儲存的主機</string>
+    <string name="p11f_connect">連線</string>
+    <string name="p11f_connect_a11y">連線到 %s 後即可開啟轉送</string>
+    <string name="p11f_row_connect">連線後即可開啟</string>
+    <string name="p11f_row_wait">正在等待連線</string>
+    <string name="p11f_row_not_saved">這台主機已不再儲存這個轉送</string>
+    <string name="p11f_row_stop_only">可以在這裡關閉</string>
+    <string name="p11f_row_edit_a11y">編輯 %s</string>
+    <string name="p11f_held_snack">這台主機已刪除。請在「主機」復原後再使用它的轉送。</string>
+    <string name="p11f_gone_snack">主機上已不再儲存這個轉送。</string>
+    <string name="p11f_empty_hosts_title">還沒有主機</string>
+    <string name="p11f_empty_hosts_body">通訊埠轉送屬於主機。請先新增主機，再到主機的編輯畫面新增轉送。</string>
+    <string name="p11f_empty_body">轉送會在這支手機上開一個通訊埠，透過伺服器連到另一個通訊埠，例如伺服器 localhost:8080 上的網頁管理介面。請在主機編輯畫面的「通訊埠轉送」中新增。</string>
+    <string name="p11f_go_hosts">前往主機</string>
+    <string name="p11f_sheet_all">所有通訊埠轉送</string>
+    <string name="p11f_fwd_edit">編輯通訊埠轉送</string>
+</resources>

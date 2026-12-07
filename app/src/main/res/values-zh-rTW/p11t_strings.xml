@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- term11 (Consolu 1.1): find in terminal scrollback (UX10-18). Same keys as values/p11t_strings.xml. -->
+<resources>
+    <string name="p11t_menu_search">在終端機中搜尋</string>
+    <string name="p11t_select_search">搜尋</string>
+    <string name="p11t_search_hint">在終端機中搜尋</string>
+    <string name="p11t_search_parked">搜尋列已暫時隱藏以騰出空間。收起鍵盤即可再看到，或按返回鍵關閉搜尋。</string>
+    <string name="p11t_search_keys_hidden">搜尋時先隱藏終端機按鍵，收起鍵盤或關閉搜尋後就會回來。</string>
+    <string name="p11t_search_limit">搜尋最多 %1$d 個字元。</string>
+    <string name="p11t_search_a11y_field">在終端機中搜尋</string>
+    <string name="p11t_search_count">%1$d / %2$d</string>
+    <string name="p11t_search_count_capped">%1$d / %2$d+</string>
+    <string name="p11t_search_none">沒有符合項目</string>
+    <string name="p11t_search_a11y_count">第 %1$d 個符合項目，共 %2$d 個</string>
+    <string name="p11t_search_a11y_count_capped">第 %1$d 個符合項目，共超過 %2$d 個</string>
+    <string name="p11t_search_a11y_older">上一個符合項目（較舊）</string>
+    <string name="p11t_search_a11y_newer">下一個符合項目（較新）</string>
+    <string name="p11t_search_a11y_case">大小寫須相符</string>
+    <string name="p11t_search_a11y_on">開啟</string>
+    <string name="p11t_search_a11y_off">關閉</string>
+    <string name="p11t_search_a11y_close">關閉搜尋</string>
+</resources>

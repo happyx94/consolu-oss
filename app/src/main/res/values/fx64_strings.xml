@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.9 fix64 (C42-B): the host editor's fix-it for a user name with hidden text-direction marks (SHIP_REPORT_1.2.8 NIT-2). Same keys as values-zh-rTW/fx64_strings.xml. -->
+<resources>
+    <string name="fx64_user_marks_remove">Remove hidden marks</string>
+    <string name="fx64_user_marks_removed">Removed the hidden marks. Check the user name, then save.</string>
+</resources>

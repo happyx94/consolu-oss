@@ -1,0 +1,48 @@
+@@uptime
+4149921.31 3404864.98
+@@load
+2.32 2.24 2.04 1/439 6329
+@@stat
+cpu  14645106 51532416 4873453 340486498 393818 0 522180 2400231 0 0
+@@nproc
+1
+@@mem
+MemTotal:        6042328 kB
+MemFree:         2006404 kB
+MemAvailable:    4954028 kB
+Buffers:          261312 kB
+Cached:          1459088 kB
+SwapTotal:       4194300 kB
+SwapFree:        3879688 kB
+@@disk
+Filesystem           1024-blocks    Used Available Capacity Mounted on
+overlay               46212176  39764656   6431136  86% /
+tmpfs                    65536         0     65536   0% /dev
+shm                      65536         0     65536   0% /dev/shm
+/dev/sda1             46212176  39764656   6431136  86% /sbin/docker-init
+/dev/sda1             46212176  39764656   6431136  86% /etc/hostname
+/dev/sda1             46212176  39764656   6431136  86% /etc/hosts
+/dev/sda1             46212176  39764656   6431136  86% /etc/resolv.conf
+/dev/sda1             46212176  39764656   6431136  86% /etc/ssh/keys
+/dev/sda1             46212176  39764656   6431136  86% /run/secrets/hopper_authorized_keys
+/dev/sda1             46212176  39764656   6431136  86% /run/secrets/hoppw.pass
+tmpfs                        4         0         4   0% /proc/acpi
+tmpfs                    65536         0     65536   0% /proc/interrupts
+tmpfs                    65536         0     65536   0% /proc/kcore
+tmpfs                    65536         0     65536   0% /proc/keys
+tmpfs                    65536         0     65536   0% /proc/latency_stats
+tmpfs                        4         0         4   0% /proc/scsi
+tmpfs                    65536         0     65536   0% /proc/timer_list
+tmpfs                        4         0         4   0% /sys/firmware
+@@rc 0
+@@os
+NAME="Alpine Linux"
+VERSION_ID=3.24.4
+PRETTY_NAME="Alpine Linux v3.24"
+@@kernel
+Linux 7.0.0-1009-oracle
+@@failed
+@@na
+@@docker
+@@na
+@@end

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.25 C60-B (fix88): 正體中文 -->
+<resources>
+    <string name="fx88_exit_perm_t">關閉通知後，Android 結束了 Consolu</string>
+    <string name="fx88_exit_other_t">Consolu 在工作階段開啟時被關閉</string>
+    <plurals name="fx88_exit_body">
+        <item quantity="other">當時已連線到 %d 台伺服器。要重新連線嗎？</item>
+    </plurals>
+    <plurals name="fx88_exit_drafts">
+        <item quantity="other">已保留 %d 個檔案中未儲存的編輯內容，重新開啟檔案即可取回。</item>
+    </plurals>
+    <string name="fx88_err_shell_t">無法開啟 shell</string>
+    <string name="fx88_err_shell_b">伺服器已接受登入，但拒絕開啟終端機。如果一直發生，可能是伺服器限制了每條連線的工作階段數（sshd_config 的 MaxSessions），或不允許這把金鑰或這個帳號使用終端機（例如 authorized_keys 裡的 no-pty）。</string>
+    <string name="fx88_reconnect_failed_plain_clean">無法重新連線到 %1$s。</string>
+    <string name="fx88_view_removed">伺服器上已沒有這個檔案。這裡顯示的是你開啟時的內容。</string>
+    <string name="fx88_view_notfile">伺服器上的這個路徑已不是一般檔案。這裡顯示的是你開啟時的內容。</string>
+    <string name="fx88_root_no_answer_btn">伺服器沒有回應 sudo 檢查。</string>
+    <string name="fx88_goto_hint">行號或行:欄</string>
+    <string name="fx88_goto_eg">例如 42 或 42:7</string>
+</resources>

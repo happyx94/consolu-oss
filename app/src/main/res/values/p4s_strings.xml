@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4 "Power" lane ui04-sec: App lock (Settings → Security, lock screen), encrypted backup export / import (Settings →
+     Backup), the Jump route label (ui/common/Fmt.routeLabel). Prefix p4s_. zh-TW twin: values-zh-rTW/p4s_strings.xml
+     (same names, same format args). -->
+<resources>
+    <!-- Route label (Fmt.routeLabel) -->
+    <string name="p4s_route_jump">Jump host</string>
+    <string name="p4s_route_jump_short">Jump</string>
+
+    <!-- Settings → Security -->
+    <string name="p4s_set_security">Security</string>
+    <string name="p4s_lock_title">App lock</string>
+    <string name="p4s_lock_desc">Ask for your fingerprint or screen lock to open Consolu. Sessions, port forwards and transfers keep running while it’s locked.</string>
+    <string name="p4s_lock_unavailable">Set a screen lock on this phone to use App lock.</string>
+    <string name="p4s_lock_unavailable_hw">App lock isn’t available on this phone right now.</string>
+    <string name="p4s_lock_open_security">Open security settings</string>
+    <string name="p4s_lock_after_title">Lock after</string>
+    <string name="p4s_lock_after_desc">Time in the background before Consolu locks</string>
+    <string name="p4s_lock_after_off">Turn on App lock first.</string>
+    <string name="p4s_lock_after_sheet_body">Consolu also locks every time it starts again.</string>
+    <string name="p4s_lock_after_0">Immediately</string>
+    <string name="p4s_lock_after_60">After 1 minute</string>
+    <string name="p4s_lock_after_300">After 5 minutes</string>
+    <string name="p4s_lock_after_900">After 15 minutes</string>
+    <string name="p4s_lock_after_short_0">Immediately</string>
+    <string name="p4s_lock_after_short_60">1 min</string>
+    <string name="p4s_lock_after_short_300">5 min</string>
+    <string name="p4s_lock_after_short_900">15 min</string>
+    <string name="p4s_recents_title">Hide content in Recents</string>
+    <string name="p4s_recents_desc">Recents shows a blank card. This also blocks screenshots and screen recording of Consolu.</string>
+    <string name="p4s_lock_turned_on">App lock is on</string>
+    <string name="p4s_lock_turned_off">App lock is off</string>
+    <string name="p4s_lock_failed">App lock wasn’t changed: %1$s</string>
+    <string name="p4s_lock_failed_plain">App lock wasn’t changed. Try again.</string>
+
+    <!-- Prompt (system BiometricPrompt title / subtitle) -->
+    <string name="p4s_prompt_unlock_title">Unlock Consolu</string>
+    <string name="p4s_prompt_on_title">Turn on App lock</string>
+    <string name="p4s_prompt_off_title">Turn off App lock</string>
+    <string name="p4s_prompt_sub">Use your fingerprint or screen lock</string>
+
+    <!-- Lock screen -->
+    <string name="p4s_locked_title">Consolu is locked</string>
+    <string name="p4s_locked_sub">Your sessions and forwards keep running. Unlock to see them.</string>
+    <string name="p4s_unlock">Unlock</string>
+    <string name="p4s_locked_error">Couldn’t unlock: %1$s</string>
+    <string name="p4s_locked_unavailable">Consolu can’t ask for your fingerprint or screen lock right now. Try again in a moment.</string>
+    <string name="p4s_locked_no_screen_lock">This phone no longer has a screen lock, so Consolu can’t check it’s you. Anyone with this phone can open it.</string>
+    <string name="p4s_locked_turn_off_open">Turn off App lock and open</string>
+
+    <!-- Settings → Backup -->
+    <string name="p4s_set_backup">Backup</string>
+    <string name="p4s_export_row">Export encrypted backup…</string>
+    <string name="p4s_export_row_desc">Hosts, keys, passwords, snippets and settings in one file, locked with a passphrase</string>
+    <string name="p4s_import_row">Import backup…</string>
+    <string name="p4s_import_row_desc">Restore from a .consolu backup file</string>
+
+    <!-- Export sheet -->
+    <string name="p4s_exp_title">Export encrypted backup</string>
+    <string name="p4s_exp_sub">Everything is encrypted with your backup passphrase before it leaves Consolu.</string>
+    <string name="p4s_exp_include_title">Include keys and saved passwords</string>
+    <string name="p4s_exp_include_on">Private keys, saved passwords and Cloudflare service tokens go into the file.</string>
+    <string name="p4s_exp_include_off">Only hosts, known hosts, snippets and settings. After restoring you add keys and passwords again.</string>
+    <string name="p4s_exp_signins">Browser sign-ins are never exported: sign in again after restoring.</string>
+    <string name="p4s_exp_contents">In this backup: %1$s</string>
+    <string name="p4s_pass_field">Backup passphrase</string>
+    <string name="p4s_pass_confirm">Type it again</string>
+    <string name="p4s_pass_helper">At least 12 characters. A few random words work well.</string>
+    <string name="p4s_pass_short">Use at least 12 characters (%1$d now)</string>
+    <string name="p4s_pass_mismatch">The two passphrases don’t match</string>
+    <string name="p4s_pass_empty">Type the backup passphrase</string>
+    <string name="p4s_strength_weak">Strength: weak</string>
+    <string name="p4s_strength_fair">Strength: fair</string>
+    <string name="p4s_strength_good">Strength: good</string>
+    <string name="p4s_strength_strong">Strength: strong</string>
+    <string name="p4s_pass_warning">Consolu can’t recover this passphrase. Without it, nobody can open the backup — not even you.</string>
+    <string name="p4s_exp_go">Choose where to save</string>
+    <string name="p4s_exp_encrypting">Encrypting…</string>
+    <string name="p4s_exp_saving">Saving…</string>
+    <string name="p4s_exp_saved">Saved: %1$s</string>
+    <string name="p4s_exp_failed">Couldn’t save the backup. Try another place.</string>
+    <string name="p4s_no_picker">This phone has no file picker to save or open files.</string>
+
+    <!-- Import sheet -->
+    <string name="p4s_imp_title">Import backup</string>
+    <string name="p4s_imp_sub">Pick a .consolu file, then type the passphrase it was saved with.</string>
+    <string name="p4s_imp_file">Backup file</string>
+    <string name="p4s_imp_file_none">Choose a file</string>
+    <string name="p4s_imp_reading">Reading…</string>
+    <string name="p4s_imp_file_info">From %1$s · Consolu %2$s</string>
+    <string name="p4s_imp_not_backup">This isn’t a Consolu backup file.</string>
+    <string name="p4s_imp_too_big">This file is too big to be a Consolu backup (over 16 MB).</string>
+    <string name="p4s_imp_unreadable">Couldn’t read this file.</string>
+    <string name="p4s_imp_newer">This backup was made by a newer Consolu. Update Consolu, then import it.</string>
+    <string name="p4s_imp_wrong">Wrong passphrase, or the file is damaged.</string>
+    <string name="p4s_imp_damaged">This backup file is damaged and can’t be opened.</string>
+    <string name="p4s_imp_params">This file asks for more memory or time than Consolu allows, so it won’t be opened.</string>
+    <string name="p4s_imp_memory">Not enough memory to open the backup. Close other apps and try again.</string>
+    <string name="p4s_exp_memory">Not enough memory to encrypt the backup. Close other apps and try again.</string>
+    <string name="p4s_exp_too_big">This backup would be over 16 MB, too big to save.</string>
+    <string name="p4s_exp_make_failed">Couldn’t make the backup. Nothing was saved.</string>
+    <string name="p4s_pass_min">Use at least 12 characters.</string>
+    <string name="p4s_imp_decrypt">Decrypt</string>
+    <string name="p4s_imp_decrypting">Decrypting…</string>
+    <string name="p4s_imp_contents">In this backup</string>
+    <string name="p4s_imp_hosts">Hosts</string>
+    <string name="p4s_imp_keys">Keys</string>
+    <string name="p4s_imp_passwords">Saved passwords</string>
+    <string name="p4s_imp_tokens">Service tokens</string>
+    <string name="p4s_imp_known">Known hosts</string>
+    <string name="p4s_imp_snippets">Snippets</string>
+    <string name="p4s_imp_settings">Settings</string>
+    <string name="p4s_imp_included">Included</string>
+    <string name="p4s_imp_not_included">Not included</string>
+    <string name="p4s_imp_no_secrets_none">No keys or passwords in this backup.</string>
+    <plurals name="p4s_imp_no_secrets">
+        <item quantity="one">No keys or passwords in this backup: %d host will ask for its key or password when you connect.</item>
+        <item quantity="other">No keys or passwords in this backup: %d hosts will ask for theirs when you connect.</item>
+    </plurals>
+    <string name="p4s_imp_conflicts_title">Already in Consolu</string>
+    <string name="p4s_imp_conflict_more">and %1$d more</string>
+    <string name="p4s_imp_conflict_fp">same key</string>
+    <string name="p4s_imp_conflict_hostkey">different host key (this phone’s is kept)</string>
+    <string name="p4s_imp_replace_title">Replace existing</string>
+    <string name="p4s_imp_replace_off">Items already in Consolu stay as they are; only new ones are added.</string>
+    <string name="p4s_imp_replace_on">Items already in Consolu are overwritten with the backup’s version. Host keys this phone already trusts are always kept.</string>
+    <string name="p4s_imp_go">Import</string>
+    <string name="p4s_imp_applying">Importing…</string>
+    <string name="p4s_imp_done">Imported: %1$s</string>
+    <string name="p4s_res_title">Backup restored</string>
+    <string name="p4s_res_needs_title">Needs a key, password or token again</string>
+    <string name="p4s_res_fix_key">Choose its key again</string>
+    <string name="p4s_res_fix_password">Asks for its password when you connect</string>
+    <string name="p4s_res_fix_token">Uses browser sign-in now. Add its service token again to switch back.</string>
+    <string name="p4s_imp_nothing_new">Nothing new to import: everything is already in Consolu.</string>
+    <string name="p4s_imp_failed">Couldn’t import the backup.</string>
+    <plurals name="p4s_imp_fallbacks">
+        <item quantity="one">%d host needs its key or password again</item>
+        <item quantity="other">%d hosts need their key or password again</item>
+    </plurals>
+
+    <!-- Counts in result lines ("Saved: 4 hosts, 3 keys, 2 passwords, 5 snippets") -->
+    <string name="p4s_list_sep">", "</string>
+    <string name="p4s_n_nothing">nothing yet</string>
+    <plurals name="p4s_n_hosts">
+        <item quantity="one">%d host</item>
+        <item quantity="other">%d hosts</item>
+    </plurals>
+    <plurals name="p4s_n_keys">
+        <item quantity="one">%d key</item>
+        <item quantity="other">%d keys</item>
+    </plurals>
+    <plurals name="p4s_n_passwords">
+        <item quantity="one">%d password</item>
+        <item quantity="other">%d passwords</item>
+    </plurals>
+    <plurals name="p4s_n_tokens">
+        <item quantity="one">%d service token</item>
+        <item quantity="other">%d service tokens</item>
+    </plurals>
+    <plurals name="p4s_n_snippets">
+        <item quantity="one">%d snippet</item>
+        <item quantity="other">%d snippets</item>
+    </plurals>
+    <plurals name="p4s_n_known">
+        <item quantity="one">%d known host</item>
+        <item quantity="other">%d known hosts</item>
+    </plurals>
+
+    <!-- 0.4 ui04-sec: jump-host card fallbacks (Fmt.jumpError). The card itself is net04's cn_err_jump_* / HopText;
+         these cover a hop-naming code that arrives without its hop, and JUMP_INVALID with no / an unknown code. -->
+    <string name="p4s_err_jump_nested_any_b">One of its jump hosts goes through jump hosts itself. A jump host has to connect directly or through Cloudflare.</string>
+    <string name="p4s_err_jump_prohibited_any_b">A jump host doesn’t allow forwarding (AllowTcpForwarding is off on that server).</string>
+    <string name="p4s_err_jump_unreach_any_b">A jump host couldn’t reach the next server. Check that server’s name and port.</string>
+    <string name="p4s_err_jump_generic_b">Consolu couldn’t set up the jump hosts for %1$s. Edit the host and check them.</string>
+    <!-- secfix04 (review-sec-0.4 B-1 / B-2 / B-5 / L-3) -->
+    <plurals name="p4s_exp_unreadable">
+        <item quantity="one">%d secret couldn’t be read and was left out</item>
+        <item quantity="other">%d secrets couldn’t be read and were left out</item>
+    </plurals>
+    <plurals name="p4s_imp_keys_kept">
+        <item quantity="one">%d host key kept: the backup’s is different</item>
+        <item quantity="other">%d host keys kept: the backup’s are different</item>
+    </plurals>
+    <plurals name="p4s_imp_invalid">
+        <item quantity="one">%d invalid item skipped</item>
+        <item quantity="other">%d invalid items skipped</item>
+    </plurals>
+    <string name="p4s_lock_grace_caption">Leaving for a file picker or sign-in page gives you 3 minutes to come back without unlocking.</string>
+</resources>

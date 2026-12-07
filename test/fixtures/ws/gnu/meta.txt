@@ -1,0 +1,9 @@
+label=gnu-vm
+fx=/work/consolu/build/ws-fixtures/0.5/ws-core05/fx
+host=testbed-vm01
+git=git version 2.43.0
+grep=grep (GNU grep) 3.11
+rg=ripgrep 14.1.0
+tail=tail (GNU coreutils) 9.4
+df=df (GNU coreutils) 9.4
+uname=Linux 7.0.0-44-generic

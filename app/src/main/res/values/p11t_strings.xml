@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- term11 (Consolu 1.1): find in terminal scrollback (UX10-18). Same keys as values-zh-rTW/p11t_strings.xml. -->
+<resources>
+    <string name="p11t_menu_search">Search in terminal</string>
+    <string name="p11t_select_search">Search</string>
+    <string name="p11t_search_hint">Search in terminal</string>
+    <string name="p11t_search_parked">Search bar hidden to make room. Hide the keyboard to see it again, or press Back to close search.</string>
+    <string name="p11t_search_keys_hidden">Terminal keys hidden while you search. They come back when you hide the keyboard or close search.</string>
+    <string name="p11t_search_limit">Search is limited to %1$d characters.</string>
+    <string name="p11t_search_a11y_field">Search in terminal</string>
+    <string name="p11t_search_count">%1$d / %2$d</string>
+    <string name="p11t_search_count_capped">%1$d / %2$d+</string>
+    <string name="p11t_search_none">No matches</string>
+    <string name="p11t_search_a11y_count">Match %1$d of %2$d</string>
+    <string name="p11t_search_a11y_count_capped">Match %1$d of more than %2$d</string>
+    <string name="p11t_search_a11y_older">Previous match (older)</string>
+    <string name="p11t_search_a11y_newer">Next match (newer)</string>
+    <string name="p11t_search_a11y_case">Match case</string>
+    <string name="p11t_search_a11y_on">On</string>
+    <string name="p11t_search_a11y_off">Off</string>
+    <string name="p11t_search_a11y_close">Close search</string>
+</resources>

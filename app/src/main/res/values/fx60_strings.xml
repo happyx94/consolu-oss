@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.7 fix60 (C40): Test-route row wording for a proxy refusal (rev-vc53b NIT-C). Same keys as values-zh-rTW/fx60_strings.xml. -->
+<resources>
+    <string name="fx60_test_proxy_b">This network’s proxy refused the connection. Test again, or use another network.</string>
+</resources>

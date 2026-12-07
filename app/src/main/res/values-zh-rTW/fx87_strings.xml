@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.24 C59-B (fix87): 正體中文 -->
+<resources>
+    <string name="ed_sudo_checking">正在重新檢查 sudo…</string>
+    <string name="ed_reconnect_failed_clean">無法重新連線到 %1$s：%2$s。</string>
+    <string name="ed_open_denied_no_sudo">這個帳號無法讀取這個檔案，也無法免密碼使用 sudo。</string>
+    <plurals name="ed_trimmed_esc">
+        <item quantity="other">其中 %d 行保留跳脫的空格（\\ ）</item>
+    </plurals>
+</resources>

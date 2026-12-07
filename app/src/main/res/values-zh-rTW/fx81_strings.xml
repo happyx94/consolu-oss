@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.19 C53-B (fix81): 重新連線的回饋（scope e）與 註解／取消註解（scope h）。 -->
+<resources>
+    <string name="ed_reconnect_failed">無法重新連線到 %1$s：%2$s。你的變更仍在這裡。</string>
+    <string name="ed_reconnect_failed_plain">無法重新連線到 %1$s。你的變更仍在這裡。</string>
+    <string name="ed_comment_toggle">註解／取消註解</string>
+</resources>

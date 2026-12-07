@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2 lane conn-fix：連線層字串（OBS-RC7-1 提示佇列、連線狀態）。前綴 cn_。 -->
+<resources>
+    <plurals name="cn_pw_share">
+        <item quantity="other">也用於 %2$s 的 %1$d 個等待中工作階段</item>
+    </plurals>
+    <string name="cn_pw_share_desc">只暫存在記憶體中供這些登入使用，之後立即清除</string>
+    <string name="cn_ws_info_health">連線狀態</string>
+    <!-- 設定 → 背景連線（電池那列上方的開關） -->
+    <string name="cn_set_bg_title">在背景保持連線</string>
+    <string name="cn_set_bg_summary">有工作階段開啟而你在使用其他 App 時，讓手機保持喚醒，最長一小時。會稍微多耗一點電。</string>
+    <!-- D1 -->
+    <string name="cn_err_cf_secret_needed">請輸入這個新用戶端 ID 的用戶端密碼</string>
+    <string name="cn_rt_secret_needed">要測試新的用戶端 ID，也請輸入它的用戶端密碼</string>
+    <!-- U4 (C03) -->
+    <string name="cn_vault_token_remove_unused">沒有主機使用它。移除只會刪除這支手機上儲存的用戶端 ID 和用戶端密碼。</string>
+    <!-- RC9-E16 (fix10b-core) -->
+    <string name="cn_err_channel_refused">伺服器不肯在這條連線上再開啟更多通道。按「再試一次」會重新建立連線。</string>
+    <!-- 0.3 lane conn03 (RC12-X03)：重新連線時輸入的按鍵先保留，連上後提供貼上（不按 Enter） -->
+    <plurals name="cn_held_keys">
+        <item quantity="other">已保留 %d 個按鍵，連上後可貼上</item>
+    </plurals>
+    <string name="cn_held_title">重新連線時輸入的內容・尚未執行</string>
+    <string name="cn_held_paste">貼上</string>
+    <string name="cn_held_discard">捨棄</string>
+    <plurals name="cn_held_more">
+        <item quantity="other">還有 %d 行</item>
+    </plurals>
+    <string name="cn_held_a11y">重新連線時輸入、尚未執行：%1$s。貼上會把它放在新的提示字元後面，不會按 Enter。</string>
+    <string name="cn_held_discarded">已捨棄重新連線時輸入的內容</string>
+    <!-- 0.3 conn03 (RC12-X02) -->
+    <string name="cn_tmux_tip">已在新的 shell 重新連線。為這台主機開啟「連到 tmux」，連線中斷時工作也不會遺失。</string>
+    <!-- 0.3 conn03 (RC12-X03) -->
+    <string name="cn_ws_info_drops">最近的連線中斷</string>
+    <!-- 0.3 conn03 (RC11-X02) -->
+    <string name="cn_bat_xiaomi_autostart">小米手機還要開啟「自啟動」（應用程式資訊 → 自啟動）。Consolu 不會自行變更這些設定。</string>
+    <!-- 0.4 lane net04 (P-5)：跳板主機 -->
+    <string name="cn_hop_prompt">跳板主機 %1$d／%2$d・前往 %3$s</string>
+    <string name="cn_hop_stage">經由 %1$s（%2$d/%3$d）</string>
+    <string name="cn_hop_failed_on">在跳板主機 %1$d／%2$d・%3$s</string>
+    <string name="cn_err_jump_title">無法使用跳板主機</string>
+    <string name="cn_err_jump_no_hops">這台主機沒有設定跳板主機。請編輯主機並至少選一台。</string>
+    <string name="cn_err_jump_too_many">Consolu 最多只能經由 3 台跳板主機。請編輯主機並移除幾台。</string>
+    <string name="cn_err_jump_self">這台主機被設成自己的跳板主機。請編輯主機並改選其他主機。</string>
+    <string name="cn_err_jump_duplicate">同一台跳板主機在路線中出現兩次。請編輯主機並移除重複的那台。</string>
+    <string name="cn_err_jump_unknown_hop">這台主機的一台跳板主機已被刪除。請編輯主機並改選其他主機。</string>
+    <string name="cn_err_jump_hop_is_jump">%s 本身也經由跳板主機連線。跳板主機必須直接連線，或經由 Cloudflare 連線。</string>
+    <string name="cn_err_jump_unsupported">這個連線無法經由跳板主機。</string>
+    <string name="cn_err_jump_prohibited">%s 不允許轉送（該伺服器的 AllowTcpForwarding 已關閉）。</string>
+    <string name="cn_err_jump_unreachable">%s 無法連到下一台伺服器。請檢查那台伺服器的名稱和通訊埠。</string>
+    <string name="cn_err_jump_unreachable_to">%1$s 無法連到 %2$s。請檢查它的名稱和通訊埠。</string>
+    <string name="cn_rt_jump">路線測試一次只檢查一台伺服器。請改為測試第一台跳板主機。</string>
+    <!-- 0.4 net04 (drops04 F3) -->
+    <string name="cn_reconnected_path">到 Cloudflare 的網路路徑變了，已重新連線</string>
+    <!-- 0.4 net04：常駐通知 -->
+    <plurals name="cn_notif_forwards">
+        <item quantity="other">%d 個通訊埠轉送已開啟</item>
+    </plurals>
+    <plurals name="cn_notif_reconnecting_n">
+        <item quantity="other">%d 個正在重新連線</item>
+    </plurals>
+    <!-- 0.4 net04：按鍵列「指令片段」鍵 -->
+    <string name="cn_key_snip">片段</string>
+    <string name="cn_key_snip_name">開啟指令片段</string>
+</resources>

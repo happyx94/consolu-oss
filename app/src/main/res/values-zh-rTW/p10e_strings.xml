@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ed10 (Consolu 1.0 Polish): editor, tabs, Review & save. Same keys as values/p10e_strings.xml. -->
+<resources>
+    <string name="p10e_lines_one">%1$d 行</string>
+    <string name="p10e_lines_other">%1$d 行</string>
+    <string name="p10e_rc_sub_tab">會在新分頁開啟，目前的檔案保持開啟。</string>
+    <string name="p10e_rc_open_tab">在新分頁開啟</string>
+    <string name="p10e_tabs_title">開啟的分頁（%1$d）</string>
+    <string name="p10e_tabs_sub">輕觸檔案即可顯示。</string>
+    <string name="p10e_tabs_menu">開啟的分頁（%1$d）…</string>
+    <string name="p10e_tabs_btn_cd">所有分頁，已開啟 %1$d 個</string>
+    <string name="p10e_tabs_show_all">顯示所有分頁</string>
+    <string name="p10e_tab_shown">顯示中</string>
+    <string name="p10e_tab_n_of_m">第 %1$d 個分頁，共 %2$d 個</string>
+    <!-- P-1：編輯器自己的大小（⋮），與「設定 › 外觀 › 文字大小」分開命名 -->
+    <string name="p10e_code_textsize">程式碼文字大小</string>
+    <string name="p10e_code_textsize_sub">只調整程式碼的大小。選單和按鈕依照「設定 › 外觀 › 文字大小」。</string>
+</resources>

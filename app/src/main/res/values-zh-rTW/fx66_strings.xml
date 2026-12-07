@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2.10 fix66 (C43-B, rev-vc56b NIT-2): 備份還原結果中，使用者名稱含改變文字方向的隱藏標記的主機提示（照原樣還原；編輯器提供「移除隱藏標記」）。與 values/fx66_strings.xml 同一組鍵。 -->
+<resources>
+    <plurals name="fx66_imp_hidden_marks">
+        <item quantity="other">有 %d 台主機的使用者名稱含有隱藏標記，請逐一開啟修正</item>
+    </plurals>
+    <!-- rev-vc57 NIT-3：只有一台時直接寫出主機名稱。%1$s = 主機列表上顯示的名稱。 -->
+    <string name="fx66_imp_hidden_mark_named">「%1$s」的使用者名稱含有隱藏標記，請開啟這台主機修正</string>
+</resources>

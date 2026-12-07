@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane ui. Host-workspace chrome: always dark in both themes, sitting on the terminal.
+     No values-night override on purpose. Lane term aliases cl_ws_bg as the terminal background. -->
+<resources>
+    <color name="cl_ws_bg">#FF0A0D11</color>
+    <color name="cl_ws_fg">#FFD8DEE6</color>
+    <color name="cl_ws_text">#FFE9EDF2</color>
+    <color name="cl_ws_muted">#FF9AA4B2</color>
+    <color name="cl_ws_chip">#FF151A21</color>
+    <color name="cl_ws_chip_on">#FF1F2630</color>
+    <color name="cl_ws_chip_line">#FF232A34</color>
+    <color name="cl_ws_chip_line_on">#FF3A4350</color>
+    <color name="cl_ws_chip_text">#FFC3CAD4</color>
+    <color name="cl_ws_chip_text_on">#FFFFFFFF</color>
+    <color name="cl_ws_line">#FF1B2129</color>
+    <color name="cl_ws_ok">#FF3FD49A</color>
+    <color name="cl_ws_warn">#FFF4B544</color>
+    <color name="cl_ws_err">#FFFF7070</color>
+    <color name="cl_ws_accent">#FFF4B544</color>
+    <color name="cl_ws_on_accent">#FF1B1305</color>
+    <color name="cl_ws_card">#FF151A21</color>
+    <color name="cl_ws_ripple">#26FFFFFF</color>
+    <!-- launcher tile ink (splash icon background) -->
+    <color name="cl_launcher_ink">#FF10141A</color>
+    <!-- ux04fix (ux-0.4 S5): host colours in the workspace, which picks its own light/dark (terminal theme) apart from the
+         app's night mode. Dark workspace = the p4h night hexes; light workspace (term_light_*) = the p4h day hexes.
+         Non-text marks (pill before the host name): >= 3:1 on the chip/app-bar surfaces, checked in the design notes. -->
+    <color name="cl_ws_host_amber">#FFF2B544</color>
+    <color name="cl_ws_host_orange">#FFFF9A57</color>
+    <color name="cl_ws_host_red">#FFFF7A7A</color>
+    <color name="cl_ws_host_pink">#FFF47EB3</color>
+    <color name="cl_ws_host_purple">#FFB79CFF</color>
+    <color name="cl_ws_host_blue">#FF74AFFF</color>
+    <color name="cl_ws_host_teal">#FF4CCBCB</color>
+    <color name="cl_ws_host_green">#FF6FD47A</color>
+    <color name="cl_ws_host_gray">#FFA3ACB9</color>
+    <color name="term_light_host_amber">#FF966000</color>
+    <color name="term_light_host_orange">#FFC2410C</color>
+    <color name="term_light_host_red">#FFC62828</color>
+    <color name="term_light_host_pink">#FFC2185B</color>
+    <color name="term_light_host_purple">#FF7B4FCB</color>
+    <color name="term_light_host_blue">#FF1F63D1</color>
+    <color name="term_light_host_teal">#FF0B7A80</color>
+    <color name="term_light_host_green">#FF2E7D32</color>
+    <color name="term_light_host_gray">#FF636B78</color>
+</resources>

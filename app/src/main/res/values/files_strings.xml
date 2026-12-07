@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane files-ui (Consolu 0.2 "Files", Nov 11 2026): every string of ui/files/**. zh-TW twin: values-zh-rTW/files_strings.xml.
+     Separator: kit cl_sep (" · " / 「・」). Kit strings reused: cl_cancel, cl_retry, cl_close, cl_done. -->
+<resources>
+    <!-- screen + top bar -->
+    <string name="fl_title">Files</string>
+    <string name="fl_back">Back</string>
+    <string name="fl_host_chip_a11y">%1$s. Switch server</string>
+    <string name="fl_filter">Filter this folder</string>
+    <string name="fl_filter_hint">Filter by name, or *.conf</string>
+    <string name="fl_view_grid">Grid view</string>
+    <string name="fl_view_list">List view</string>
+    <string name="fl_more">More</string>
+    <string name="fl_transfers">Transfers</string>
+    <plurals name="fl_transfers_badge_a11y">
+        <item quantity="one">Transfers, %1$d running</item>
+        <item quantity="other">Transfers, %1$d running</item>
+    </plurals>
+    <string name="fl_switch_host_title">Switch server</string>
+    <string name="fl_switch_host_sub">Connected servers</string>
+    <string name="fl_switch_host_none">No other server is connected. Connect one from Hosts first.</string>
+    <string name="fl_current">Current</string>
+
+    <!-- path bar + quick chips -->
+    <string name="fl_path_a11y">Path %1$s</string>
+    <string name="fl_crumb_a11y">Go to %1$s</string>
+    <string name="fl_crumb_more_a11y">More folders in the path</string>
+    <string name="fl_crumb_more_title">Go to</string>
+    <string name="fl_crumb_copy_action">Copy path</string>
+    <string name="fl_chip_home">Home</string>
+    <string name="fl_chip_docker">Docker</string>
+    <string name="fl_pin">Pin this folder</string>
+    <string name="fl_unpin">Unpin this folder</string>
+    <string name="fl_pinned">Pinned. It\'s in the shortcuts above the list.</string>
+    <string name="fl_unpinned">Unpinned %1$s</string>
+    <string name="fl_unpin_long_press">Unpin</string>
+
+    <!-- meta row + sort -->
+    <plurals name="fl_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="fl_hidden_count">
+        <item quantity="one">%1$d hidden</item>
+        <item quantity="other">%1$d hidden</item>
+    </plurals>
+    <string name="fl_loading_more">loading…</string>
+    <string name="fl_sort_title">Sort by</string>
+    <string name="fl_sort_name">Name</string>
+    <string name="fl_sort_size">Size</string>
+    <string name="fl_sort_modified">Modified</string>
+    <string name="fl_sort_type">Type</string>
+    <string name="fl_sort_asc">A to Z, smallest or oldest first</string>
+    <string name="fl_sort_desc">Z to A, biggest or newest first</string>
+    <string name="fl_sort_asc_short">ascending</string>
+    <string name="fl_sort_desc_short">descending</string>
+    <string name="fl_sort_a11y">Sort: %1$s, %2$s</string>
+    <string name="fl_sort_flip_hint">Tap again to reverse</string>
+    <string name="fl_folders_first">Folders first</string>
+    <string name="fl_show_hidden">Show hidden files</string>
+    <string name="fl_show_hidden_desc">Names that start with a dot, like .env</string>
+    <!-- fix10b RC9-E13b: state words for menu badges (zh: not 「關閉」, which reads as the verb "close") -->
+    <string name="fl_state_on">On</string>
+    <string name="fl_state_off">Off</string>
+
+    <!-- rows -->
+    <string name="fl_kind_folder">folder</string>
+    <string name="fl_kind_folder_link">link to a folder</string>
+    <string name="fl_kind_file">file</string>
+    <string name="fl_kind_link">link to a file</string>
+    <string name="fl_kind_link_broken">broken link</string>
+    <string name="fl_kind_special">special file</string>
+    <string name="fl_link_arrow">→ %1$s</string>
+    <string name="fl_row_selected">selected</string>
+    <string name="fl_row_select_action">Select</string>
+    <string name="fl_row_details_action">Details</string>
+
+    <!-- states -->
+    <string name="fl_empty_title">This folder is empty</string>
+    <string name="fl_empty_body">Tap + to add a file or folder, or upload one from your phone.</string>
+    <string name="fl_nomatch_title">Nothing matches “%1$s”</string>
+    <string name="fl_nomatch_body">Only names in this folder are searched.</string>
+    <plurals name="fl_nomatch_hidden">
+        <item quantity="one">%1$d hidden item isn\'t shown. Names that start with a dot are hidden.</item>
+        <item quantity="other">%1$d hidden items aren\'t shown. Names that start with a dot are hidden.</item>
+    </plurals>
+    <string name="fl_clear_filter">Clear filter</string>
+    <string name="fl_denied_title">You can\'t open this folder</string>
+    <string name="fl_denied_body">The server says you don\'t have permission to read %1$s.</string>
+    <string name="fl_missing_title">This folder isn\'t there anymore</string>
+    <string name="fl_missing_body">%1$s was moved or deleted.</string>
+    <string name="fl_error_title">Couldn\'t open this folder</string>
+    <string name="fl_go_up">Go up a folder</string>
+    <string name="fl_go_home">Go to home folder</string>
+    <string name="fl_lost_title">Reconnecting to %1$s…</string>
+    <string name="fl_lost_body">You\'ll stay in this folder, at the same place in the list.</string>
+    <string name="fl_ended_title">The session to %1$s ended</string>
+    <string name="fl_ended_body">Connect again from Hosts to keep browsing.</string>
+    <string name="fl_back_to_hosts">Back to Hosts</string>
+    <string name="fl_opening">Starting file access…</string>
+    <string name="fl_nosftp_title">This server doesn\'t offer file access</string>
+    <string name="fl_nosftp_body">Its SSH server has SFTP turned off. Turning on “Subsystem sftp” in sshd_config fixes it.</string>
+    <string name="fl_open_failed_title">Couldn\'t start file access</string>
+    <string name="fl_refresh">Refresh</string>
+
+    <!-- root -->
+    <string name="fl_root_browse">Browse as root</string>
+    <string name="fl_root_browse_desc">Uses sudo on the server. No password is sent.</string>
+    <string name="fl_root_banner">Browsing as root. The server won\'t stop any change.</string>
+    <string name="fl_root_leave">Leave root</string>
+    <string name="fl_root_checking">Checking sudo…</string>
+    <string name="fl_root_unavailable">Browse as root needs passwordless sudo (sudo -n) for this user on the server.</string>
+    <string name="fl_root_failed">Couldn\'t browse as root: %1$s</string>
+    <string name="fl_root_on">Now browsing as root</string>
+
+    <!-- file sheet (mock 05) -->
+    <string name="fl_act_view">View</string>
+    <string name="fl_act_edit">Edit</string>
+    <string name="fl_soon">Soon</string>
+    <string name="fl_edit_soon">Editing arrives in the next update. View opens it read-only for now.</string>
+    <string name="fl_act_open">Open</string>
+    <string name="fl_act_terminal">Terminal here</string>
+    <string name="fl_act_download">Download</string>
+    <string name="fl_act_rename">Rename</string>
+    <string name="fl_act_copy_path">Copy path</string>
+    <string name="fl_act_share">Share to…</string>
+    <string name="fl_act_props">Permissions &amp; owner</string>
+    <string name="fl_act_delete">Delete</string>
+    <string name="fl_act_copy">Copy</string>
+    <string name="fl_act_move">Move</string>
+    <string name="fl_act_copy_to">Copy to…</string>
+    <string name="fl_act_move_to">Move to…</string>
+    <string name="fl_act_link_target">Go to link target</string>
+    <string name="fl_path_copied">Path copied</string>
+    <string name="fl_view_too_big">View opens text files up to 1 MB. Download this one to read it on your phone.</string>
+    <string name="fl_view_not_text">This isn\'t a text file, so View can\'t show it. Download it instead.</string>
+    <string name="fl_view_binary">This looks like a binary file, so it can\'t be shown as text.</string>
+    <string name="fl_download_folder">Folders can\'t be downloaded yet. Select the files inside instead.</string>
+    <string name="fl_share_folder">Only regular files can be shared, not folders, links to folders or special files.</string>
+    <string name="fl_link_broken_note">This link points to %1$s, which doesn\'t exist.</string>
+
+    <!-- viewer -->
+    <plurals name="fl_viewer_lines">
+        <item quantity="one">%1$d line</item>
+        <item quantity="other">%1$d lines</item>
+    </plurals>
+    <string name="fl_viewer_readonly">Read-only</string>
+    <string name="fl_viewer_wrap">Wrap long lines</string>
+    <string name="fl_viewer_opening">Opening %1$s…</string>
+    <string name="fl_viewer_failed">Couldn\'t read %1$s: %2$s</string>
+    <string name="fl_viewer_close">Close viewer</string>
+
+    <!-- new / rename -->
+    <string name="fl_fab">New</string>
+    <string name="fl_fab_a11y">New file, new folder or upload</string>
+    <string name="fl_new_file">New file</string>
+    <string name="fl_new_folder">New folder</string>
+    <string name="fl_upload">Upload from phone</string>
+    <string name="fl_upload_desc">Pick one or more files</string>
+    <string name="fl_new_in">In %1$s</string>
+    <string name="fl_name">Name</string>
+    <string name="fl_create">Create</string>
+    <string name="fl_rename_title">Rename</string>
+    <string name="fl_name_empty">Enter a name</string>
+    <string name="fl_name_slash">Names can\'t contain “/”</string>
+    <string name="fl_name_dot">“.” and “..” are reserved names</string>
+    <string name="fl_name_long">That name is too long (255 bytes at most)</string>
+    <string name="fl_name_exists">Something here already has this name</string>
+    <string name="fl_name_nul">That name has a character the server can\'t store</string>
+    <string name="fl_name_space">Heads-up: the name starts or ends with a space</string>
+    <string name="fl_created">Created %1$s</string>
+    <string name="fl_renamed">Renamed to %1$s</string>
+    <string name="fl_create_failed">Couldn\'t create %1$s: %2$s</string>
+    <string name="fl_rename_failed">Couldn\'t rename %1$s: %2$s</string>
+
+    <!-- errors (FsError), lower case: they follow a colon -->
+    <string name="fl_err_no_such_file">it isn\'t there anymore</string>
+    <string name="fl_err_permission">permission denied</string>
+    <string name="fl_err_exists">something with that name already exists</string>
+    <string name="fl_err_not_empty">the folder isn\'t empty</string>
+    <string name="fl_err_not_dir">it isn\'t a folder</string>
+    <string name="fl_err_is_dir">it\'s a folder</string>
+    <string name="fl_err_unsupported">the server doesn\'t support this</string>
+    <string name="fl_err_connection">the connection dropped</string>
+    <string name="fl_err_cancelled">canceled</string>
+    <string name="fl_err_no_space">the server is out of disk space</string>
+    <string name="fl_err_root">root access isn\'t available</string>
+    <string name="fl_err_protocol">the server sent an unexpected reply</string>
+    <string name="fl_err_failure">the server refused</string>
+    <string name="fl_err_not_connected">the session isn\'t connected</string>
+
+    <!-- delete -->
+    <string name="fl_delete_title_one">Delete %1$s?</string>
+    <plurals name="fl_delete_title_many">
+        <item quantity="one">Delete %1$d item?</item>
+        <item quantity="other">Delete %1$d items?</item>
+    </plurals>
+    <string name="fl_delete_body_file">It\'s deleted from the server right away. There\'s no trash and no undo.</string>
+    <string name="fl_delete_body_folder">The folder and everything in it is deleted from the server. There\'s no undo.</string>
+    <string name="fl_delete_body_many">They\'re deleted from the server right away, folders with everything in them. There\'s no undo.</string>
+    <string name="fl_delete_etc">This is under /etc, where the server keeps its system settings.</string>
+    <string name="fl_delete_root">You\'re root: the server won\'t stop this.</string>
+    <string name="fl_delete_type_name">Type %1$s to confirm</string>
+    <string name="fl_delete_type_count">Type %1$s, the number of items, to confirm</string>
+    <string name="fl_delete_do">Delete</string>
+    <string name="fl_delete_do_root">Delete as root</string>
+    <string name="fl_deleted">Deleted %1$s</string>
+    <plurals name="fl_deleted_many">
+        <item quantity="one">Deleting %1$d item</item>
+        <item quantity="other">Deleting %1$d items</item>
+    </plurals>
+    <string name="fl_delete_failed">Couldn\'t delete %1$s: %2$s</string>
+    <string name="fl_delete_blocked">“/” can\'t be deleted.</string>
+
+    <!-- properties -->
+    <string name="fl_props_title">Properties</string>
+    <string name="fl_props_path">Path</string>
+    <string name="fl_props_type">Type</string>
+    <string name="fl_props_size">Size</string>
+    <string name="fl_props_size_value">%1$s (%2$s bytes)</string>
+    <string name="fl_props_modified">Modified</string>
+    <string name="fl_props_link">Points to</string>
+    <string name="fl_props_owner">Owner</string>
+    <string name="fl_props_group">Group</string>
+    <string name="fl_props_perms">Permissions</string>
+    <string name="fl_props_octal">Octal</string>
+    <string name="fl_perm_read">Read</string>
+    <string name="fl_perm_write">Write</string>
+    <string name="fl_perm_exec">Execute</string>
+    <string name="fl_perm_exec_dir">Open</string>
+    <string name="fl_perm_user">Owner</string>
+    <string name="fl_perm_group">Group</string>
+    <string name="fl_perm_other">Others</string>
+    <string name="fl_perm_cell_a11y">%1$s can %2$s</string>
+    <string name="fl_perm_special">Special</string>
+    <string name="fl_perm_setuid">setuid</string>
+    <string name="fl_perm_setgid">setgid</string>
+    <string name="fl_perm_sticky">sticky</string>
+    <string name="fl_octal_invalid">Use 3 or 4 digits from 0 to 7</string>
+    <string name="fl_owner_hint">Name or numeric ID</string>
+    <string name="fl_props_apply">Apply</string>
+    <string name="fl_props_apply_root">Apply as root</string>
+    <string name="fl_props_nothing">Nothing changed</string>
+    <string name="fl_props_applied">Permissions set to %1$s</string>
+    <string name="fl_owner_applied">Owner set to %1$s</string>
+    <string name="fl_chmod_failed">Couldn\'t change permissions: %1$s</string>
+    <string name="fl_chown_failed">Couldn\'t change the owner: %1$s</string>
+    <string name="fl_no_user">The server has no user named %1$s</string>
+    <string name="fl_no_group">The server has no group named %1$s</string>
+    <string name="fl_warn_world">Anyone with an account on the server will be able to change it.</string>
+    <string name="fl_warn_owner_read">Its owner won\'t be able to read it anymore.</string>
+    <string name="fl_warn_special">setuid / setgid make it run with its owner\'s or group\'s rights.</string>
+    <plurals name="fl_props_many">
+        <item quantity="one">%1$d item selected</item>
+        <item quantity="other">%1$d items selected</item>
+    </plurals>
+    <string name="fl_props_many_note">The permissions you set apply to every selected item.</string>
+
+    <!-- selection + picker -->
+    <plurals name="fl_selected">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <string name="fl_select_all">Select all</string>
+    <string name="fl_select_none">Select none</string>
+    <string name="fl_end_selection">Done selecting</string>
+    <plurals name="fl_pick_copy">
+        <item quantity="one">Copy %1$d item here</item>
+        <item quantity="other">Copy %1$d items here</item>
+    </plurals>
+    <plurals name="fl_pick_move">
+        <item quantity="one">Move %1$d item here</item>
+        <item quantity="other">Move %1$d items here</item>
+    </plurals>
+    <string name="fl_pick_hint">Open the folder to put them in</string>
+    <string name="fl_pick_into_itself">A folder can\'t go inside itself</string>
+    <string name="fl_pick_same">They\'re already in this folder</string>
+    <string name="fl_conflict_title_one">%1$s is already here</string>
+    <plurals name="fl_conflict_title_many">
+        <item quantity="one">%1$d item is already here</item>
+        <item quantity="other">%1$d items are already here</item>
+    </plurals>
+    <string name="fl_conflict_body">What should happen to the ones already in this folder?</string>
+    <string name="fl_conflict_replace">Replace</string>
+    <string name="fl_conflict_keep">Keep both</string>
+    <string name="fl_conflict_skip">Skip</string>
+    <!-- fix10b RC9-E09: one clashing item -->
+    <string name="fl_conflict_body_one">What should happen to the one already in this folder?</string>
+    <string name="fl_conflict_folder_body_one">A folder with this name is already here. Moving onto it could delete what\'s inside, so Replace isn\'t offered: keep both or skip.</string>
+
+    <!-- transfers -->
+    <string name="fl_tr_title">Transfers</string>
+    <string name="fl_tr_empty">Nothing is transferring. Downloads, uploads, copies, moves and deletes show up here.</string>
+    <string name="fl_tr_clear">Clear finished</string>
+    <string name="fl_tr_cancel">Cancel %1$s</string>
+    <string name="fl_tr_retry">Try %1$s again</string>
+    <string name="fl_tr_queued">Waiting</string>
+    <string name="fl_tr_waiting">Waiting for the connection</string>
+    <string name="fl_tr_done">Done</string>
+    <!-- fix12-ui RC10-E02: a finished Move (server-side rename: no size, no speed) -->
+    <string name="fl_tr_moved">Moved</string>
+    <string name="fl_tr_failed">Failed: %1$s</string>
+    <string name="fl_tr_cancelled">Canceled</string>
+    <string name="fl_tr_skipped">Skipped: already there</string>
+    <!-- fix10b RC9-E24: finished row = Done · size · took · average speed · time -->
+    <string name="fl_tr_took_s">%1$d s</string>
+    <string name="fl_tr_took_ms">%1$d min %2$d s</string>
+    <string name="fl_tr_took_hm">%1$d h %2$d min</string>
+    <string name="fl_tr_avg">avg %1$s/s</string>
+    <string name="fl_tr_progress">%1$s of %2$s</string>
+    <string name="fl_tr_speed">%1$s/s</string>
+    <string name="fl_tr_eta_s">%1$d s left</string>
+    <string name="fl_tr_eta_m">%1$d min left</string>
+    <string name="fl_tr_eta_hm">%1$d h %2$d min left</string>
+    <plurals name="fl_tr_removed">
+        <item quantity="one">%1$d item removed</item>
+        <item quantity="other">%1$d items removed</item>
+    </plurals>
+    <string name="fl_tr_download">Download</string>
+    <string name="fl_tr_upload">Upload</string>
+    <string name="fl_tr_copy">Copy</string>
+    <string name="fl_tr_move">Move</string>
+    <string name="fl_tr_delete">Delete</string>
+    <string name="fl_tr_to_phone">to your phone</string>
+    <string name="fl_tr_to">to %1$s</string>
+    <string name="fl_tr_show">Show</string>
+    <plurals name="fl_tr_started_download">
+        <item quantity="one">Downloading %1$d file</item>
+        <item quantity="other">Downloading %1$d files</item>
+    </plurals>
+    <plurals name="fl_tr_started_upload">
+        <item quantity="one">Uploading %1$d file</item>
+        <item quantity="other">Uploading %1$d files</item>
+    </plurals>
+    <plurals name="fl_tr_started_copy">
+        <item quantity="one">Copying %1$d item</item>
+        <item quantity="other">Copying %1$d items</item>
+    </plurals>
+    <plurals name="fl_tr_started_move">
+        <item quantity="one">Moving %1$d item</item>
+        <item quantity="other">Moving %1$d items</item>
+    </plurals>
+    <string name="fl_tr_saved">Saved %1$s to your phone</string>
+    <string name="fl_tr_finished_failed">%1$s failed: %2$s</string>
+
+    <!-- SAF + share -->
+    <string name="fl_saf_missing">No app on this phone can pick files.</string>
+    <string name="fl_share_preparing">Getting %1$s ready to share…</string>
+    <string name="fl_share_too_big">Sharing works for files up to 50 MB. Download this one instead.</string>
+    <string name="fl_share_failed">Couldn\'t share %1$s: %2$s</string>
+    <string name="fl_share_chooser">Share %1$s</string>
+    <string name="fl_read_failed">Couldn\'t read %1$s from your phone</string>
+
+    <!-- docker chip -->
+    <string name="fl_docker_searching">Looking for Docker folders…</string>
+    <string name="fl_docker_pick_title">Compose projects</string>
+    <string name="fl_docker_pick_sub">Folders with a compose file, up to 3 levels under your home folder</string>
+    <string name="fl_docker_none_title">No Docker folders found</string>
+    <string name="fl_docker_none_body">/var/lib/docker/volumes needs root, and there\'s no compose file within 3 levels of your home folder.</string>
+
+    <!-- workspace teaser -->
+    <string name="fl_folder_menu_title">This folder</string>
+
+    <!-- fix10 (RC10) -->
+    <string name="fl_deleting_one">Deleting %1$s…</string>
+    <string name="fl_row_not_selected">not selected</string>
+    <string name="fl_unavailable">Unavailable</string>
+    <string name="fl_conflict_folder_body">A folder with one of these names is already here. Moving onto it could delete what\'s inside, so Replace isn\'t offered: keep both or skip.</string>
+    <plurals name="fl_conflict_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+    <string name="fl_only_hidden_title">Only hidden items here</string>
+    <string name="fl_props_links_note">Links are left as is: permissions and owner change only on real files and folders, never on what a link points to.</string>
+    <string name="fl_props_links_only">Links are left as is. To change one, open the file or folder it points to.</string>
+    <plurals name="fl_links_skipped">
+        <item quantity="one">%1$d link skipped</item>
+        <item quantity="other">%1$d links skipped</item>
+    </plurals>
+
+    <!-- fix11 N11: Open on finished single-file downloads -->
+    <string name="fl_tr_open_a11y">Open %1$s</string>
+    <string name="fl_open_no_app">No app on this phone can open %1$s.</string>
+    <string name="fl_open_lost">Consolu can\'t open %1$s anymore. Open it from your phone\'s Files app.</string>
+
+    <!-- fix11 N8: Properties on items with different modes -->
+    <plurals name="fl_props_mixed">
+        <item quantity="one">%1$d different mode. Apply sets all to %2$s.</item>
+        <item quantity="other">%1$d different modes. Apply sets all to %2$s.</item>
+    </plurals>
+</resources>

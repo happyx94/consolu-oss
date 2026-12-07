@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- lane app-core strings (app label, session service + notification). Lane ui owns every other strings file. -->
+<resources>
+    <string name="app_name">Consolu</string>
+    <string name="core_channel_sessions">Open sessions</string>
+    <string name="core_channel_sessions_desc">Shows while SSH sessions are connected, so they keep running when you switch apps.</string>
+    <string name="core_notif_title_one">1 session open</string>
+    <string name="core_notif_title_many">%1$d sessions open</string>
+    <string name="core_notif_reconnecting">Reconnecting %1$s…</string>
+    <string name="core_notif_action_open">Open</string>
+    <string name="core_notif_action_disconnect_all">Disconnect all</string>
+</resources>

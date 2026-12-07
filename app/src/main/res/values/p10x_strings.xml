@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 1.0 "Polish", lane fix41 (round-3 fixes for 1.0.0 vc40). EN; zh-TW has the same keys (values-zh-rTW/p10x_strings.xml).
+     SHOULD-12: the Git status header's compact read-only caption at Text size ≥ 1.5× (the full p5t_git_readonly stays the
+     caption's TalkBack text). -->
+<resources>
+    <string name="p10x_git_readonly_short">Read-only</string>
+    <!-- A1-18 (MUST): a failed session card's visible ✕ (its TalkBack label / tooltip; %s = host name), and the snack when a
+         card whose host was deleted is tapped (it is removed, never reconnected). -->
+    <string name="p10x_session_remove_a11y">Remove %s from Sessions</string>
+    <string name="p10x_session_host_gone">%s was deleted, so its session was removed</string>
+    <!-- fix42 (UX40-1): the host-delete snack when the host has open sessions (they close when the Undo window ends unused);
+         %1$s = host name, %2$d = how many open sessions. Same 10 s + Undo as cl_host_deleted. -->
+    <plurals name="p10x_host_deleted_live">
+        <item quantity="one">Deleted %1$s. Its open session will close unless you undo.</item>
+        <item quantity="other">Deleted %1$s. Its %2$d open sessions will close unless you undo.</item>
+    </plurals>
+    <!-- fix43 (UX41-3): a connect (host tap, editor Reconnect) to a host that was deleted and whose Undo is over; nothing is
+         dialled. %s = host name. -->
+    <string name="p10x_host_gone_connect">%s was deleted, so it can\'t connect</string>
+    <!-- fix44 (UX42-1): host editor Save & connect on a host whose session was already open, after a connection field changed
+         (address, port, user, route, sign-in, jump host): the open session keeps its connection; the action is cl_ws_reconnect. -->
+    <string name="p10x_ws_old_settings">Saved. This session still uses the old settings.</string>
+    <!-- fix44 (UX42-3): 2+ sessions of deleted hosts left while the Workspace was hidden; one snack. %1$s = the first host's
+         name, %2$d = how many more hosts. -->
+    <plurals name="p10x_sessions_host_gone_more">
+        <item quantity="one">%1$s and %2$d more host were deleted, so their sessions were removed</item>
+        <item quantity="other">%1$s and %2$d more hosts were deleted, so their sessions were removed</item>
+    </plurals>
+    <!-- fix44 (UX42-2 / R4): the notification while a connection is kept after its shell ended (Files, a port forward).
+         _ended: every open session's shell ended (%d = connections); _some_ended: appended to core_notif_title_* with
+         cl_sep (%d = ended shells); row_shell_ended: that session's line in the expanded list. "shell" stays in English. -->
+    <plurals name="p10x_notif_title_ended">
+        <item quantity="one">%d connection open · shell ended</item>
+        <item quantity="other">%d connections open · shells ended</item>
+    </plurals>
+    <plurals name="p10x_notif_title_some_ended">
+        <item quantity="one">%d shell ended</item>
+        <item quantity="other">%d shells ended</item>
+    </plurals>
+    <string name="p10x_notif_row_shell_ended">shell ended</string>
+</resources>

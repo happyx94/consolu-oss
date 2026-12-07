@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane files10 (Consolu 1.0 "Polish", Nov 15 2026): new strings of ui/files/**. zh-TW twin: values-zh-rTW/p10f_strings.xml
+     (same keys). Terms per DESIGN §8; a11y joins use cl_a11y_join. -->
+<resources>
+    <!-- dev-emu-vc34 N1: the server name when neither the session nor the saved host has one (after a crash restart) -->
+    <string name="p10f_this_server">this server</string>
+    <!-- P-2: the selection bar's spoken state, "3 of 40 selected" (the visible text stays fl_selected) -->
+    <string name="p10f_selected_of">%1$d of %2$d selected</string>
+    <!-- dev-emu-vc34: file sheet row when files are already open in the editor -->
+    <string name="p10f_open_new_tab">Open in new tab</string>
+    <!-- P-2: the Rename button's spoken state while the name is unchanged (the button is faded) -->
+    <string name="p10f_name_unchanged">Name unchanged</string>
+</resources>

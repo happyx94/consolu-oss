@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Consolu 0.5 "Workspace", C10 seam: WorkspaceEntry.typeInTerminal (WORKSPACE_CONTRACT W-5). -->
+<resources>
+    <string name="p5w_type_typed">Typed in the terminal. Check it, then press Enter.</string>
+    <string name="p5w_type_typed_a11y">Typed %1$s. Not run yet.</string>
+    <string name="p5w_type_not_ready">The terminal isn\'t at a prompt, so nothing was typed.</string>
+    <string name="p5w_type_unsafe">This command can\'t be typed safely, so nothing was typed.</string>
+    <string name="p5w_reopen_failed">Couldn\'t open a new shell. Try Reconnect again, or close the session.</string>
+</resources>
