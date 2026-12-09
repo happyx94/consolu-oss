@@ -13,18 +13,36 @@ KOTLINC_SHA=88b39213506532c816ff56348c07bbeefe0c8d18943bffbad11063cf97cac3e6
 STDLIB_SHA=6abe146c27864138b874ccccfe5f534e3eb923c99a1b7b5d45494ee5694f3e0a
 ANNOT_SHA=ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478
 
+# Downloads retry with exponential backoff (curl honours Retry-After on 429/503) and fall back to Google's
+# Maven Central mirror; every file is SHA-256 checked whichever URL served it.
+MAVEN_MIRRORS=(https://repo1.maven.org/maven2 https://maven-central.storage-download.googleapis.com/maven2)
+fetch() {  # dest, sha256, url...
+  local dest="$1" sha="$2" u; shift 2
+  for u in "$@"; do
+    if curl -fsSL --retry 6 --retry-all-errors --retry-max-time 300 --connect-timeout 30 -o "$dest.part" "$u" \
+       && echo "$sha  $dest.part" | sha256sum -c --quiet -; then
+      mv "$dest.part" "$dest"; echo "ok $dest"; return
+    fi
+    rm -f "$dest.part"; echo "retrying $dest from the next source" >&2
+  done
+  echo "could not fetch $dest" >&2; return 1
+}
 get() {  # url, dest, sha256
   [ -f "$2" ] && echo "$3  $2" | sha256sum -c --status - && { echo "ok (cached) $2"; return; }
-  curl -fsSL --retry 3 -o "$2.part" "$1"; echo "$3  $2.part" | sha256sum -c --quiet -; mv "$2.part" "$2"; echo "ok $2"
+  fetch "$2" "$3" "$1"
+}
+mvn() {  # maven path, dest, sha256
+  [ -f "$2" ] && echo "$3  $2" | sha256sum -c --status - && { echo "ok (cached) $2"; return; }
+  local m urls=(); for m in "${MAVEN_MIRRORS[@]}"; do urls+=("$m/$1"); done
+  fetch "$2" "$3" "${urls[@]}"
 }
 get "https://github.com/JetBrains/kotlin/releases/download/v$KOTLIN_VER/kotlin-compiler-$KOTLIN_VER.zip" \
     "$TC/kotlin-compiler-$KOTLIN_VER.zip" "$KOTLINC_SHA"
 if [ ! -x "$TC/kotlinc/bin/kotlinc" ]; then
   rm -rf "$TC/kotlinc"; (cd "$TC" && unzip -q "kotlin-compiler-$KOTLIN_VER.zip")
 fi
-get "https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/$KOTLIN_VER/kotlin-stdlib-$KOTLIN_VER.jar" \
-    "$TC/kotlin-stdlib.jar" "$STDLIB_SHA"
-get "https://repo1.maven.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar" "$TC/annotations.jar" "$ANNOT_SHA"
+mvn "org/jetbrains/kotlin/kotlin-stdlib/$KOTLIN_VER/kotlin-stdlib-$KOTLIN_VER.jar" "$TC/kotlin-stdlib.jar" "$STDLIB_SHA"
+mvn "org/jetbrains/annotations/13.0/annotations-13.0.jar" "$TC/annotations.jar" "$ANNOT_SHA"
 
 SDK="${ANDROID_HOME:-}"
 if [ -n "$SDK" ]; then
