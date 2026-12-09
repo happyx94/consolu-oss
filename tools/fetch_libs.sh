@@ -8,9 +8,10 @@ MAVEN_MIRRORS=(https://repo1.maven.org/maven2 https://maven-central.storage-down
 f() {  # dest, maven path, sha256
   mkdir -p "$(dirname "$1")"
   if [ -f "$1" ] && echo "$3  $1" | sha256sum -c --status -; then echo "$1: OK (cached)"; return; fi
-  local m
+  local m r n=0
   for m in "${MAVEN_MIRRORS[@]}"; do
-    if curl -fsSL --retry 6 --retry-all-errors --retry-max-time 300 --connect-timeout 30 -o "$1.part" "$m/$2" \
+    n=$((n+1)); r=2; [ "$n" -eq "${#MAVEN_MIRRORS[@]}" ] && r=6  # few retries while another mirror is left
+    if curl -fsSL --retry "$r" --retry-all-errors --retry-max-time 300 --connect-timeout 30 -o "$1.part" "$m/$2" \
        && echo "$3  $1.part" | sha256sum -c --quiet -; then
       mv "$1.part" "$1"; echo "$1: OK"; return
     fi

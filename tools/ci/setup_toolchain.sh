@@ -17,9 +17,10 @@ ANNOT_SHA=ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478
 # Maven Central mirror; every file is SHA-256 checked whichever URL served it.
 MAVEN_MIRRORS=(https://repo1.maven.org/maven2 https://maven-central.storage-download.googleapis.com/maven2)
 fetch() {  # dest, sha256, url...
-  local dest="$1" sha="$2" u; shift 2
+  local dest="$1" sha="$2" u r n=0; shift 2
   for u in "$@"; do
-    if curl -fsSL --retry 6 --retry-all-errors --retry-max-time 300 --connect-timeout 30 -o "$dest.part" "$u" \
+    n=$((n+1)); r=2; [ "$n" -eq "$#" ] && r=6  # few retries while another source is left
+    if curl -fsSL --retry "$r" --retry-all-errors --retry-max-time 300 --connect-timeout 30 -o "$dest.part" "$u" \
        && echo "$sha  $dest.part" | sha256sum -c --quiet -; then
       mv "$dest.part" "$dest"; echo "ok $dest"; return
     fi
