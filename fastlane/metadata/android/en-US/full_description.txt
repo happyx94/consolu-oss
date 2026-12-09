@@ -1,0 +1,23 @@
+Consolu is a native SSH console for Android. Every saved host opens one workspace: a terminal, a file browser, a config-safe editor and server tools, all sharing a single SSH connection.
+
+<b>Cloudflare Access built in</b>
+Connect to SSH servers published through a Cloudflare Tunnel and protected by Cloudflare Zero Trust. Consolu speaks the same SSH-over-WebSocket protocol as cloudflared access ssh, so the phone needs no cloudflared and no VPN app. Sign in with a browser or use a service token.
+
+<b>Three routes per host</b>
+Direct TCP (also covers Tailscale or WARP private IPs), Cloudflare Access, or a ProxyJump-style chain of up to 3 saved hosts.
+
+<b>A real terminal</b>
+The Termux terminal engine with true colour and session tabs; a key bar with Esc, Tab, sticky Ctrl/Alt and repeating arrows; hardware-keyboard shortcuts, scrollback search, snippets and optional tmux auto-attach.
+
+<b>An editor that won't break a server</b>
+CodeMirror 6, bundled offline. Files open read-only until you tap Edit, you see a diff before every save, each save takes a backup, and the matching validator runs (nginx -t, sshd -t, docker compose config, caddy validate, systemd-analyze verify, JSON/YAML/TOML).
+
+<b>Also</b>
+• SFTP file browser; local and SOCKS5 port forwarding
+• Glance (uptime, load, memory, disks, failed units, containers), find in folder, read-only Git view, log follower
+• Key vault (Ed25519, ECDSA, RSA) encrypted with the Android Keystore; optional biometric lock and encrypted backups
+• Import from ~/.ssh/config
+• No trackers, no ads, no AndroidX
+• English and Traditional Chinese
+
+Requires Android 12 or newer. Source code and Apache-2.0 license: https://github.com/happyx94/consolu-oss
